@@ -1,0 +1,25 @@
+{
+  "description": "Labelled questions. 'expected' is the fact id that should answer each one.",
+  "cases": [
+    {"question": "How many bones does an adult skeleton have?", "expected": "f001"},
+    {"question": "Do octopuses have hearts?", "expected": "f002"},
+    {"question": "What do you call a group of flamingos?", "expected": "f003"},
+    {"question": "Are bananas berries?", "expected": "f004"},
+    {"question": "Is a day on Venus longer than its year?", "expected": "f005"},
+    {"question": "How long does sunlight take to reach Earth?", "expected": "f006"},
+    {"question": "Does water expand when it freezes?", "expected": "f007"},
+    {"question": "Can lightning strike the same place twice?", "expected": "f008"},
+    {"question": "Which was the first Canadian national park?", "expected": "f009"},
+    {"question": "Is honey from ancient tombs still edible?", "expected": "f010"},
+    {"question": "Which muscle is attached at only one end?", "expected": "f011"},
+    {"question": "How long can a snail sleep in a dry spell?", "expected": "f012"},
+    {"question": "Who sent the first email?", "expected": "f013"},
+    {"question": "What is the largest planet in the solar system?", "expected": "f014"},
+    {"question": "Does sound travel faster in water or air?", "expected": "f015"},
+    {"question": "Are teeth bones?", "expected": "f016"},
+    {"question": "Are peanuts true nuts?", "expected": "f017"},
+    {"question": "Can you see the Great Wall of China from the Moon?", "expected": "f018"},
+    {"question": "How do dolphins sleep?", "expected": "f019"},
+    {"question": "Is glass a true crystal?", "expected": "f020"}
+  ]
+}
