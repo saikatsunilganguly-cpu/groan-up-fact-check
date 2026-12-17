@@ -1,22 +1,52 @@
-I passed the Nebius AI Leader exam, and it came with free Token Factory credits. So I built something with them instead of letting them sit there.
+I built an AI that knows when to say "I don't know."
 
-It's called Groan-Up Fact Check. You ask a dad-joke style question ("Are bananas berries?") and it only answers from a short list of facts I checked myself. If the answer isn't in the list, it says "I can't verify that one yet" instead of making something up.
+Well, that's what I was trying to do anyway. 😄
 
-How it works: simple keyword search finds the matching facts, then an open model on Nebius Token Factory (GLM-5.4) answers using only those facts and cites which one it used. A request cap keeps the free credits from disappearing.
+This morning i cleared the Nebius AI Leader exam, which came with some free Token Factory credits . Sweet !
 
-The part I'm proudest of is the testing. I wrote 40 questions: direct ones, reworded ones, trick questions with a wrong assumption baked in ("Why can't lightning strike the same place twice?"), and questions the facts don't cover ("What is the capital of Atlantis?").
+Naturally, I couldn't just leave them sitting there...and then I decided to experiment.
 
-Results:
-- 39 of 40 correct
-- 20/20 direct questions
-- 5/5 trick questions corrected
-- 10/10 out-of-scope questions refused, not guessed
-- 4/5 reworded questions (one miss, and I'm keeping it in the results)
-- 36 requests, about 9,200 tokens in total
+Meet Groan-Up Fact Check, a little Python project that answers dad-joke-style factual questions.
 
-Two honest caveats. The question set is small and I wrote it myself, so treat the score as a sanity check, not a benchmark. And checking my own facts caught mistakes: the "tongue is the only muscle attached at one end" fact is a myth, so it got cut, along with two others that didn't hold up.
+The twist?  It can only answer from facts I've verified myself. If it doesn't know something, it has to admit it rather than invent an answer.
 
-Code, tests and the full results table are open source: https://github.com/saikatsunilganguly-cpu/groan-up-fact-check
+I built it using GLM-5.4 on Nebius Token Factory, with keyword-based fact retrieval, source citations, and a request cap to keep my credits under control.
+
+But building it was only half the fun. I wanted to see how easily I could break it.
+
+So I created 40 test questions, including deliberately misleading ones.
+
+The results speak for themselves:
+
+39/40 correct overall
+20/20 straightforward questions
+5/5 misleading questions corrected
+10/10 unknown questions refused
+4/5 reworded questions
+
+And yes, I'm leaving that one failure in there.
+
+Because what's the point of testing something if you're only interested in showing the successes?
+
+The funniest part?
+
+I ended up fact-checking myself.
+
+Three facts I'd initially included didn't survive verification. One was the old myth about the tongue being the only muscle attached at one end.
+
+A rather fitting lesson for a project about not making things up!
+
+Is this a groundbreaking AI achievement? Absolutely not.
+
+Is it a meaningful way for me to turn what I'm learning into something practical?
+
+Absolutely.
+
+And that's what I enjoy most about exploring AI. You don't always need a massive project to learn something valuable.
+
+Sometimes you just need curiosity, a few free credits, and the willingness to discover you're wrong.
+
+The code, tests, and full results are on GitHub: https://github.com/saikatsunilganguly-cpu/groan-up-fact-check
 
 If you're building with a hosted model, what do you do to stop it from confidently making things up?
 
