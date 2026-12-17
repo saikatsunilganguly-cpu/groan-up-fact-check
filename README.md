@@ -35,7 +35,7 @@ python src/fact_checker.py
 
 # Online mode (uses Token Factory credits)
 export NEBIUS_API_KEY="your-key-here"
-export TOKEN_FACTORY_MODEL="meta-llama/Meta-Llama-3.1-8B-Instruct"   # check the model catalog
+export TOKEN_FACTORY_MODEL="zai-org/GLM-5.4"   # list the models your key can use with client.models.list()
 export TOKEN_FACTORY_BASE_URL="https://api.tokenfactory.eu-south1.nebius.com/v1/"   # use the base_url shown in your console
 python src/fact_checker.py
 ```
