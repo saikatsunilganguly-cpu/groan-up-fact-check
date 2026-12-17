@@ -85,3 +85,50 @@ def test_budget_stops_requests_before_credits_run_out():
         raised = True
     assert raised
     assert client.calls == 2
+
+
+def _cases():
+    import json
+    path = Path(__file__).resolve().parent.parent / "data" / "eval_questions.json"
+    return json.loads(path.read_text(encoding="utf-8"))["cases"]
+
+
+def test_eval_questions_are_well_formed():
+    ids = {f["id"] for f in load_facts()}
+    cases = _cases()
+    kinds = {c["type"] for c in cases}
+    assert {"direct", "paraphrase", "false_premise", "out_of_scope"} <= kinds
+    for c in cases:
+        assert c["expected"] is None or c["expected"] in ids
+        if c["type"] == "out_of_scope":
+            assert c["expected"] is None
+
+
+def test_every_fact_has_a_direct_question():
+    covered = {c["expected"] for c in _cases() if c["type"] == "direct"}
+    assert covered == {f["id"] for f in load_facts()}
+
+
+def test_out_of_scope_questions_with_no_overlap_are_refused_offline():
+    facts = load_facts()
+    checker = FactChecker(api_key="")
+    for c in _cases():
+        if c["type"] == "out_of_scope" and not retrieve(c["question"], facts):
+            assert not checker.answer(c["question"]).verified
+
+
+def test_model_refusal_on_trick_question_is_not_verified():
+    client = FakeClient("I can't verify that one yet.")
+    result = FactChecker(api_key="x", client=client).answer("How many moons does Mars have?")
+    assert not result.verified
+    assert client.calls == 1  # the Moon fact overlapped, so the model was asked and refused
+
+
+def test_false_premise_is_corrected_by_the_cited_fact():
+    client = FakeClient("No, octopuses have three hearts [f002].")
+    result = FactChecker(api_key="x", client=client).answer("Do octopuses have two hearts?")
+    assert result.verified and "three" in result.text and result.fact_ids == ["f002"]
+
+
+def test_sources_are_urls():
+    assert all(f["source"].startswith("https://") for f in load_facts())
