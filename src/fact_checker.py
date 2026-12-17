@@ -18,7 +18,7 @@ import re
 from dataclasses import dataclass, field
 from pathlib import Path
 
-DEFAULT_BASE_URL = "https://api.tokenfactory.nebius.com/v1/"
+DEFAULT_BASE_URL = "https://api.tokenfactory.eu-south1.nebius.com/v1/"  # copy the base_url shown in your Token Factory console
 DEFAULT_MODEL = os.environ.get("TOKEN_FACTORY_MODEL", "meta-llama/Meta-Llama-3.1-8B-Instruct")
 FACTS_PATH = Path(__file__).resolve().parent.parent / "data" / "facts.json"
 STOPWORDS = {
