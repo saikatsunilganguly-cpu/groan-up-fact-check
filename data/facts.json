@@ -1,0 +1,26 @@
+{
+  "version": "0.1",
+  "description": "Verified dad-style facts. Each has a source to check before publishing. Review the source list before a public launch.",
+  "facts": [
+    {"id": "f001", "category": "body", "text": "An adult human skeleton normally has 206 bones.", "source": "Britannica, human skeleton article"},
+    {"id": "f002", "category": "animals", "text": "Octopuses have three hearts.", "source": "Smithsonian Ocean, octopus fact pages"},
+    {"id": "f003", "category": "animals", "text": "A group of flamingos is called a flamboyance.", "source": "Oxford English Dictionary collective nouns; widely cited by zoos"},
+    {"id": "f004", "category": "food", "text": "Bananas are botanically classified as berries.", "source": "Britannica, berry article"},
+    {"id": "f005", "category": "space", "text": "A day on Venus is longer than its year.", "source": "NASA Venus fact sheet"},
+    {"id": "f006", "category": "space", "text": "Light from the Sun takes about 8 minutes to reach Earth.", "source": "NASA Sun fact sheet"},
+    {"id": "f007", "category": "science", "text": "Water expands when it freezes.", "source": "USGS, water density facts"},
+    {"id": "f008", "category": "science", "text": "Lightning can strike the same place more than once.", "source": "NOAA lightning safety resources"},
+    {"id": "f009", "category": "history", "text": "The first Canadian national park was Banff, established in 1885.", "source": "Parks Canada, Banff history"},
+    {"id": "f010", "category": "food", "text": "Honey found in sealed ancient Egyptian tombs has been reported as still edible.", "source": "Smithsonian Magazine, honey preservation article"},
+    {"id": "f011", "category": "body", "text": "Your tongue is the only muscle in your body attached at one end.", "source": "Cleveland Clinic, tongue anatomy"},
+    {"id": "f012", "category": "animals", "text": "A snail can sleep for up to three years during a dry spell.", "source": "Smithsonian, snail hibernation reports"},
+    {"id": "f013", "category": "technology", "text": "The first email was sent in 1971 by Ray Tomlinson.", "source": "Computer History Museum"},
+    {"id": "f014", "category": "space", "text": "Jupiter is the largest planet in the solar system.", "source": "NASA Jupiter fact sheet"},
+    {"id": "f015", "category": "science", "text": "Sound travels faster in water than in air.", "source": "NOAA Ocean Acoustics"},
+    {"id": "f016", "category": "body", "text": "Human teeth are as hard as bone but are not bone.", "source": "American Dental Association"},
+    {"id": "f017", "category": "food", "text": "Peanuts are legumes, not true nuts.", "source": "USDA plant database"},
+    {"id": "f018", "category": "history", "text": "The Great Wall of China is not visible to the naked eye from the Moon.", "source": "NASA, Great Wall visibility FAQ"},
+    {"id": "f019", "category": "animals", "text": "Dolphins sleep with one half of their brain at a time.", "source": "Scientific American, unihemispheric sleep"},
+    {"id": "f020", "category": "science", "text": "Glass is an amorphous solid rather than a true crystal.", "source": "Royal Society of Chemistry"}
+  ]
+}
