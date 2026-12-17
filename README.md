@@ -21,7 +21,7 @@ Design choices:
 - **Every fact has a source.** The test suite fails if a fact is added without one.
 - **Budget guard.** A request cap stops the app before free credits run out.
 - **Offline mode.** Without an API key the app still runs, so tests and demos work with no spend.
-- **Measured.** `src/evaluate.py` reports retrieval accuracy and, online, answer accuracy, and writes `docs/eval_results.md`.
+- **Measured.** `src/evaluate.py` reports retrieval accuracy and, online, answer accuracy across direct, paraphrased, false-premise and out-of-scope (trick) questions, and writes `docs/eval_results.md`.
 
 ## Quick start
 
@@ -47,7 +47,7 @@ Never commit your API key. Keep it in an environment variable. `.gitignore` alre
 ```bash
 python -m pytest -q tests          # unit tests, no network
 python src/evaluate.py             # offline retrieval accuracy
-python src/evaluate.py --online    # adds answer accuracy (uses credits, capped by --max-requests)
+python src/evaluate.py --online --max-requests 60   # adds answer accuracy (uses credits, capped by --max-requests)
 ```
 
 Results: see [docs/eval_results.md](docs/eval_results.md).
