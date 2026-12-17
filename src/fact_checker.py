@@ -1,0 +1,150 @@
+"""Groan-Up Fact Check: answers dad-style questions using only verified facts.
+
+Flow:
+1. Retrieve the most relevant verified facts for a question (keyword overlap).
+2. Ask a hosted model (Nebius Token Factory, OpenAI-compatible API) to answer
+   using ONLY those facts, or to say it cannot verify the answer.
+3. Log token usage and enforce a request budget so free credits last.
+
+With no API key set, the app runs in offline mode: it returns the best
+matching verified fact directly. This keeps the demo and tests runnable.
+"""
+
+from __future__ import annotations
+
+import json
+import os
+import re
+from dataclasses import dataclass, field
+from pathlib import Path
+
+DEFAULT_BASE_URL = "https://api.tokenfactory.nebius.com/v1/"
+DEFAULT_MODEL = os.environ.get("TOKEN_FACTORY_MODEL", "meta-llama/Meta-Llama-3.1-8B-Instruct")
+FACTS_PATH = Path(__file__).resolve().parent.parent / "data" / "facts.json"
+STOPWORDS = {
+    "a", "an", "the", "is", "are", "was", "were", "of", "in", "on", "to", "and",
+    "or", "does", "do", "how", "what", "why", "who", "when", "where", "it", "its",
+    "be", "can", "that", "this", "for", "with", "from", "by", "at", "as", "i", "you",
+}
+
+
+@dataclass
+class Usage:
+    requests: int = 0
+    prompt_tokens: int = 0
+    completion_tokens: int = 0
+
+    def add(self, prompt: int, completion: int) -> None:
+        self.requests += 1
+        self.prompt_tokens += prompt
+        self.completion_tokens += completion
+
+
+@dataclass
+class Answer:
+    text: str
+    fact_ids: list[str] = field(default_factory=list)
+    mode: str = "offline"  # "offline" or "model"
+    verified: bool = False
+
+
+def load_facts(path: Path = FACTS_PATH) -> list[dict]:
+    with open(path, encoding="utf-8") as f:
+        return json.load(f)["facts"]
+
+
+def _tokens(text: str) -> set[str]:
+    words = re.findall(r"[a-z0-9]+", text.lower())
+    stems = {w[:-1] if w.endswith("s") and len(w) > 3 else w for w in words}
+    return {w for w in stems if w not in STOPWORDS and len(w) > 1}
+
+
+def retrieve(question: str, facts: list[dict], k: int = 3) -> list[dict]:
+    """Return up to k facts ranked by keyword overlap. Empty if nothing overlaps."""
+    q = _tokens(question)
+    scored = []
+    for fact in facts:
+        overlap = len(q & _tokens(fact["text"] + " " + fact["category"]))
+        if overlap:
+            scored.append((overlap, fact))
+    scored.sort(key=lambda pair: pair[0], reverse=True)
+    return [fact for _, fact in scored[:k]]
+
+
+class BudgetExceeded(RuntimeError):
+    pass
+
+
+class FactChecker:
+    def __init__(self, facts: list[dict] | None = None, api_key: str | None = None,
+                 model: str = DEFAULT_MODEL, max_requests: int = 100, client=None):
+        self.facts = facts if facts is not None else load_facts()
+        self.api_key = api_key if api_key is not None else os.environ.get("NEBIUS_API_KEY")
+        self.model = model
+        self.max_requests = max_requests
+        self.usage = Usage()
+        self._client = client  # injectable for tests
+
+    @property
+    def online(self) -> bool:
+        return bool(self.api_key) or self._client is not None
+
+    def _get_client(self):
+        if self._client is None:
+            from openai import OpenAI  # imported lazily so offline mode needs no SDK
+            self._client = OpenAI(base_url=os.environ.get("TOKEN_FACTORY_BASE_URL", DEFAULT_BASE_URL),
+                                  api_key=self.api_key)
+        return self._client
+
+    def answer(self, question: str) -> Answer:
+        matches = retrieve(question, self.facts)
+        if not matches:
+            return Answer("I can't verify that one yet. Try asking about a topic in the facts list.")
+        if not self.online:
+            top = matches[0]
+            return Answer(top["text"], [top["id"]], mode="offline", verified=True)
+        return self._ask_model(question, matches)
+
+    def _ask_model(self, question: str, matches: list[dict]) -> Answer:
+        if self.usage.requests >= self.max_requests:
+            raise BudgetExceeded(f"Request budget of {self.max_requests} reached.")
+        context = "\n".join(f"[{f['id']}] {f['text']} (source: {f['source']})" for f in matches)
+        system = (
+            "You are a friendly dad-joke fact checker. Answer ONLY using the verified facts provided. "
+            "Cite the fact id in square brackets. If the facts do not answer the question, reply exactly: "
+            "I can't verify that one yet. Keep answers to two sentences."
+        )
+        resp = self._get_client().chat.completions.create(
+            model=self.model,
+            messages=[
+                {"role": "system", "content": system},
+                {"role": "user", "content": f"Verified facts:\n{context}\n\nQuestion: {question}"},
+            ],
+            max_tokens=200,
+            temperature=0.2,
+        )
+        u = getattr(resp, "usage", None)
+        self.usage.add(getattr(u, "prompt_tokens", 0) or 0, getattr(u, "completion_tokens", 0) or 0)
+        text = resp.choices[0].message.content.strip()
+        ids = [f["id"] for f in matches if f["id"] in text]
+        verified = bool(ids) and "can't verify" not in text.lower()
+        return Answer(text, ids, mode="model", verified=verified)
+
+
+def main() -> None:
+    checker = FactChecker()
+    print(f"Groan-Up Fact Check ({'online: ' + checker.model if checker.online else 'offline mode'})")
+    print("Ask a question, or press Enter to quit.")
+    while True:
+        q = input("> ").strip()
+        if not q:
+            break
+        result = checker.answer(q)
+        print(result.text)
+    if checker.online:
+        u = checker.usage
+        print(f"Requests: {u.requests}, prompt tokens: {u.prompt_tokens}, completion tokens: {u.completion_tokens}")
+
+
+if __name__ == "__main__":
+    main()
