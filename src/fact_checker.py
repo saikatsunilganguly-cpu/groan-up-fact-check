@@ -19,7 +19,7 @@ from dataclasses import dataclass, field
 from pathlib import Path
 
 DEFAULT_BASE_URL = "https://api.tokenfactory.eu-south1.nebius.com/v1/"  # copy the base_url shown in your Token Factory console
-DEFAULT_MODEL = os.environ.get("TOKEN_FACTORY_MODEL", "meta-llama/Meta-Llama-3.1-8B-Instruct")
+DEFAULT_MODEL = os.environ.get("TOKEN_FACTORY_MODEL", "zai-org/GLM-5.4")
 FACTS_PATH = Path(__file__).resolve().parent.parent / "data" / "facts.json"
 STOPWORDS = {
     "a", "an", "the", "is", "are", "was", "were", "of", "in", "on", "to", "and",
@@ -120,12 +120,12 @@ class FactChecker:
                 {"role": "system", "content": system},
                 {"role": "user", "content": f"Verified facts:\n{context}\n\nQuestion: {question}"},
             ],
-            max_tokens=200,
+            max_tokens=400,
             temperature=0.2,
         )
         u = getattr(resp, "usage", None)
         self.usage.add(getattr(u, "prompt_tokens", 0) or 0, getattr(u, "completion_tokens", 0) or 0)
-        text = resp.choices[0].message.content.strip()
+        text = (resp.choices[0].message.content or "").strip()
         ids = [f["id"] for f in matches if f["id"] in text]
         verified = bool(ids) and "can't verify" not in text.lower()
         return Answer(text, ids, mode="model", verified=verified)
