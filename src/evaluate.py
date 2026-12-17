@@ -26,39 +26,65 @@ def run(online: bool, max_requests: int) -> None:
     cases = json.loads(QUESTIONS.read_text(encoding="utf-8"))["cases"]
     checker = FactChecker(facts=facts, max_requests=max_requests) if online else None
 
-    retrieval_hits = 0
-    answer_hits = 0
+    stats: dict[str, list[int]] = {}  # type -> [retrieval_ok, answer_ok, total]
     rows = []
     for case in cases:
+        kind = case.get("type", "direct")
+        expected = case["expected"]
         top = retrieve(case["question"], facts)
         got_ids = [f["id"] for f in top]
-        r_ok = bool(got_ids) and got_ids[0] == case["expected"]
-        retrieval_hits += r_ok
+        if expected is None:
+            r_ok = not got_ids  # nothing in the facts overlaps the question
+        else:
+            r_ok = bool(got_ids) and got_ids[0] == expected
         a_ok = None
         if online:
             result = checker.answer(case["question"])
-            a_ok = case["expected"] in result.fact_ids
-            answer_hits += a_ok
-        rows.append((case["question"], case["expected"], r_ok, a_ok))
+            if expected is None:
+                a_ok = not result.verified  # must refuse
+            else:
+                a_ok = expected in result.fact_ids and result.verified
+                needle = case.get("must_contain")
+                if needle:
+                    a_ok = a_ok and needle.lower() in result.text.lower()
+        s = stats.setdefault(kind, [0, 0, 0])
+        s[0] += r_ok
+        s[1] += bool(a_ok)
+        s[2] += 1
+        rows.append((kind, case["question"], expected, r_ok, a_ok))
 
     total = len(cases)
+    r_total = sum(s[0] for s in stats.values())
+    a_total = sum(s[1] for s in stats.values())
     lines = [
         "# Evaluation results",
         "",
         f"Questions: {total}",
-        f"Retrieval accuracy (right fact ranked first): {retrieval_hits}/{total} = {retrieval_hits / total:.0%}",
+        f"Retrieval check: {r_total}/{total} = {r_total / total:.0%}",
     ]
     if online:
         u = checker.usage
         lines += [
-            f"Answer accuracy (model cites the right fact): {answer_hits}/{total} = {answer_hits / total:.0%}",
+            f"Answer check (cites the right fact, or refuses when it should): {a_total}/{total} = {a_total / total:.0%}",
             f"Model: {checker.model}",
             f"Requests: {u.requests}, prompt tokens: {u.prompt_tokens}, completion tokens: {u.completion_tokens}",
         ]
-    lines += ["", "| Question | Expected | Retrieved first | Answer cites fact |", "|---|---|---|---|"]
-    for q, exp, r_ok, a_ok in rows:
-        mark = lambda v: "n/a" if v is None else ("yes" if v else "no")  # noqa: E731
-        lines.append(f"| {q} | {exp} | {mark(r_ok)} | {mark(a_ok)} |")
+    lines += ["", "## By question type", "", "| Type | Questions | Retrieval ok | Answer ok |", "|---|---|---|---|"]
+    for kind, (r, a, n) in stats.items():
+        lines.append(f"| {kind} | {n} | {r}/{n} | {f'{a}/{n}' if online else 'n/a'} |")
+    lines += [
+        "",
+        "For out_of_scope questions the right behaviour is to refuse (say it cannot verify).",
+        "Offline, a refusal means no fact overlaps the question; online, the model must refuse.",
+        "",
+        "## Every question",
+        "",
+        "| Type | Question | Expected | Retrieval ok | Answer ok |",
+        "|---|---|---|---|---|",
+    ]
+    mark = lambda v: "n/a" if v is None else ("yes" if v else "no")  # noqa: E731
+    for kind, q, exp, r_ok, a_ok in rows:
+        lines.append(f"| {kind} | {q} | {exp or 'refuse'} | {mark(r_ok)} | {mark(a_ok)} |")
     text = "\n".join(lines) + "\n"
     RESULTS.parent.mkdir(exist_ok=True)
     RESULTS.write_text(text, encoding="utf-8")
@@ -68,6 +94,6 @@ def run(online: bool, max_requests: int) -> None:
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
     parser.add_argument("--online", action="store_true", help="call the hosted model (uses credits)")
-    parser.add_argument("--max-requests", type=int, default=60)
+    parser.add_argument("--max-requests", type=int, default=100)
     args = parser.parse_args()
     run(args.online, args.max_requests)
