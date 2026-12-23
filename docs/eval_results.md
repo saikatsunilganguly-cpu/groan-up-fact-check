@@ -4,7 +4,7 @@ Questions: 40
 Retrieval check: 34/40 = 85%
 Answer check (cites the right fact, or refuses when it should): 40/40 = 100%
 Model: zai-org/GLM-5.4
-Requests: 36, prompt tokens: 5491, completion tokens: 3471
+Requests: 36, prompt tokens: 5491, completion tokens: 3727
 
 ## By question type
 

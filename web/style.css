@@ -1,0 +1,49 @@
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body { margin: 0; background: #d9c4a0; color: #2b2118; font: 16px/1.4 system-ui, sans-serif; }
+main { overflow-x: clip; max-width: 480px; margin: 0 auto; padding: 20px 16px 40px; display: flex; flex-direction: column; gap: 14px; }
+header { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+h1 { margin: 0; font-size: 1.45rem; }
+p { margin: 0; }
+a { color: inherit; overflow-wrap: anywhere; }
+button, input { font: inherit; color: inherit; min-height: 44px; border: 2px solid #3b2f22; border-radius: 6px; background: #fffaf0; padding: 8px 14px; }
+button { cursor: pointer; box-shadow: 0 3px 0 #3b2f22; font-weight: 600; }
+button:active:not(:disabled) { transform: translateY(2px); box-shadow: 0 1px 0 #3b2f22; }
+button:disabled { opacity: .55; cursor: wait; }
+:focus-visible { outline: 3px solid #14506b; outline-offset: 3px; }
+.intro { display: flex; gap: 12px; align-items: center; }
+#mascot { width: 84px; height: 84px; flex: none; animation: bob 3s ease-in-out infinite; }
+#mascot .eyes { transform-origin: 50px 54px; animation: blink 4s infinite; }
+body.searching #mascot { animation: wiggle .6s ease-in-out infinite; }
+label { display: block; font-weight: 600; margin-bottom: 4px; }
+.row { display: flex; gap: 8px; flex-wrap: wrap; }
+input { flex: 1 1 200px; min-width: 0; }
+.samples { display: flex; flex-wrap: wrap; gap: 8px; }
+.samples button { font-weight: 400; font-size: .9rem; }
+#case { display: flex; flex-direction: column; gap: 12px; }
+.card { background: #fffaf0; border: 1px solid #8a7458; border-radius: 8px; box-shadow: 0 4px 10px rgba(43,33,24,.18); padding: 14px 16px; overflow-wrap: anywhere; }
+.typed { font-family: "Courier Prime", "Courier New", monospace; }
+#searching { position: relative; height: 124px; }
+#searching .card { position: absolute; left: calc(50% - 115px); top: 10px; width: 230px; height: 100px; display: flex; align-items: center; justify-content: center; }
+.back { transform: rotate(-4deg); } .back.two { transform: rotate(3deg); }
+.riffle { animation: riffle .5s ease-in-out infinite; }
+#facts p { font-size: 1.15rem; margin-bottom: 4px; }
+#facts small, #pulled { display: block; font-size: .85rem; margin-bottom: 8px; }
+#stamp { display: inline-block; margin-top: 6px; border: 4px solid; border-radius: 8px; padding: 6px 14px; font: 700 1.15rem system-ui, sans-serif; transform: rotate(-6deg); animation: stamp .45s ease-in both; }
+#stamp.verified { color: #1f5c3a; } #stamp.refused { color: #8c2316; } #stamp.partial, #stamp.lead { color: #6d4a00; }
+#joke { background: #2b2118; color: #fff3d6; border-radius: 8px; padding: 16px; font-size: 1.1rem; transform-origin: top; animation: flip .5s ease-out both; }
+#votes { display: flex; gap: 8px; } #votes button { flex: 1; }
+.note { font-size: .9rem; }
+footer { font-size: .85rem; display: flex; flex-direction: column; gap: 6px; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+.rise { animation: rise .4s ease-out both; }
+@keyframes rise { from { opacity: 0; transform: translateY(14px); } }
+@keyframes bob { 50% { transform: translateY(-6px); } }
+@keyframes blink { 0%, 92%, 100% { transform: scaleY(1); } 95% { transform: scaleY(.1); } }
+@keyframes wiggle { 30% { transform: rotate(-7deg); } 70% { transform: rotate(7deg); } }
+@keyframes riffle { 50% { transform: translateX(60px) rotate(9deg); } }
+@keyframes stamp { 0% { opacity: 0; transform: scale(2.4) rotate(-18deg); } 70% { opacity: 1; transform: scale(.92) rotate(-6deg); } }
+@keyframes flip { from { opacity: 0; transform: rotateX(-90deg); } }
+/* One switch for both the system setting and the on-page button: app.js adds .calm. */
+body.calm *, body.calm #mascot { animation: none !important; transition: none !important; }
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }
