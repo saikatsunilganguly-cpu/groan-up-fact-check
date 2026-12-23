@@ -144,7 +144,7 @@ class FactChecker:
     def _ask_model(self, question: str, matches: list[dict]) -> Answer:
         if self.usage.requests >= self.max_requests:
             raise BudgetExceeded(f"Request budget of {self.max_requests} reached.")
-        context = "\n".join(f"[{f['id']}] {f['text']} (source: {f['source']})" for f in matches)
+        context = "\n".join(f"[{f['id']}] {f['text']} (sources: {', '.join(f['sources'])})" for f in matches)
         system = (
             "You are a friendly dad-joke fact checker. Answer ONLY using the verified facts provided. "
             "Cite the fact id in square brackets. If the facts do not answer the question, reply exactly: "

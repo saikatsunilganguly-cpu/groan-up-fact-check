@@ -42,13 +42,13 @@ def browser():
 def open_page(browser):
     opened = []
 
-    def open_(client, motion="no-preference", width=390):
+    def open_(client, motion="no-preference", width=390, path="/check"):
         server, thread, url = start(client)
         context = browser.new_context(reduced_motion=motion, viewport={"width": width, "height": 800})
         page = context.new_page()
         errors = []
         page.on("pageerror", lambda e: errors.append(str(e)))
-        page.goto(url)
+        page.goto(url + path)
         opened.append((server, thread, context, errors))
         return page
 
@@ -113,6 +113,22 @@ def test_motion_button_is_remembered(open_page, fake_client):
     assert page.evaluate("document.getAnimations().length") == 0
     page.reload()
     expect(page.locator("#motion")).to_have_text("Motion: off")
+
+
+@pytest.mark.parametrize("motion", ["no-preference", "reduce"])
+def test_front_page_draws_without_blocked_content(open_page, fake_client, motion):
+    page = open_page(fake_client(), motion=motion, path="/")
+    problems = []
+    page.on("console", lambda m: m.type == "error" and problems.append(m.text))
+    page.reload()
+    page.click("#surprise")
+    expect(page.locator("#log .say.dad").first).to_be_visible()
+    expect(page.locator("#cats .chip").first).to_be_visible()
+    page.locator("#questions .chip").first.click()
+    expect(page.locator("#askcard .answers li").first).to_be_visible()
+    assert page.evaluate("document.fonts.check('800 20px \\'Bricolage Grotesque\\'')")
+    assert page.evaluate("document.documentElement.scrollWidth <= window.innerWidth")
+    assert not problems, problems
 
 
 @pytest.mark.parametrize("width", [320, 390, 1280])

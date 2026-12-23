@@ -3,3 +3,17 @@
 __pycache__/
 .pytest_cache/
 *.pyc
+*.key
+secrets*
+kaggle.json
+
+# Model build outputs
+data/build/
+data/jokes_clean.csv
+data/jokes_review_sample.csv
+data/jokes_demo_candidates.csv
+*.pt
+*.bin
+*.safetensors
+.venv/
+.ipynb_checkpoints/

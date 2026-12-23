@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Groan-Up Fact Check</title>
+<meta name="description" content="Tap once for a verified dad fact or a dad joke, told by Dad to Nova and Leo. You never know which.">
+<link rel="icon" href="/static/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="fonts/fonts.css">
+<link rel="stylesheet" href="demo.css">
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>Groan-Up Fact Check</h1>
+    <p class="lede">Dad asks Nova and Leo a question. Sometimes the answer is a real fact, checked against two sources. Sometimes it's a dad joke. Nobody knows which until he says it.</p>
+    <p class="checklink"><a href="/check">Check it yourself: ask the fact checker</a></p>
+  </header>
+
+  <main>
+    <div class="stage">
+      <div class="scene" id="scene"></div>
+      <button class="big" id="surprise" type="button">Surprise me<small>Fact or joke? Even Dad doesn't know.</small></button>
+      <div class="log" id="log" aria-live="polite"></div>
+      <div id="result"></div>
+    </div>
+
+    <section class="more" aria-labelledby="pick-h">
+      <h2 id="pick-h">Pick a fact</h2>
+      <p class="sub">Choose a topic to get a verified fact on purpose.</p>
+      <div class="chips" id="cats"></div>
+      <article class="card" id="factcard" aria-live="polite" hidden></article>
+    </section>
+
+    <section class="more ask" aria-labelledby="ask-h">
+      <h2 id="ask-h">Ask bucketdad (AI, may be wrong)</h2>
+      <p class="sub">A tiny language model, 13.7 million parameters, trained from scratch to talk like a dad. These are answers it gave earlier, saved as they came out. It can only repeat things, so each answer says whether it matches a verified fact.</p>
+      <div class="chips" id="questions"></div>
+      <article class="card" id="askcard" aria-live="polite" hidden></article>
+    </section>
+  </main>
+
+  <footer>
+    <p>The tech behind the family: <a href="/check">a fact checker that only answers from its fact file</a>.</p>
+    <p>A portfolio project by Saikat Sunil Ganguly. Dad, Nova and Leo are the project owner's Shorts cast; the pictures were made from them with FLUX.1 Kontext [dev] (non-commercial licence) and Google Nano Banana, and brought to life with Veo 3.1 Lite in Google Flow. Voices made with ElevenLabs (elevenlabs.io), free plan: Dad is Miller, Nova is Emmaline, Leo is Valf. Jokes: a hand-read selection from the shuttie/dadjokes dataset (Apache 2.0).</p>
+    <p><a href="https://github.com/saikatsunilganguly-cpu/groan-up-fact-check">Code, data and how it was built</a></p>
+  </footer>
+</div>
+
+<script src="draw.js?v=film2"></script>
+<script src="scene.js?v=film2"></script>
+<script src="demo.js"></script>
+</body>
+</html>

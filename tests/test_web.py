@@ -1,4 +1,5 @@
 import json
+from urllib.parse import urlparse
 
 import pytest
 from fastapi.testclient import TestClient
@@ -116,6 +117,36 @@ def test_pages_and_security_headers_are_served():
         assert response.status_code == 200
         assert "default-src 'self'" in response.headers["content-security-policy"]
     assert app.get("/static/../src/web.py").status_code == 404
+
+
+def test_front_page_is_the_family_demo_and_case_file_is_at_check():
+    app = serve()
+    assert "Dad asks Nova and Leo" in app.get("/").text
+    assert 'href="/check"' in app.get("/").text
+    assert "The Groan Files" in app.get("/check").text
+    for path in ("/demo.js", "/demo.css", "/scene.js", "/fonts/fonts.css", "/data/facts.json", "/video/talk.mp4"):
+        assert app.get(path).status_code == 200, path
+    # The security policy blocks inline code, so neither page may rely on it.
+    for page in ("/", "/check"):
+        html = app.get(page).text
+        assert "<style" not in html and " style=" not in html and "<script>" not in html
+        assert "fonts.googleapis" not in html
+
+
+def test_every_fact_has_two_sources_on_different_sites():
+    for fact in load_facts():
+        sites = {".".join(urlparse(u).hostname.split(".")[-2:]) for u in fact["sources"]}
+        assert len(sites) >= 2, fact["id"]
+
+
+def test_every_voiced_item_has_its_recordings():
+    demo = JOKES.parent.parent / "web" / "demo"
+    voiced = set(json.loads((demo / "data/voiced.json").read_text())["ids"])
+    facts = [f for f in json.loads((demo / "data/facts.json").read_text()) if f["id"] in voiced]
+    assert facts
+    for fact in facts:
+        assert (demo / "audio" / f"{fact['id']}.mp3").exists()
+        assert (demo / "audio" / f"{fact['id']}_q.mp3").exists()
 
 
 def test_every_fact_has_varied_jokes_without_numbers():

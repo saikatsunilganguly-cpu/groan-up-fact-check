@@ -1,0 +1,27 @@
+{
+ "note": "Kid reactions. Audio in docs/audio/kids/<id>.mp3 (ElevenLabs: Nova = Emmaline, Leo = Valf). If a file is missing the page shows the line without sound.",
+ "fact": [
+  {"id": "nova_fact_1", "kid": "nova", "line": "Whoa, no way!"},
+  {"id": "nova_fact_2", "kid": "nova", "line": "Wait, seriously?"},
+  {"id": "nova_fact_3", "kid": "nova", "line": "Okay, that's actually cool."},
+  {"id": "nova_fact_4", "kid": "nova", "line": "I did not know that!"},
+  {"id": "leo_fact_1", "kid": "leo", "line": "Huh. That's kind of awesome."},
+  {"id": "leo_fact_2", "kid": "leo", "line": "Wait, really?"},
+  {"id": "leo_fact_3", "kid": "leo", "line": "Okay, I'm impressed."},
+  {"id": "leo_fact_4", "kid": "leo", "line": "Mind. Blown."}
+ ],
+ "groan": [
+  {"id": "nova_groan_1", "kid": "nova", "line": "Ugh, Daaad!"},
+  {"id": "nova_groan_2", "kid": "nova", "line": "Dad. No."},
+  {"id": "leo_groan_1", "kid": "leo", "line": "That was terrible."},
+  {"id": "leo_groan_2", "kid": "leo", "line": "I'm leaving."}
+ ],
+ "cringe": [
+  {"id": "nova_cringe_1", "kid": "nova", "line": "Please never say that again."},
+  {"id": "leo_cringe_1", "kid": "leo", "line": "Why are you like this?"}
+ ],
+ "laugh": [
+  {"id": "nova_laugh_1", "kid": "nova", "line": "Okay, that one was funny."},
+  {"id": "leo_laugh_1", "kid": "leo", "line": "Ha! Fine, I laughed."}
+ ]
+}

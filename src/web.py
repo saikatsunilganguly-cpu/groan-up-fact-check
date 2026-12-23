@@ -1,4 +1,4 @@
-"""Web server for the Case File front end.
+"""Web server: the cartoon family demo at / and the Case File fact checker at /check.
 
 The API key stays on the server. The model only chooses which fact answers a
 question: the text shown to the visitor is the fact file's own wording, and the
@@ -152,7 +152,7 @@ def create_app(checker: FactChecker | None = None, limits: Limits | None = None,
         shown = [facts[i] for i in answer.fact_ids if i in facts]
         return {
             "status": status_of(answer),
-            "facts": [{k: f[k] for k in ("id", "text", "source")} for f in shown],
+            "facts": [{k: f[k] for k in ("id", "text", "sources")} for f in shown],
             "joke": random.choice(jokes[shown[0]["id"]]) if shown and answer.verified else None,
             "pulled": [{"id": f["id"], "category": f["category"]} for f in retrieve(question, checker.facts)],
             "note": note,
@@ -167,11 +167,13 @@ def create_app(checker: FactChecker | None = None, limits: Limits | None = None,
     def health():
         return {"ok": True}
 
-    @app.get("/")
-    def index():
+    @app.get("/check")
+    def check():
         return FileResponse(WEB / "index.html")
 
     app.mount("/static", StaticFiles(directory=WEB), name="static")
+    # Last, so it only catches what the routes above did not: the front page and its files.
+    app.mount("/", StaticFiles(directory=WEB / "demo", html=True), name="demo")
     return app
 
 
