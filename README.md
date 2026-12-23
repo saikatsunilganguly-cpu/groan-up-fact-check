@@ -17,10 +17,11 @@ question ──► keyword retrieval over data/facts.json ──► top facts
 
 Design choices:
 
-- **Grounded answers.** The model sees only retrieved facts, and must cite a fact id. Answers it can't ground are refused.
+- **Grounded answers.** The model sees only retrieved facts, and must cite a fact id. A reply without a valid citation is replaced by a refusal. A reply containing a number the cited facts don't contain is replaced by the facts word for word.
+- **Known limit.** Those checks cover citations and numbers only. A wrong claim made purely in words could still get through.
 - **Every fact has a source.** The test suite fails if a fact is added without one.
 - **Budget guard.** A request cap stops the app before free credits run out.
-- **Offline mode.** Without an API key the app still runs, so tests and demos work with no spend.
+- **Offline mode.** Without an API key the app still runs with no spend. It shows the closest matching fact and says it can't check whether that answers the question.
 - **Measured.** `src/evaluate.py` reports retrieval accuracy and, online, answer accuracy across direct, paraphrased, false-premise and out-of-scope (trick) questions, and writes `docs/eval_results.md`.
 
 ## Quick start
