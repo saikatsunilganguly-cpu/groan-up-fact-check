@@ -1,4 +1,4 @@
-"""Web server: the cartoon family demo at / and the Case File fact checker at /check.
+"""Web server: the game at / and Ask Nova, the live fact checker, at /check.
 
 The API key stays on the server. The model only chooses which fact answers a
 question: the text shown to the visitor is the fact file's own wording, and the
@@ -127,12 +127,12 @@ def create_app(checker: FactChecker | None = None, limits: Limits | None = None,
         if not checker.online or not retrieve(question, checker.facts):
             return checker.answer(question), ""  # costs nothing
         if not limits.take_model_call():
-            return offline.answer(question), "The Inspector has used up today's budget."
+            return offline.answer(question), "Nova has used up today's budget."
         try:
             answer = checker.answer(question)
         except Exception:
             log.exception("model call failed")
-            return None, "The Inspector dropped the file. Please try again."
+            return None, "Nova dropped the file. Please try again."
         with cache_lock:
             cache[key] = answer
             if len(cache) > CACHE_SIZE:
@@ -145,7 +145,7 @@ def create_app(checker: FactChecker | None = None, limits: Limits | None = None,
         if not question:
             raise HTTPException(422, "Ask a question.")
         if not limits.allow_visitor(visitor(request)):
-            raise HTTPException(429, "Easy, detective. Try again in a minute.")
+            raise HTTPException(429, "Easy there. Try again in a minute.")
         answer, note = investigate(question)
         if answer is None:
             raise HTTPException(502, note)

@@ -1,0 +1,78 @@
+{
+ "about": "Dad's fibs. Dad starts the sentence (start), the tiny model finishes it. line is the opening of its real answer, cut only at the end of a sentence; the full answer is in eval/tiny_model/finish_sentences.json at raw_index. learned_from is the fact in dad_facts.csv that it misplaced.",
+ "review": {
+  "drafted_by": "Claude, 2026-12-23",
+  "approved_by": null,
+  "note": "The project owner signs off that every line is false and suitable for teens before launch."
+ },
+ "fibs": [
+  {
+   "id": "X1",
+   "raw_index": 72,
+   "start": "Elephants are the only animals known to",
+   "line": "Elephants are the only animals known to make cube-shaped poop.",
+   "learned_from": "F026",
+   "why": "The tiny AI learned that about wombats and swapped in elephants. It's wombats."
+  },
+  {
+   "id": "X2",
+   "raw_index": 208,
+   "start": "The word homework comes from",
+   "line": "The word homework comes from Karel Čapek's play R.U.R., written in 1920. It is based on robota, a Czech word for forced labour.",
+   "learned_from": "F020",
+   "why": "The tiny AI learned that about the word robot and swapped in homework. It's robot."
+  },
+  {
+   "id": "X3",
+   "raw_index": 216,
+   "start": "The word dad comes from",
+   "line": "The word dad comes from the Latin musculus, meaning little mouse.",
+   "learned_from": "F024",
+   "why": "The tiny AI learned that about the word muscle and swapped in dad. It's muscle."
+  },
+  {
+   "id": "X4",
+   "raw_index": 83,
+   "start": "A day on Mars is",
+   "line": "A day on Mars is longer than its year.",
+   "learned_from": "F028",
+   "why": "A Mars day is about 24.6 hours and its year is 687 Earth days. The tiny AI learned this about Venus. It's Venus.",
+   "extra_sources": [
+    "https://spaceplace.nasa.gov/all-about-mars/en",
+    "https://www.asc-csa.gc.ca/eng/astronomy/solar-system/mars.asp"
+   ]
+  },
+  {
+   "id": "X5",
+   "raw_index": 144,
+   "start": "Peanuts are",
+   "line": "Peanuts are the only animals known to make cube-shaped poop.",
+   "learned_from": "F026",
+   "why": "Peanuts are not animals and do not poop. The tiny AI learned this about wombats. It's wombats."
+  },
+  {
+   "id": "X6",
+   "raw_index": 112,
+   "start": "Jupiter is",
+   "line": "Jupiter is a clew, a ball of thread.",
+   "learned_from": "F023",
+   "why": "Jupiter is a planet. The tiny AI learned this about the word clue. It's clue."
+  },
+  {
+   "id": "X7",
+   "raw_index": 37,
+   "start": "Goldfish have",
+   "line": "Goldfish have an earpiece that literally hung on a hook when the call ended.",
+   "learned_from": "F009",
+   "why": "Goldfish do not take calls. The tiny AI learned this about early phones. It's phones."
+  },
+  {
+   "id": "X8",
+   "raw_index": 141,
+   "start": "Bananas are",
+   "line": "Bananas are pink because of their food.",
+   "learned_from": "F027",
+   "why": "Bananas do not eat, so food cannot turn them pink. The tiny AI learned this about flamingos. It's flamingos."
+  }
+ ]
+}

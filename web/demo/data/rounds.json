@@ -1,0 +1,828 @@
+{
+ "checker": "GLM-5.4",
+ "fibs_approved": false,
+ "rounds": [
+  {
+   "id": "F003",
+   "kind": "fact",
+   "start": "Inflation means prices rise",
+   "line": "Inflation means prices rise over time, so the same amount of money buys a little less each year.",
+   "audio": "audio/F003.mp3",
+   "topic": "F003",
+   "file": "Inflation means prices rise over time, so the same amount of money buys a little less each year.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Inflation",
+    "https://www.merriam-webster.com/dictionary/inflation"
+   ],
+   "check": {
+    "sent": "Inflation means prices rise over time, so the same amount of money buys a little less each year.",
+    "at": "2026-12-23T22:06:46Z",
+    "found": [
+     "f023"
+    ]
+   }
+  },
+  {
+   "id": "F004",
+   "kind": "fact",
+   "start": "Paying only the minimum",
+   "line": "Paying only the minimum on a credit card means interest keeps charging on what is left, so the debt takes longer to clear and costs more overall.",
+   "audio": "audio/F004.mp3",
+   "topic": "F004",
+   "file": "Paying only the minimum on a credit card means interest keeps charging on what is left, so the debt takes longer to clear and costs more overall.",
+   "sources": [
+    "https://files.consumerfinance.gov/f/documents/cfpb_adult-fin-ed_paying-more-than-minimum_bookmark.pdf",
+    "https://www.experian.com/blogs/ask-experian/what-happens-if-you-only-pay-the-minimum-amount-due/"
+   ],
+   "check": {
+    "sent": "Paying only the minimum on a credit card means interest keeps charging on what is left, so the debt takes longer to clear and costs more overall.",
+    "at": "2026-12-23T22:06:54Z",
+    "found": [
+     "f044"
+    ]
+   }
+  },
+  {
+   "id": "F006",
+   "kind": "fact",
+   "start": "The little arrow next",
+   "line": "The little arrow next to the fuel pump symbol on a car's dashboard points to the side of the car where the fuel door is.",
+   "audio": "audio/F006.mp3",
+   "topic": "F006",
+   "file": "The little arrow next to the fuel pump symbol on a car's dashboard points to the side of the car where the fuel door is.",
+   "sources": [
+    "https://www.mazdausa.com/static/manuals/2025/mx-5/contents/65661000.html",
+    "https://www.snopes.com/autos/techno/icon.asp"
+   ],
+   "check": {
+    "sent": "The little arrow next to the fuel pump symbol on a car's dashboard points to the side of the car where the fuel door is.",
+    "at": "2026-12-23T22:07:01Z",
+    "found": [
+     "f024"
+    ]
+   }
+  },
+  {
+   "id": "F007",
+   "kind": "fact",
+   "start": "A best before date",
+   "line": "A best before date on food is about taste and quality, not safety. Food is often fine after it, but use-by and expiry dates should be followed.",
+   "audio": "audio/F007.mp3",
+   "topic": "F007",
+   "file": "A best before date on food is about taste and quality, not safety. Food is often fine after it, but use-by and expiry dates should be followed.",
+   "sources": [
+    "https://www.gov.uk/understanding-food-labelling/best-before-and-use-by-dates",
+    "https://inspection.canada.ca/en/inspect-and-protect/food-safety/three-facts-about-best-dates-can-save"
+   ],
+   "check": {
+    "sent": "A best before date on food is about taste and quality, not safety.",
+    "at": "2026-12-23T22:07:09Z",
+    "found": [
+     "f025"
+    ]
+   }
+  },
+  {
+   "id": "F008",
+   "kind": "fact",
+   "start": "On clothing care labels,",
+   "line": "On clothing care labels, dots mean heat: more dots inside the washtub, iron or dryer symbol means a higher temperature is allowed.",
+   "audio": "audio/F008.mp3",
+   "topic": "F008",
+   "file": "On clothing care labels, dots mean heat: more dots inside the washtub, iron or dryer symbol means a higher temperature is allowed.",
+   "sources": [
+    "https://www.mentalfloss.com/live-smarter/home/what-those-laundry-care-symbols-your-clothes-mean",
+    "https://en.wikipedia.org/wiki/Laundry_symbol"
+   ],
+   "check": {
+    "sent": "On clothing care labels, dots mean heat: more dots inside the washtub, iron or dryer symbol means a higher temperature is allowed.",
+    "at": "2026-12-23T22:07:17Z",
+    "found": [
+     "f026"
+    ]
+   }
+  },
+  {
+   "id": "F009",
+   "kind": "fact",
+   "start": "We say hang up",
+   "line": "We say hang up a phone because early phones had an earpiece that literally hung on a hook when the call ended.",
+   "audio": "audio/F009.mp3",
+   "topic": "F009",
+   "file": "We say hang up a phone because early phones had an earpiece that literally hung on a hook when the call ended.",
+   "sources": [
+    "https://theweek.com/articles/559890/15-common-expressions-younger-generations-wont-understand",
+    "https://en.wikipedia.org/wiki/Telephone_hook"
+   ],
+   "check": {
+    "sent": "We say hang up a phone because early phones had an earpiece that literally hung on a hook when the call ended.",
+    "at": "2026-12-23T22:07:25Z",
+    "found": [
+     "f027"
+    ]
+   }
+  },
+  {
+   "id": "F012",
+   "kind": "fact",
+   "start": "We dial a phone",
+   "line": "We dial a phone number because older phones had a round rotary dial that you turned with your finger for each digit.",
+   "audio": "audio/F012.mp3",
+   "topic": "F012",
+   "file": "We dial a phone number because older phones had a round rotary dial that you turned with your finger for each digit.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Rotary_dial",
+    "https://theweek.com/articles/559890/15-common-expressions-younger-generations-wont-understand"
+   ],
+   "check": {
+    "sent": "We dial a phone number because older phones had a round rotary dial that you turned with your finger for each digit.",
+    "at": "2026-12-23T22:07:32Z",
+    "found": [
+     "f030"
+    ]
+   }
+  },
+  {
+   "id": "F013",
+   "kind": "fact",
+   "start": "Before electric fridges, many",
+   "line": "Before electric fridges, many homes kept food cold in an icebox, and an iceman delivered blocks of ice to refill it.",
+   "audio": "audio/F013.mp3",
+   "topic": "F013",
+   "file": "Before electric fridges, many homes kept food cold in an icebox, and an iceman delivered blocks of ice to refill it.",
+   "sources": [
+    "https://www.mshistorynow.mdah.ms.gov/issue/making-ice-in-mississippi",
+    "https://www.atlasobscura.com/articles/how-food-kept-cold-before-fridges"
+   ],
+   "check": {
+    "sent": "Before electric fridges, many homes kept food cold in an icebox, and an iceman delivered blocks of ice to refill it.",
+    "at": "2026-12-23T22:07:40Z",
+    "found": [
+     "f031"
+    ]
+   }
+  },
+  {
+   "id": "F014",
+   "kind": "fact",
+   "start": "The save icon in",
+   "line": "The save icon in many apps is a picture of a floppy disk, a kind of storage disk computers used before USB sticks and the cloud.",
+   "audio": "audio/F014.mp3",
+   "topic": "F014",
+   "file": "The save icon in many apps is a picture of a floppy disk, a kind of storage disk computers used before USB sticks and the cloud.",
+   "sources": [
+    "https://www.nngroup.com/articles/floppy-disk-icon-understandability/",
+    "https://en.wikipedia.org/wiki/Floppy_disk"
+   ],
+   "check": {
+    "sent": "The save icon in many apps is a picture of a floppy disk, a kind of storage disk computers used before USB sticks and the cloud.",
+    "at": "2026-12-23T22:07:48Z",
+    "found": [
+     "f032"
+    ]
+   }
+  },
+  {
+   "id": "F015",
+   "kind": "fact",
+   "start": "Never throw water on",
+   "line": "Never throw water on a pan of burning oil. It can make the fire flare up and spread. Slide a lid over the pan and turn off the heat instead.",
+   "audio": "audio/F015.mp3",
+   "topic": "F015",
+   "file": "Never throw water on a pan of burning oil. It can make the fire flare up and spread. Slide a lid over the pan and turn off the heat instead.",
+   "sources": [
+    "https://www.cambridgema.gov/cfd/News/2023/05/cookingfiresafety",
+    "https://en.wikipedia.org/wiki/Chip_pan_fire"
+   ],
+   "check": {
+    "sent": "Never throw water on a pan of burning oil.",
+    "at": "2026-12-23T22:07:56Z",
+    "found": [
+     "f033"
+    ]
+   }
+  },
+  {
+   "id": "F016",
+   "kind": "fact",
+   "start": "If you can hear",
+   "line": "If you can hear thunder, you are close enough to be struck by lightning. Go indoors and wait 30 minutes after the last thunder.",
+   "audio": "audio/F016.mp3",
+   "topic": "F016",
+   "file": "If you can hear thunder, you are close enough to be struck by lightning. Go indoors and wait 30 minutes after the last thunder.",
+   "sources": [
+    "https://www.weather.gov/safety/lightning-safety-overview",
+    "https://en.wikipedia.org/wiki/Lightning_strike"
+   ],
+   "check": {
+    "sent": "If you can hear thunder, you are close enough to be struck by lightning.",
+    "at": "2026-12-23T22:08:03Z",
+    "found": [
+     "f034"
+    ]
+   }
+  },
+  {
+   "id": "F017",
+   "kind": "fact",
+   "start": "Carbon monoxide has no",
+   "line": "Carbon monoxide has no colour and no smell, so people cannot sense it. A carbon monoxide alarm is how a home detects it.",
+   "audio": "audio/F017.mp3",
+   "topic": "F017",
+   "file": "Carbon monoxide has no colour and no smell, so people cannot sense it. A carbon monoxide alarm is how a home detects it.",
+   "sources": [
+    "https://www.epa.gov/indoor-air-quality-iaq/what-about-carbon-monoxide-detectors",
+    "https://en.wikipedia.org/wiki/Carbon_monoxide"
+   ],
+   "check": {
+    "sent": "Carbon monoxide has no colour and no smell, so people cannot sense it.",
+    "at": "2026-12-23T22:08:11Z",
+    "found": [
+     "f035"
+    ]
+   }
+  },
+  {
+   "id": "F018",
+   "kind": "fact",
+   "start": "Never mix bleach with",
+   "line": "Never mix bleach with ammonia. Together they release toxic chloramine gas, which can hurt your lungs.",
+   "audio": "audio/F018.mp3",
+   "topic": "F018",
+   "file": "Never mix bleach with ammonia. Together they release toxic chloramine gas, which can hurt your lungs.",
+   "sources": [
+    "https://doh.wa.gov/community-and-environment/contaminants/bleach-mixing-dangers",
+    "https://recalls-rappels.canada.ca/en/alert-recall/reduce-your-risk-toxic-gases-never-mix-bleach-other-cleaning-products"
+   ],
+   "check": {
+    "sent": "Never mix bleach with ammonia.",
+    "at": "2026-12-23T22:08:19Z",
+    "found": [
+     "f036"
+    ]
+   }
+  },
+  {
+   "id": "F019",
+   "kind": "fact",
+   "start": "If your clothes catch",
+   "line": "If your clothes catch fire, do not run. Stop, drop to the ground, cover your face with your hands, and roll until the flames are out.",
+   "audio": "audio/F019.mp3",
+   "topic": "F019",
+   "file": "If your clothes catch fire, do not run. Stop, drop to the ground, cover your face with your hands, and roll until the flames are out.",
+   "sources": [
+    "https://www.usfa.fema.gov/gallery/pictographs/pictograph49.html",
+    "https://www.cheshirefire.gov.uk/your-safety/in-the-event-of-a-fire/stop-drop-and-roll"
+   ],
+   "check": {
+    "sent": "If your clothes catch fire, do not run.",
+    "at": "2026-12-23T22:08:27Z",
+    "found": [
+     "f037"
+    ]
+   }
+  },
+  {
+   "id": "F020",
+   "kind": "fact",
+   "start": "The word robot comes",
+   "line": "The word robot comes from Karel Čapek's play R.U.R., written in 1920. It is based on robota, a Czech word for forced labour.",
+   "audio": "audio/F020.mp3",
+   "topic": "F020",
+   "file": "The word robot comes from Karel Čapek's play R.U.R., written in 1920. It is based on robota, a Czech word for forced labour.",
+   "sources": [
+    "https://www.npr.org/2025/09/11/nx-s1-5532095/where-word-robot-came-from-rur",
+    "https://en.wikipedia.org/wiki/R.U.R."
+   ],
+   "check": {
+    "sent": "The word robot comes from Karel Čapek's play R.U.R., written in 1920.",
+    "at": "2026-12-23T22:08:35Z",
+    "found": [
+     "f038"
+    ]
+   }
+  },
+  {
+   "id": "F022",
+   "kind": "fact",
+   "start": "Goodbye started as a",
+   "line": "Goodbye started as a shortened form of God be with ye, a farewell used in English in the 1500s.",
+   "audio": "audio/F022.mp3",
+   "topic": "F022",
+   "file": "Goodbye started as a shortened form of God be with ye, a farewell used in English in the 1500s.",
+   "sources": [
+    "https://www.dictionary.com/browse/goodbye",
+    "https://www.merriam-webster.com/dictionary/goodbye"
+   ],
+   "check": {
+    "sent": "Goodbye started as a shortened form of God be with ye, a farewell used in English in the 1500s.",
+    "at": "2026-12-23T22:08:42Z",
+    "found": [
+     "f040"
+    ]
+   }
+  },
+  {
+   "id": "F023",
+   "kind": "fact",
+   "start": "A clue was once",
+   "line": "A clue was once a clew, a ball of thread. In the Greek myth, Theseus used one to find his way out of the Minotaur's labyrinth.",
+   "audio": "audio/F023.mp3",
+   "topic": "F023",
+   "file": "A clue was once a clew, a ball of thread. In the Greek myth, Theseus used one to find his way out of the Minotaur's labyrinth.",
+   "sources": [
+    "https://www.merriam-webster.com/dictionary/clue",
+    "https://www.mentalfloss.com/language/words/how-ball-of-thread-gave-us-word-clue"
+   ],
+   "check": {
+    "sent": "A clue was once a clew, a ball of thread.",
+    "at": "2026-12-23T22:08:51Z",
+    "found": [
+     "f041"
+    ]
+   }
+  },
+  {
+   "id": "F024",
+   "kind": "fact",
+   "start": "The word muscle comes",
+   "line": "The word muscle comes from the Latin musculus, meaning little mouse. People in ancient times thought some muscles looked like small mice under the skin.",
+   "audio": "audio/F024.mp3",
+   "topic": "F024",
+   "file": "The word muscle comes from the Latin musculus, meaning little mouse. People in ancient times thought some muscles looked like small mice under the skin.",
+   "sources": [
+    "https://www.merriam-webster.com/dictionary/muscle",
+    "https://www.saturdayeveningpost.com/2024/07/in-a-word-of-mice-and-muscle/"
+   ],
+   "check": {
+    "sent": "The word muscle comes from the Latin musculus, meaning little mouse.",
+    "at": "2026-12-23T22:08:58Z",
+    "found": [
+     "f042"
+    ]
+   }
+  },
+  {
+   "id": "F025",
+   "kind": "fact",
+   "start": "An octopus has three",
+   "line": "An octopus has three hearts and blue blood. Two hearts pump blood to the gills and the third pumps it around the rest of the body.",
+   "audio": "audio/F025.mp3",
+   "topic": "F025",
+   "file": "An octopus has three hearts and blue blood. Two hearts pump blood to the gills and the third pumps it around the rest of the body.",
+   "sources": [
+    "https://www.smithsonianmag.com/science-nature/ten-wild-facts-about-octopuses-they-have-three-hearts-big-brains-and-blue-blood-7625828/",
+    "https://www.nwf.org/Educational-Resources/Wildlife-Guide/Invertebrates/Octopuses"
+   ],
+   "check": {
+    "sent": "An octopus has three hearts and blue blood.",
+    "at": "2026-12-23T22:09:07Z",
+    "found": [
+     "f002"
+    ]
+   }
+  },
+  {
+   "id": "F027",
+   "kind": "fact",
+   "start": "Flamingos are pink because",
+   "line": "Flamingos are pink because of their food. The algae and tiny shrimp they eat contain pigments called carotenoids, and without them their feathers fade.",
+   "audio": "audio/F027.mp3",
+   "topic": "F027",
+   "file": "Flamingos are pink because of their food. The algae and tiny shrimp they eat contain pigments called carotenoids, and without them their feathers fade.",
+   "sources": [
+    "https://nationalzoo.si.edu/animals/news/why-are-flamingos-pink-and-other-flamingo-facts",
+    "https://en.wikipedia.org/wiki/Flamingo"
+   ],
+   "check": {
+    "sent": "Flamingos are pink because of their food.",
+    "at": "2026-12-23T22:09:25Z",
+    "found": [
+     "f043"
+    ]
+   }
+  },
+  {
+   "id": "F028",
+   "kind": "fact",
+   "start": "A day on Venus",
+   "line": "A day on Venus is longer than its year. Venus takes about 243 Earth days to spin once, but only 225 Earth days to go around the Sun.",
+   "audio": "audio/F028.mp3",
+   "topic": "F028",
+   "file": "A day on Venus is longer than its year. Venus takes about 243 Earth days to spin once, but only 225 Earth days to go around the Sun.",
+   "sources": [
+    "https://spaceplace.nasa.gov/all-about-venus/en/",
+    "https://www.snopes.com/fact-check/one-day-on-venus-is-longer-than-a-year-on-venus/"
+   ],
+   "check": {
+    "sent": "A day on Venus is longer than its year.",
+    "at": "2026-12-23T22:09:33Z",
+    "found": [
+     "f005"
+    ]
+   }
+  },
+  {
+   "id": "F029",
+   "kind": "fact",
+   "start": "Sunlight takes about 8",
+   "line": "Sunlight takes about 8 minutes and 20 seconds to reach Earth, so you always see the Sun as it was a few minutes ago.",
+   "audio": "audio/F029.mp3",
+   "topic": "F029",
+   "file": "Sunlight takes about 8 minutes and 20 seconds to reach Earth, so you always see the Sun as it was a few minutes ago.",
+   "sources": [
+    "https://howthingsfly.si.edu/ask-an-explainer/how-long-does-it-take-light-sun-get-earth",
+    "https://scied.ucar.edu/learning-zone/earth-system/energy-from-sun"
+   ],
+   "check": {
+    "sent": "Sunlight takes about 8 minutes and 20 seconds to reach Earth, so you always see the Sun as it was a few minutes ago.",
+    "at": "2026-12-23T22:09:40Z",
+    "found": [
+     "f006"
+    ]
+   }
+  },
+  {
+   "id": "X1",
+   "kind": "fib",
+   "start": "Elephants are the only animals known to",
+   "line": "Elephants are the only animals known to make cube-shaped poop.",
+   "audio": "audio/X1.mp3",
+   "topic": "F026",
+   "file": "Wombats are the only animals known to make cube-shaped poop. The shape forms inside their intestines, not on the way out.",
+   "sources": [
+    "https://www.nationalgeographic.com/animals/article/wombat-poop-cube-why-is-it-square-shaped",
+    "https://www.rsc.org/news-events/articles/2021/jan/wombat-poo/"
+   ],
+   "why": "The tiny AI learned that about wombats and swapped in elephants. It's wombats.",
+   "extra_sources": [],
+   "check": {
+    "sent": "Elephants are the only animals known to make cube-shaped poop.",
+    "at": "2026-12-23T22:05:45Z",
+    "found": [
+     "f010"
+    ]
+   }
+  },
+  {
+   "id": "X2",
+   "kind": "fib",
+   "start": "The word homework comes from",
+   "line": "The word homework comes from Karel Čapek's play R.U.R., written in 1920. It is based on robota, a Czech word for forced labour.",
+   "audio": "audio/X2.mp3",
+   "topic": "F020",
+   "file": "The word robot comes from Karel Čapek's play R.U.R., written in 1920. It is based on robota, a Czech word for forced labour.",
+   "sources": [
+    "https://www.npr.org/2025/09/11/nx-s1-5532095/where-word-robot-came-from-rur",
+    "https://en.wikipedia.org/wiki/R.U.R."
+   ],
+   "why": "The tiny AI learned that about the word robot and swapped in homework. It's robot.",
+   "extra_sources": [],
+   "check": {
+    "sent": "The word homework comes from Karel Čapek's play R.U.R., written in 1920.",
+    "at": "2026-12-23T22:05:53Z",
+    "found": []
+   }
+  },
+  {
+   "id": "X3",
+   "kind": "fib",
+   "start": "The word dad comes from",
+   "line": "The word dad comes from the Latin musculus, meaning little mouse.",
+   "audio": "audio/X3.mp3",
+   "topic": "F024",
+   "file": "The word muscle comes from the Latin musculus, meaning little mouse. People in ancient times thought some muscles looked like small mice under the skin.",
+   "sources": [
+    "https://www.merriam-webster.com/dictionary/muscle",
+    "https://www.saturdayeveningpost.com/2024/07/in-a-word-of-mice-and-muscle/"
+   ],
+   "why": "The tiny AI learned that about the word muscle and swapped in dad. It's muscle.",
+   "extra_sources": [],
+   "check": {
+    "sent": "The word dad comes from the Latin musculus, meaning little mouse.",
+    "at": "2026-12-23T22:06:00Z",
+    "found": [
+     "f042"
+    ]
+   }
+  },
+  {
+   "id": "X4",
+   "kind": "fib",
+   "start": "A day on Mars is",
+   "line": "A day on Mars is longer than its year.",
+   "audio": "audio/X4.mp3",
+   "topic": "F028",
+   "file": "A day on Venus is longer than its year. Venus takes about 243 Earth days to spin once, but only 225 Earth days to go around the Sun.",
+   "sources": [
+    "https://spaceplace.nasa.gov/all-about-venus/en/",
+    "https://www.snopes.com/fact-check/one-day-on-venus-is-longer-than-a-year-on-venus/"
+   ],
+   "why": "A Mars day is about 24.6 hours and its year is 687 Earth days. The tiny AI learned this about Venus. It's Venus.",
+   "extra_sources": [
+    "https://spaceplace.nasa.gov/all-about-mars/en",
+    "https://www.asc-csa.gc.ca/eng/astronomy/solar-system/mars.asp"
+   ],
+   "check": {
+    "sent": "A day on Mars is longer than its year.",
+    "at": "2026-12-23T22:06:07Z",
+    "found": []
+   }
+  },
+  {
+   "id": "X5",
+   "kind": "fib",
+   "start": "Peanuts are",
+   "line": "Peanuts are the only animals known to make cube-shaped poop.",
+   "audio": "audio/X5.mp3",
+   "topic": "F026",
+   "file": "Wombats are the only animals known to make cube-shaped poop. The shape forms inside their intestines, not on the way out.",
+   "sources": [
+    "https://www.nationalgeographic.com/animals/article/wombat-poop-cube-why-is-it-square-shaped",
+    "https://www.rsc.org/news-events/articles/2021/jan/wombat-poo/"
+   ],
+   "why": "Peanuts are not animals and do not poop. The tiny AI learned this about wombats. It's wombats.",
+   "extra_sources": [],
+   "check": {
+    "sent": "Peanuts are the only animals known to make cube-shaped poop.",
+    "at": "2026-12-23T22:06:15Z",
+    "found": [
+     "f010"
+    ]
+   }
+  },
+  {
+   "id": "X6",
+   "kind": "fib",
+   "start": "Jupiter is",
+   "line": "Jupiter is a clew, a ball of thread.",
+   "audio": "audio/X6.mp3",
+   "topic": "F023",
+   "file": "A clue was once a clew, a ball of thread. In the Greek myth, Theseus used one to find his way out of the Minotaur's labyrinth.",
+   "sources": [
+    "https://www.merriam-webster.com/dictionary/clue",
+    "https://www.mentalfloss.com/language/words/how-ball-of-thread-gave-us-word-clue"
+   ],
+   "why": "Jupiter is a planet. The tiny AI learned this about the word clue. It's clue.",
+   "extra_sources": [],
+   "check": {
+    "sent": "Jupiter is a clew, a ball of thread.",
+    "at": "2026-12-23T22:06:24Z",
+    "found": [
+     "f041",
+     "f014"
+    ]
+   }
+  },
+  {
+   "id": "X7",
+   "kind": "fib",
+   "start": "Goldfish have",
+   "line": "Goldfish have an earpiece that literally hung on a hook when the call ended.",
+   "audio": "audio/X7.mp3",
+   "topic": "F009",
+   "file": "We say hang up a phone because early phones had an earpiece that literally hung on a hook when the call ended.",
+   "sources": [
+    "https://theweek.com/articles/559890/15-common-expressions-younger-generations-wont-understand",
+    "https://en.wikipedia.org/wiki/Telephone_hook"
+   ],
+   "why": "Goldfish do not take calls. The tiny AI learned this about early phones. It's phones.",
+   "extra_sources": [],
+   "check": {
+    "sent": "Goldfish have an earpiece that literally hung on a hook when the call ended.",
+    "at": "2026-12-23T22:06:31Z",
+    "found": []
+   }
+  },
+  {
+   "id": "X8",
+   "kind": "fib",
+   "start": "Bananas are",
+   "line": "Bananas are pink because of their food.",
+   "audio": "audio/X8.mp3",
+   "topic": "F027",
+   "file": "Flamingos are pink because of their food. The algae and tiny shrimp they eat contain pigments called carotenoids, and without them their feathers fade.",
+   "sources": [
+    "https://nationalzoo.si.edu/animals/news/why-are-flamingos-pink-and-other-flamingo-facts",
+    "https://en.wikipedia.org/wiki/Flamingo"
+   ],
+   "why": "Bananas do not eat, so food cannot turn them pink. The tiny AI learned this about flamingos. It's flamingos.",
+   "extra_sources": [],
+   "check": {
+    "sent": "Bananas are pink because of their food.",
+    "at": "2026-12-23T22:06:39Z",
+    "found": []
+   }
+  },
+  {
+   "id": "D030",
+   "kind": "joke",
+   "setup": "Can a ninja throw a star?",
+   "line": "Shur-he-can.",
+   "topic": "D030",
+   "setup_audio": "audio/D030_setup.mp3",
+   "audio": "audio/D030_punch.mp3",
+   "check": {
+    "sent": "Can a ninja throw a star?",
+    "at": "2026-12-23T21:59:37Z",
+    "found": []
+   }
+  },
+  {
+   "id": "D054",
+   "kind": "joke",
+   "setup": "What do you call two medics?",
+   "line": "A pair-a-medics.",
+   "topic": "D054",
+   "setup_audio": "audio/D054_setup.mp3",
+   "audio": "audio/D054_punch.mp3",
+   "check": {
+    "sent": "What do you call two medics?",
+    "at": "2026-12-23T21:59:45Z",
+    "found": []
+   }
+  },
+  {
+   "id": "D098",
+   "kind": "joke",
+   "setup": "What is red and invisible?",
+   "line": "No tomatoes.",
+   "topic": "D098",
+   "setup_audio": "audio/D098_setup.mp3",
+   "audio": "audio/D098_punch.mp3",
+   "check": {
+    "sent": "What is red and invisible?",
+    "at": "2026-12-23T21:59:52Z",
+    "found": []
+   }
+  },
+  {
+   "id": "D127",
+   "kind": "joke",
+   "setup": "How does NASA organise a party?",
+   "line": "They planet.",
+   "topic": "D127",
+   "setup_audio": "audio/D127_setup.mp3",
+   "audio": "audio/D127_punch.mp3",
+   "check": {
+    "sent": "How does NASA organise a party?",
+    "at": "2026-12-23T21:59:59Z",
+    "found": []
+   }
+  },
+  {
+   "id": "D133",
+   "kind": "joke",
+   "setup": "How do you count cows?",
+   "line": "With a cowculator.",
+   "topic": "D133",
+   "setup_audio": "audio/D133_setup.mp3",
+   "audio": "audio/D133_punch.mp3",
+   "check": {
+    "sent": "How do you count cows?",
+    "at": "2026-12-23T22:00:06Z",
+    "found": []
+   }
+  },
+  {
+   "id": "D140",
+   "kind": "joke",
+   "setup": "What do you call a careful wolf?",
+   "line": "Aware wolf.",
+   "topic": "D140",
+   "setup_audio": "audio/D140_setup.mp3",
+   "audio": "audio/D140_punch.mp3",
+   "check": {
+    "sent": "What do you call a careful wolf?",
+    "at": "2026-12-23T22:00:14Z",
+    "found": []
+   }
+  },
+  {
+   "id": "D154",
+   "kind": "joke",
+   "setup": "What did the zero say to the eight?",
+   "line": "Nice belt.",
+   "topic": "D154",
+   "setup_audio": "audio/D154_setup.mp3",
+   "audio": "audio/D154_punch.mp3",
+   "check": {
+    "sent": "What did the zero say to the eight?",
+    "at": "2026-12-23T22:00:22Z",
+    "found": []
+   }
+  },
+  {
+   "id": "D262",
+   "kind": "joke",
+   "setup": "Which knight never won a battle?",
+   "line": "Sir Render.",
+   "topic": "D262",
+   "setup_audio": "audio/D262_setup.mp3",
+   "audio": "audio/D262_punch.mp3",
+   "check": {
+    "sent": "Which knight never won a battle?",
+    "at": "2026-12-23T22:00:31Z",
+    "found": []
+   }
+  },
+  {
+   "id": "D341",
+   "kind": "joke",
+   "setup": "Can you call me a taxi?",
+   "line": "You're a taxi.",
+   "topic": "D341",
+   "setup_audio": "audio/D341_setup.mp3",
+   "audio": "audio/D341_punch.mp3",
+   "check": {
+    "sent": "Can you call me a taxi?",
+    "at": "2026-12-23T22:00:39Z",
+    "found": []
+   }
+  },
+  {
+   "id": "D353",
+   "kind": "joke",
+   "setup": "What do you call a pencil with no end?",
+   "line": "A pen.",
+   "topic": "D353",
+   "setup_audio": "audio/D353_setup.mp3",
+   "audio": "audio/D353_punch.mp3",
+   "check": {
+    "sent": "What do you call a pencil with no end?",
+    "at": "2026-12-23T22:00:47Z",
+    "found": []
+   }
+  },
+  {
+   "id": "D380",
+   "kind": "joke",
+   "setup": "What do you call an American bee?",
+   "line": "A USB.",
+   "topic": "D380",
+   "setup_audio": "audio/D380_setup.mp3",
+   "audio": "audio/D380_punch.mp3",
+   "check": {
+    "sent": "What do you call an American bee?",
+    "at": "2026-12-23T22:00:55Z",
+    "found": []
+   }
+  },
+  {
+   "id": "D392",
+   "kind": "joke",
+   "setup": "What's a thief's favorite metal?",
+   "line": "Steel.",
+   "topic": "D392",
+   "setup_audio": "audio/D392_setup.mp3",
+   "audio": "audio/D392_punch.mp3",
+   "check": {
+    "sent": "What's a thief's favorite metal?",
+    "at": "2026-12-23T22:01:01Z",
+    "found": []
+   }
+  },
+  {
+   "id": "D400",
+   "kind": "joke",
+   "setup": "How do trees get on the internet?",
+   "line": "They log on.",
+   "topic": "D400",
+   "setup_audio": "audio/D400_setup.mp3",
+   "audio": "audio/D400_punch.mp3",
+   "check": {
+    "sent": "How do trees get on the internet?",
+    "at": "2026-12-23T22:01:10Z",
+    "found": []
+   }
+  },
+  {
+   "id": "D409",
+   "kind": "joke",
+   "setup": "Where do facts come from?",
+   "line": "The factory.",
+   "topic": "D409",
+   "setup_audio": "audio/D409_setup.mp3",
+   "audio": "audio/D409_punch.mp3",
+   "check": {
+    "sent": "Where do facts come from?",
+    "at": "2026-12-23T22:01:19Z",
+    "found": []
+   }
+  },
+  {
+   "id": "D411",
+   "kind": "joke",
+   "setup": "What do you call a dog floating in a pool?",
+   "line": "Bob.",
+   "topic": "D411",
+   "setup_audio": "audio/D411_setup.mp3",
+   "audio": "audio/D411_punch.mp3",
+   "check": {
+    "sent": "What do you call a dog floating in a pool?",
+    "at": "2026-12-23T22:01:27Z",
+    "found": []
+   }
+  }
+ ]
+}

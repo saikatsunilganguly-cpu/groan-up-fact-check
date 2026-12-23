@@ -3,34 +3,29 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Groan-Up Fact Check</title>
-  <meta name="description" content="A dad-joke fact checker that only answers from its fact file.">
-  <link rel="icon" href="/static/favicon.svg" type="image/svg+xml">
+  <title>Ask Nova: Groan-Up Fact Check</title>
+  <meta name="description" content="Ask a question. Nova answers only from a file of checked facts, or says she can't.">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/fonts/fonts.css">
   <link rel="stylesheet" href="/static/style.css">
 </head>
 <body>
 <main>
-  <p><a href="/">&larr; Back to Dad, Nova and Leo</a></p>
+  <p class="back"><a href="/">Back to the game</a></p>
   <header>
-    <h1>The Groan Files</h1>
-    <button type="button" id="motion" aria-pressed="false">Motion: on</button>
+    <img src="/img_nova.webp" alt="" id="nova" width="84" height="84">
+    <div>
+      <h1>Ask Nova</h1>
+      <p><strong>No file, no answer.</strong></p>
+    </div>
   </header>
-
-  <div class="intro">
-    <svg id="mascot" viewBox="0 0 100 100" role="img" aria-label="Inspector Sigh, the mascot">
-      <circle cx="50" cy="54" r="40" fill="#ffd27a"/><path d="M14 40 Q50 -6 86 40 Z" fill="#2f4858"/><rect x="10" y="37" width="80" height="7" rx="3.5" fill="#1f333f"/>
-      <g class="eyes"><circle cx="36" cy="54" r="10" fill="#fff" stroke="#1f333f" stroke-width="3"/><circle cx="64" cy="54" r="10" fill="#fff" stroke="#1f333f" stroke-width="3"/><circle cx="37" cy="55" r="4" fill="#1f333f"/><circle cx="63" cy="55" r="4" fill="#1f333f"/></g>
-      <path d="M46 53 h8" stroke="#1f333f" stroke-width="3"/><path d="M50 68 C40 62 28 70 24 66 C28 82 44 80 50 72 C56 80 72 82 76 66 C72 70 60 62 50 68Z" fill="#6b4226"/>
-    </svg>
-    <p>Inspector Sigh. <strong>No file, no answer.</strong></p>
-  </div>
   <p id="practice" class="note" hidden>Practice mode: no model is connected, so leads are unchecked.</p>
 
   <form id="ask">
     <label for="question">Your question</label>
     <div class="row">
       <input id="question" name="question" maxlength="200" autocomplete="off" required placeholder="Do octopuses have hearts?">
-      <button type="submit" id="go">Investigate</button>
+      <button type="submit" id="go">Check the files</button>
     </div>
   </form>
   <div class="samples" aria-label="Sample questions">
@@ -40,21 +35,22 @@
   </div>
 
   <section id="case" aria-label="Current case">
-    <div id="asked" class="card typed" hidden></div>
+    <div id="asked" class="card" hidden></div>
     <div id="searching" hidden>
-      <div class="card back"></div><div class="card back two"></div>
-      <div class="card riffle typed">Searching the files</div>
+      <div class="card back-card"></div><div class="card back-card two"></div>
+      <div class="card riffle">Checking the files</div>
     </div>
-    <div id="result" class="card typed" hidden>
-      <div id="facts" aria-hidden="true"></div>
-      <p id="pulled"></p>
+    <div id="result" class="card" hidden>
       <div id="stamp"></div>
+      <div id="facts" aria-hidden="true"></div>
+      <p id="compare" hidden>Compare this with what you asked. A file on the topic doesn't mean your version is right.</p>
+      <p id="pulled"></p>
     </div>
-    <button type="button" id="flip" hidden>Flip the card for the punchline</button>
+    <button type="button" id="flip" hidden>Hear Dad's joke about it</button>
     <div id="joke" hidden></div>
     <div id="votes" hidden>
-      <button type="button" data-reply="Groan noted. My work here is done.">Groan</button>
-      <button type="button" data-reply="A chuckle! I will be insufferable.">Chuckle</button>
+      <button type="button" data-reply="Groan noted. Dad is thrilled.">Groan</button>
+      <button type="button" data-reply="You laughed. Dad will be unbearable.">Laugh</button>
     </div>
     <p id="vote-reply" role="status"></p>
     <p id="announce" class="sr" aria-live="polite"></p>
@@ -62,7 +58,8 @@
 
   <footer>
     <p id="scope"></p>
-    <p>Answers come only from a small hand-picked file. The stamp means the question matched a fact in it, not that the whole internet agrees.</p>
+    <p>Answers come only from a small file of facts, each with two sources.</p>
+    <button type="button" id="motion" aria-pressed="false">Motion: on</button>
   </footer>
 </main>
 <script src="/static/app.js"></script>
