@@ -43,6 +43,7 @@
     {"type": "direct", "question": "What does a clue have to do with a ball of thread?", "expected": "f041"},
     {"type": "direct", "question": "What does your muscle have to do with a mouse?", "expected": "f042"},
     {"type": "direct", "question": "Why are flamingos pink?", "expected": "f043"},
+    {"type": "direct", "question": "What happens if you only pay the minimum on a credit card?", "expected": "f044"},
 
     {"type": "paraphrase", "question": "How many hearts does an octopus pump blood with?", "expected": "f002"},
     {"type": "paraphrase", "question": "Which fruit is botanically a berry, the banana or the strawberry?", "expected": "f004"},

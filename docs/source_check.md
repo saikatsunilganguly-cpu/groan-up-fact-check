@@ -16,7 +16,6 @@ These are not on the site or in the checker. They can return once two sources ar
 | Fact | Why |
 |---|---|
 | "Sea otters sometimes hold paws while they sleep so they do not drift apart." (was f012) | No second source. discovermagazine.com and dmns.org refused the request (403), nwf.org had no page, and Wikipedia shows only a photo of otters holding paws, not the reason. |
-| "Paying only the minimum on a credit card ..." (F004) | Only experian.com could be read. canada.ca failed with a network error on every try. |
 | "A car's recommended tire pressure is on a sticker ..." (F005) | nhtsa.gov and canadiantire.ca both refused the request (403). |
 
 ## Sources that did not load or did not support the fact
@@ -25,7 +24,7 @@ These are not on the site or in the checker. They can return once two sources ar
 |---|---|---|---|
 | F002 compound interest | fdic.gov | 403 | en.wikipedia.org |
 | F003 inflation | imf.org, weforum.org | both 403 | en.wikipedia.org, merriam-webster.com |
-| F004 card minimum | canada.ca | network error | fact left out |
+| F004 card minimum | canada.ca | network error | consumerfinance.gov |
 | F005 tire pressure | nhtsa.gov, canadiantire.ca | both 403 | fact left out |
 | F008 laundry dots | extension.iastate.edu | 404 | mentalfloss.com |
 | F008 laundry dots | whirlpool.com | 403 | en.wikipedia.org |
@@ -113,3 +112,4 @@ where usgs says "about 9 percent".
 | f041 | F023 | A clue was once a clew, a ball of thread. In the Greek myth, Theseus used one to find his way out of the Minotaur's labyrinth. | [merriam-webster.com](https://www.merriam-webster.com/dictionary/clue) · [mentalfloss.com](https://www.mentalfloss.com/language/words/how-ball-of-thread-gave-us-word-clue) |
 | f042 | F024 | The word muscle comes from the Latin musculus, meaning little mouse. People in ancient times thought some muscles looked like small mice under the skin. | [merriam-webster.com](https://www.merriam-webster.com/dictionary/muscle) · [saturdayeveningpost.com](https://www.saturdayeveningpost.com/2024/07/in-a-word-of-mice-and-muscle/) |
 | f043 | F027 | Flamingos are pink because of their food. The algae and tiny shrimp they eat contain pigments called carotenoids, and without them their feathers fade. | [nationalzoo.si.edu](https://nationalzoo.si.edu/animals/news/why-are-flamingos-pink-and-other-flamingo-facts) · [en.wikipedia.org](https://en.wikipedia.org/wiki/Flamingo) |
+| f044 | F004 | Paying only the minimum on a credit card means interest keeps charging on what is left, so the debt takes longer to clear and costs more overall. | [consumerfinance.gov](https://files.consumerfinance.gov/f/documents/cfpb_adult-fin-ed_paying-more-than-minimum_bookmark.pdf) · [experian.com](https://www.experian.com/blogs/ask-experian/what-happens-if-you-only-pay-the-minimum-amount-due/) |

@@ -36,6 +36,18 @@
   "verified": "2026-12-23"
  },
  {
+  "id": "F004",
+  "category": "money",
+  "category_name": "Money",
+  "question": "What happens if you only pay the minimum on a credit card?",
+  "text": "Paying only the minimum on a credit card means interest keeps charging on what is left, so the debt takes longer to clear and costs more overall.",
+  "sources": [
+   "https://files.consumerfinance.gov/f/documents/cfpb_adult-fin-ed_paying-more-than-minimum_bookmark.pdf",
+   "https://www.experian.com/blogs/ask-experian/what-happens-if-you-only-pay-the-minimum-amount-due/"
+  ],
+  "verified": "2026-12-23"
+ },
+ {
   "id": "F006",
   "category": "practical_life_skills",
   "category_name": "Life skills",
