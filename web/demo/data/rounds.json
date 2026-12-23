@@ -530,88 +530,146 @@
    }
   },
   {
-   "id": "X5",
+   "id": "X9",
    "kind": "fib",
-   "start": "Peanuts are",
-   "line": "Peanuts are the only animals known to make cube-shaped poop.",
-   "audio": "audio/X5.mp3",
-   "topic": "F026",
-   "file": "Wombats are the only animals known to make cube-shaped poop. The shape forms inside their intestines, not on the way out.",
+   "start": "Hello started as",
+   "line": "Hello started as a shortened form of God be with ye, a farewell used in English in the 1500s.",
+   "audio": "audio/X9.mp3",
+   "topic": "F022",
+   "file": "Goodbye started as a shortened form of God be with ye, a farewell used in English in the 1500s.",
    "sources": [
-    "https://www.nationalgeographic.com/animals/article/wombat-poop-cube-why-is-it-square-shaped",
-    "https://www.rsc.org/news-events/articles/2021/jan/wombat-poo/"
+    "https://www.dictionary.com/browse/goodbye",
+    "https://www.merriam-webster.com/dictionary/goodbye"
    ],
-   "why": "Peanuts are not animals and do not poop. The tiny AI learned this about wombats. It's wombats.",
-   "extra_sources": [],
+   "why": "Hello grew out of older shouts for attention, like hallo and hollo. The tiny AI learned this about goodbye. It's goodbye.",
+   "extra_sources": [
+    "https://www.etymonline.com/word/hallo",
+    "https://www.dictionary.com/e/hello/"
+   ],
    "check": {
-    "sent": "Peanuts are the only animals known to make cube-shaped poop.",
-    "at": "2026-12-23T22:06:15Z",
+    "sent": "Hello started as a shortened form of God be with ye, a farewell used in English in the 1500s.",
+    "at": "2026-12-23T23:08:02Z",
     "found": [
-     "f010"
+     "f040"
     ]
    }
   },
   {
-   "id": "X6",
+   "id": "X10",
    "kind": "fib",
-   "start": "Jupiter is",
-   "line": "Jupiter is a clew, a ball of thread.",
-   "audio": "audio/X6.mp3",
+   "start": "A shark has",
+   "line": "A shark has three hearts and blue blood.",
+   "audio": "audio/X10.mp3",
+   "topic": "F025",
+   "file": "An octopus has three hearts and blue blood. Two hearts pump blood to the gills and the third pumps it around the rest of the body.",
+   "sources": [
+    "https://www.smithsonianmag.com/science-nature/ten-wild-facts-about-octopuses-they-have-three-hearts-big-brains-and-blue-blood-7625828/",
+    "https://www.nwf.org/Educational-Resources/Wildlife-Guide/Invertebrates/Octopuses"
+   ],
+   "why": "A shark has one heart. The tiny AI learned this about the octopus. It's the octopus.",
+   "extra_sources": [
+    "https://www.heart.org/en/news/2024/07/08/what-can-sharks-teach-us-about-our-hearts",
+    "https://byjus.com/neet-questions/how-many-hearts-does-a-shark-have"
+   ],
+   "check": {
+    "sent": "A shark has three hearts and blue blood.",
+    "at": "2026-12-23T23:08:04Z",
+    "found": [
+     "f002",
+     "f011"
+    ]
+   }
+  },
+  {
+   "id": "X11",
+   "kind": "fib",
+   "start": "A day on Jupiter is",
+   "line": "A day on Jupiter is longer than its year.",
+   "audio": "audio/X11.mp3",
+   "topic": "F028",
+   "file": "A day on Venus is longer than its year. Venus takes about 243 Earth days to spin once, but only 225 Earth days to go around the Sun.",
+   "sources": [
+    "https://spaceplace.nasa.gov/all-about-venus/en/",
+    "https://www.snopes.com/fact-check/one-day-on-venus-is-longer-than-a-year-on-venus/"
+   ],
+   "why": "A Jupiter day lasts about 10 hours and its year about 12 Earth years. The tiny AI learned this about Venus. It's Venus.",
+   "extra_sources": [
+    "https://science.nasa.gov/jupiter/jupiter-facts/",
+    "https://www.esa.int/Science_Exploration/Space_Science/Juice/Facts_about_Jupiter"
+   ],
+   "check": {
+    "sent": "A day on Jupiter is longer than its year.",
+    "at": "2026-12-23T23:08:05Z",
+    "found": []
+   }
+  },
+  {
+   "id": "X12",
+   "kind": "fib",
+   "start": "The word salary comes from",
+   "line": "The word salary comes from Karel Čapek's play R.U.R., written in 1920. It is based on robota, a Czech word for forced labour.",
+   "audio": "audio/X12.mp3",
+   "topic": "F020",
+   "file": "The word robot comes from Karel Čapek's play R.U.R., written in 1920. It is based on robota, a Czech word for forced labour.",
+   "sources": [
+    "https://www.npr.org/2025/09/11/nx-s1-5532095/where-word-robot-came-from-rur",
+    "https://en.wikipedia.org/wiki/R.U.R."
+   ],
+   "why": "Salary comes from the Latin salarium. The tiny AI learned this about the word robot. It's robot.",
+   "extra_sources": [
+    "https://www.merriam-webster.com/dictionary/salary"
+   ],
+   "check": {
+    "sent": "The word salary comes from Karel Čapek's play R.U.R., written in 1920.",
+    "at": "2026-12-23T23:08:07Z",
+    "found": []
+   }
+  },
+  {
+   "id": "X13",
+   "kind": "fib",
+   "start": "A maze was once",
+   "line": "A maze was once a clew, a ball of thread.",
+   "audio": "audio/X13.mp3",
    "topic": "F023",
    "file": "A clue was once a clew, a ball of thread. In the Greek myth, Theseus used one to find his way out of the Minotaur's labyrinth.",
    "sources": [
     "https://www.merriam-webster.com/dictionary/clue",
     "https://www.mentalfloss.com/language/words/how-ball-of-thread-gave-us-word-clue"
    ],
-   "why": "Jupiter is a planet. The tiny AI learned this about the word clue. It's clue.",
-   "extra_sources": [],
+   "why": "Maze is linked to the word amaze, and once meant confusion. The tiny AI learned this about the word clue. It's clue.",
+   "extra_sources": [
+    "https://www.etymonline.com/word/maze",
+    "https://www.dictionary.com/browse/maze"
+   ],
    "check": {
-    "sent": "Jupiter is a clew, a ball of thread.",
-    "at": "2026-12-23T22:06:24Z",
+    "sent": "A maze was once a clew, a ball of thread.",
+    "at": "2026-12-23T23:08:09Z",
     "found": [
-     "f041",
-     "f014"
+     "f041"
     ]
    }
   },
   {
-   "id": "X7",
+   "id": "X14",
    "kind": "fib",
-   "start": "Goldfish have",
-   "line": "Goldfish have an earpiece that literally hung on a hook when the call ended.",
-   "audio": "audio/X7.mp3",
-   "topic": "F009",
-   "file": "We say hang up a phone because early phones had an earpiece that literally hung on a hook when the call ended.",
+   "start": "Koalas are the only animals known to",
+   "line": "Koalas are the only animals known to make cube-shaped poop.",
+   "audio": "audio/X14.mp3",
+   "topic": "F026",
+   "file": "Wombats are the only animals known to make cube-shaped poop. The shape forms inside their intestines, not on the way out.",
    "sources": [
-    "https://theweek.com/articles/559890/15-common-expressions-younger-generations-wont-understand",
-    "https://en.wikipedia.org/wiki/Telephone_hook"
+    "https://www.nationalgeographic.com/animals/article/wombat-poop-cube-why-is-it-square-shaped",
+    "https://www.rsc.org/news-events/articles/2021/jan/wombat-poo/"
    ],
-   "why": "Goldfish do not take calls. The tiny AI learned this about early phones. It's phones.",
+   "why": "The tiny AI learned that about wombats and swapped in their cousins, koalas. It's wombats.",
    "extra_sources": [],
    "check": {
-    "sent": "Goldfish have an earpiece that literally hung on a hook when the call ended.",
-    "at": "2026-12-23T22:06:31Z",
-    "found": []
-   }
-  },
-  {
-   "id": "X8",
-   "kind": "fib",
-   "start": "Bananas are",
-   "line": "Bananas are pink because of their food.",
-   "audio": "audio/X8.mp3",
-   "topic": "F027",
-   "file": "Flamingos are pink because of their food. The algae and tiny shrimp they eat contain pigments called carotenoids, and without them their feathers fade.",
-   "sources": [
-    "https://nationalzoo.si.edu/animals/news/why-are-flamingos-pink-and-other-flamingo-facts",
-    "https://en.wikipedia.org/wiki/Flamingo"
-   ],
-   "why": "Bananas do not eat, so food cannot turn them pink. The tiny AI learned this about flamingos. It's flamingos.",
-   "extra_sources": [],
-   "check": {
-    "sent": "Bananas are pink because of their food.",
-    "at": "2026-12-23T22:06:39Z",
-    "found": []
+    "sent": "Koalas are the only animals known to make cube-shaped poop.",
+    "at": "2026-12-23T23:08:11Z",
+    "found": [
+     "f010"
+    ]
    }
   },
   {

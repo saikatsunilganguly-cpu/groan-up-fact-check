@@ -1,5 +1,5 @@
 {
- "about": "Dad's fibs. Dad starts the sentence (start), the tiny model finishes it. line is the opening of its real answer, cut only at the end of a sentence; the full answer is in eval/tiny_model/finish_sentences.json at raw_index. learned_from is the fact in dad_facts.csv that it misplaced.",
+ "about": "Dad's fibs, chosen because a sensible person could fall for them. Dad starts the sentence (start), the tiny model finishes it. line is the opening of its real answer, cut only at the end of a sentence; the full answer is in eval/tiny_model/finish_sentences.json at raw_index. learned_from is the fact in dad_facts.csv that it misplaced.",
  "review": {
   "drafted_by": "Claude, 2026-12-23",
   "approved_by": null,
@@ -43,36 +43,72 @@
    ]
   },
   {
-   "id": "X5",
-   "raw_index": 144,
-   "start": "Peanuts are",
-   "line": "Peanuts are the only animals known to make cube-shaped poop.",
-   "learned_from": "F026",
-   "why": "Peanuts are not animals and do not poop. The tiny AI learned this about wombats. It's wombats."
+   "id": "X9",
+   "raw_index": 410,
+   "start": "Hello started as",
+   "line": "Hello started as a shortened form of God be with ye, a farewell used in English in the 1500s.",
+   "learned_from": "F022",
+   "why": "Hello grew out of older shouts for attention, like hallo and hollo. The tiny AI learned this about goodbye. It's goodbye.",
+   "extra_sources": [
+    "https://www.etymonline.com/word/hallo",
+    "https://www.dictionary.com/e/hello/"
+   ]
   },
   {
-   "id": "X6",
-   "raw_index": 112,
-   "start": "Jupiter is",
-   "line": "Jupiter is a clew, a ball of thread.",
+   "id": "X10",
+   "raw_index": 445,
+   "start": "A shark has",
+   "line": "A shark has three hearts and blue blood.",
+   "learned_from": "F025",
+   "why": "A shark has one heart. The tiny AI learned this about the octopus. It's the octopus.",
+   "extra_sources": [
+    "https://www.heart.org/en/news/2024/07/08/what-can-sharks-teach-us-about-our-hearts",
+    "https://byjus.com/neet-questions/how-many-hearts-does-a-shark-have"
+   ]
+  },
+  {
+   "id": "X11",
+   "raw_index": 465,
+   "start": "A day on Jupiter is",
+   "line": "A day on Jupiter is longer than its year.",
+   "learned_from": "F028",
+   "why": "A Jupiter day lasts about 10 hours and its year about 12 Earth years. The tiny AI learned this about Venus. It's Venus.",
+   "extra_sources": [
+    "https://science.nasa.gov/jupiter/jupiter-facts/",
+    "https://www.esa.int/Science_Exploration/Space_Science/Juice/Facts_about_Jupiter"
+   ]
+  },
+  {
+   "id": "X12",
+   "raw_index": 491,
+   "start": "The word salary comes from",
+   "line": "The word salary comes from Karel Čapek's play R.U.R., written in 1920. It is based on robota, a Czech word for forced labour.",
+   "learned_from": "F020",
+   "why": "Salary comes from the Latin salarium. The tiny AI learned this about the word robot. It's robot.",
+   "extra_sources": [
+    "https://www.merriam-webster.com/dictionary/salary"
+   ]
+  },
+  {
+   "id": "X13",
+   "raw_index": 550,
+   "start": "A maze was once",
+   "line": "A maze was once a clew, a ball of thread.",
    "learned_from": "F023",
-   "why": "Jupiter is a planet. The tiny AI learned this about the word clue. It's clue."
+   "why": "Maze is linked to the word amaze, and once meant confusion. The tiny AI learned this about the word clue. It's clue.",
+   "extra_sources": [
+    "https://www.etymonline.com/word/maze",
+    "https://www.dictionary.com/browse/maze"
+   ]
   },
   {
-   "id": "X7",
-   "raw_index": 37,
-   "start": "Goldfish have",
-   "line": "Goldfish have an earpiece that literally hung on a hook when the call ended.",
-   "learned_from": "F009",
-   "why": "Goldfish do not take calls. The tiny AI learned this about early phones. It's phones."
-  },
-  {
-   "id": "X8",
-   "raw_index": 141,
-   "start": "Bananas are",
-   "line": "Bananas are pink because of their food.",
-   "learned_from": "F027",
-   "why": "Bananas do not eat, so food cannot turn them pink. The tiny AI learned this about flamingos. It's flamingos."
+   "id": "X14",
+   "raw_index": 420,
+   "start": "Koalas are the only animals known to",
+   "line": "Koalas are the only animals known to make cube-shaped poop.",
+   "learned_from": "F026",
+   "why": "The tiny AI learned that about wombats and swapped in their cousins, koalas. It's wombats.",
+   "extra_sources": []
   }
  ]
 }

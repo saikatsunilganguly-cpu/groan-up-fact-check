@@ -1,6 +1,6 @@
 # Groan-Up Fact Check
 
-**Fact, joke or fib?** Dad starts a sentence. A tiny AI finishes it. You make the call, then his
+**Fact or fib?** Dad starts a sentence. A tiny AI finishes it. You make the call, then his
 daughter Nova checks the files and shows the sources.
 
 **[Play it](https://groan-up-fact-check-09pr.onrender.com)** (free hosting, so the first load after a quiet spell can take up to a minute).
@@ -24,7 +24,7 @@ Led by Saikat Sunil Ganguly as a delivery project: [decisions](project/decisions
 | Who | Job | What is behind it |
 |---|---|---|
 | Dad | Says the line | The tiny model's own words, underlined on screen |
-| You and Leo | Call it: fact, joke or fib | Nothing, that's you |
+| You and Leo | Call it: fact or fib | Nothing, that's you |
 | Nova | Opens the file | A saved run of the fact checker, with its date |
 
 Every line and verdict in the game is a saved real run. `tests/test_rounds.py` fails the build if a
@@ -36,7 +36,7 @@ verdict has no saved checker run, or a fib is not the model's own words. Nova al
 |---|---|
 | Tiny model finishing the first four words of 24 facts, 4 tries each | 96 of 96 word for word |
 | Tiny model asked 70 questions plainly, 5 tries each | "I don't know" 267 times out of 350 |
-| Fact checker given 8 fibs | Backed none. 4 refused, 4 pulled a file that says otherwise |
+| Fact checker given 15 fibs | Backed none. 7 refused, 8 pulled a file that says otherwise |
 | Fact checker given 15 joke questions | Refused all 15 |
 | Fact checker given 24 true facts, first sentence only | Backed 22. Refused 2 whose files lacked a detail (left out of the game) |
 

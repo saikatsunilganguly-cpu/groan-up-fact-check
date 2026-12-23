@@ -78,12 +78,19 @@ def test_no_robot_dad():
 def test_a_thousand_games_deal_fairly():
     script = """
 const {deal} = require('./web/demo/deck.js'); const {rounds} = require('./web/demo/data/rounds.json');
+const counts = new Set();
 for (let g = 0; g < 1000; g++) { const seen = new Set();
-  for (let k = 0; k < 4; k++) { const before = new Set(seen); const h = deal(rounds, seen, Math.random);
-    const n = (x) => h.filter((r) => r.kind === x).length;
-    if (h.length !== 5 || n('fact') !== 2 || n('fib') !== 2 || n('joke') !== 1) throw Error('mix');
-    if (new Set(h.map((r) => r.topic)).size !== 5) throw Error('topic clash');
-    if (!h[0].audio) throw Error('silent start');
-    if (k < 2 && h.some((r) => before.has(r.id))) throw Error('repeat');
-  } }"""
+  for (let k = 0; k < 4; k++) { const before = new Set(seen); const {hand, joke} = deal(rounds, seen, Math.random);
+    const fibs = hand.filter((r) => r.kind === 'fib').length; counts.add(fibs);
+    if (hand.length !== 5 || hand.some((r) => r.kind === 'joke') || joke.kind !== 'joke') throw Error('mix');
+    if (new Set(hand.map((r) => r.topic)).size !== 5) throw Error('topic clash');
+    if (k < 2 && hand.some((r) => r.kind === 'fact' && before.has(r.id))) throw Error('repeat');
+  } }
+if ([...counts].sort().join() !== '2,3') throw Error('fib count');"""
     subprocess.run(["node", "-e", script], cwd=ROOT, check=True)
+
+
+def test_dad_never_goes_silent():
+    """A line without a voice would give the answer away."""
+    for r in ROUNDS:
+        assert r["audio"] and (ROOT / "web/demo" / r["audio"]).exists(), r["id"]

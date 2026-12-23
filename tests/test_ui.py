@@ -129,19 +129,26 @@ def test_a_whole_game_plays_to_the_end(open_page, fake_client, motion):
       HTMLMediaElement.prototype.play = function () { if (this.tagName === "AUDIO") this.playbackRate = 8; return play.call(this); }; }""")
     page.click("#start")
     kinds = []
-    for _ in range(5):
+    assert page.locator("#call button").count() == 2
+    for i in range(5):
         expect(page.locator("#call")).to_be_visible(timeout=20000)
+        expect(page.locator("#scene")).to_be_in_viewport(ratio=0.9)
         page.click('[data-pick="fib"]')
         expect(page.locator(".case .stamp")).to_be_visible()
         kinds.append(page.locator(".stamp").inner_text())
         if kinds[-1] == "Fib":
             expect(page.locator(".case .why s")).to_be_visible()
-        if kinds[-1] != "Joke":
-            assert page.locator(".sources a").count() >= 2
+        assert page.locator(".sources a").count() >= 2
         assert page.evaluate("document.documentElement.scrollWidth <= window.innerWidth")
         page.click(".next")
-    assert sorted(kinds) == ["Fact", "Fact", "Fib", "Fib", "Joke"]
-    expect(page.locator(".final")).to_have_text("You 2, Dad 3")
+        if i == 2:  # Dad's joke break: nothing to answer
+            expect(page.locator(".next")).to_have_text("Back to the game", timeout=20000)
+            expect(page.locator("#call")).to_be_hidden()
+            expect(page.locator("#scene")).to_be_in_viewport(ratio=0.9)
+            page.click(".next")
+    fibs = kinds.count("Fib")
+    assert fibs in (2, 3) and kinds.count("Fact") == 5 - fibs
+    expect(page.locator(".final")).to_have_text(f"You {fibs}, Dad {5 - fibs}")
     assert page.evaluate("document.fonts.check('800 20px \\'Bricolage Grotesque\\'')")
     assert not problems, problems
 
