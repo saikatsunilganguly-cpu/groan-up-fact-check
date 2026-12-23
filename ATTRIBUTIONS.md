@@ -12,7 +12,7 @@ Every dataset, library and tool this project uses, with its licence. Kept up to 
 | Hugging Face `tokenizers` | https://github.com/huggingface/tokenizers | Apache 2.0 | Byte-level BPE tokenizer (Sprint 2) |
 | PyTorch | https://github.com/pytorch/pytorch | BSD-3-Clause | Training and running the model (Sprint 2) |
 | `huggingface_hub` | https://github.com/huggingface/huggingface_hub | Apache 2.0 | Uploading checkpoints (Sprint 2) |
-| ElevenLabs voice Miller (Relatable Dad Vibe), Eleven v4 | https://elevenlabs.io | ElevenLabs terms, free plan: non-commercial, credit elevenlabs.io | Dad's voice for the items listed in `web/demo/data/voiced.json` |
+| ElevenLabs voice Miller (Relatable Dad Vibe), Eleven v4 | https://elevenlabs.io | ElevenLabs terms, free plan: non-commercial, credit elevenlabs.io | Dad's voice for the items listed in `web/demo/data/voiced.json`, and the fibs (`X1` to `X8`), joined from new sentence starts and his recordings of the real facts |
 | Kokoro-82M text-to-speech, voice `am_michael` | https://huggingface.co/hexgrad/Kokoro-82M | Apache 2.0 | Earlier Dad audio for items not yet re-voiced (`voice/make_audio.py`); not drawn by the demo |
 | FLUX.1 Kontext [dev] | https://huggingface.co/black-forest-labs/FLUX.1-Kontext-dev | FLUX.1 [dev] Non-Commercial License | First pictures of the cast together (`art/`), which the scene picture was edited from |
 | Google Flow: Nano Banana 3 and Veo 3.1 Lite | https://flow.google.com | Google terms; free daily credits; clips carry an invisible SynthID mark | The scene picture (`web/demo/video/hub.webp`) and the clips (`web/demo/video/*.mp4`) |

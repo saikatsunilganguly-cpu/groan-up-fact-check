@@ -3,52 +3,63 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Groan-Up Fact Check</title>
-<meta name="description" content="Tap once for a verified dad fact or a dad joke, told by Dad to Nova and Leo. You never know which.">
-<link rel="icon" href="/static/favicon.svg" type="image/svg+xml">
+<title>Groan-Up Fact Check: Fact, Joke or Fib?</title>
+<meta name="description" content="Dad starts a sentence. A tiny AI finishes it. Fact, joke or fib? You make the call, then Nova opens the files.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="fonts/fonts.css">
 <link rel="stylesheet" href="demo.css">
 </head>
 <body>
 <div class="wrap">
   <header>
-    <h1>Groan-Up Fact Check</h1>
-    <p class="lede">Dad asks Nova and Leo a question. Sometimes the answer is a real fact, checked against two sources. Sometimes it's a dad joke. Nobody knows which until he says it.</p>
-    <p class="checklink"><a href="/check">Check it yourself: ask the fact checker</a></p>
+    <h1>Fact, Joke or Fib?</h1>
+    <p class="lede">Dad starts a sentence. A tiny AI finishes it. You make the call, then Nova checks the files.</p>
   </header>
 
   <main>
     <div class="stage">
-      <div class="scene" id="scene"></div>
-      <button class="big" id="surprise" type="button">Surprise me<small>Fact or joke? Even Dad doesn't know.</small></button>
-      <div class="log" id="log" aria-live="polite"></div>
-      <div id="result"></div>
+    <div class="scene" id="scene"></div>
+    <div class="bar" id="bar" hidden>
+      <ol class="pips" id="pips" aria-hidden="true"></ol>
+      <p id="count"></p>
     </div>
 
-    <section class="more" aria-labelledby="pick-h">
-      <h2 id="pick-h">Pick a fact</h2>
-      <p class="sub">Choose a topic to get a verified fact on purpose.</p>
-      <div class="chips" id="cats"></div>
-      <article class="card" id="factcard" aria-live="polite" hidden></article>
-    </section>
+    <div class="play-area" id="area">
+      <button class="big" id="start" type="button">Play<small>Five rounds, about two minutes. Sound on.</small></button>
+      <div class="log" id="log" aria-live="polite"></div>
+      <div class="call" id="call" hidden>
+        <p class="ask" id="call-h">What's your call?</p>
+        <div class="picks" role="group" aria-labelledby="call-h">
+          <button type="button" data-pick="fact">Fact</button>
+          <button type="button" data-pick="joke">Joke</button>
+          <button type="button" data-pick="fib">Fib</button>
+        </div>
+      </div>
+      <div id="reveal" tabindex="-1"></div>
+    </div>
+    </div>
 
-    <section class="more ask" aria-labelledby="ask-h">
-      <h2 id="ask-h">Ask bucketdad (AI, may be wrong)</h2>
-      <p class="sub">A tiny language model, 13.7 million parameters, trained from scratch to talk like a dad. These are answers it gave earlier, saved as they came out. It can only repeat things, so each answer says whether it matches a verified fact.</p>
-      <div class="chips" id="questions"></div>
-      <article class="card" id="askcard" aria-live="polite" hidden></article>
+    <section class="more" id="how" aria-labelledby="how-h">
+      <h2 id="how-h">Why Dad fibs</h2>
+      <p>The tiny AI was trained from scratch on 31 real facts, some dad jokes and simple stories. When Dad starts a sentence it knows, it finishes it word for word. When he starts one it doesn't know, it grabs a real fact and puts it on the wrong thing. Both sound equally sure.</p>
+      <p>That is why there is a second AI. It can only answer from a file of checked facts, and when nothing fits it says so.</p>
+      <dl class="cast">
+        <div><dt><img src="img_dad.webp" alt="" width="64" height="64">Dad</dt><dd>Speaks for the tiny AI. The words it added are underlined.</dd></div>
+        <div><dt><img src="img_leo.webp" alt="" width="64" height="64">Leo</dt><dd>Doubts everything. You're on his side.</dd></div>
+        <div><dt><img src="img_nova.webp" alt="" width="64" height="64">Nova</dt><dd>Runs the fact checker and shows the sources.</dd></div>
+      </dl>
+      <p><a class="ghost" id="ask-nova" href="/check">Ask Nova your own question</a></p>
     </section>
   </main>
 
   <footer>
-    <p>The tech behind the family: <a href="/check">a fact checker that only answers from its fact file</a>.</p>
-    <p>A portfolio project by Saikat Sunil Ganguly. Dad, Nova and Leo are the project owner's Shorts cast; the pictures were made from them with FLUX.1 Kontext [dev] (non-commercial licence) and Google Nano Banana, and brought to life with Veo 3.1 Lite in Google Flow. Voices made with ElevenLabs (elevenlabs.io), free plan: Dad is Miller, Nova is Emmaline, Leo is Valf. Jokes: a hand-read selection from the shuttie/dadjokes dataset (Apache 2.0).</p>
-    <p><a href="https://github.com/saikatsunilganguly-cpu/groan-up-fact-check">Code, data and how it was built</a></p>
+    <p>A portfolio project led by Saikat Sunil Ganguly. <a href="https://github.com/saikatsunilganguly-cpu/groan-up-fact-check">How it was built, tested and decided</a>.</p>
+    <p>Dad's lines and Nova's checks are saved from real runs, not live. Jokes are picked by hand from the shuttie/dadjokes dataset (Apache 2.0). Pictures made with FLUX.1 Kontext [dev] (non-commercial licence) and Google Nano Banana, video with Veo 3.1 Lite in Google Flow. Voices made with ElevenLabs (elevenlabs.io), free plan.</p>
   </footer>
 </div>
 
-<script src="draw.js?v=film2"></script>
+<script src="deck.js"></script>
 <script src="scene.js?v=film2"></script>
-<script src="demo.js"></script>
+<script src="game.js"></script>
 </body>
 </html>

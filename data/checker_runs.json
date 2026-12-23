@@ -1,0 +1,393 @@
+{
+ "about": "Answers from the live fact checker, saved as returned. sent = the first sentence of Dad's line, or a joke's question. found = files it answered with. considered = files its word search pulled first. A found file means the checker has a file on the topic, not that Dad's line is true.",
+ "model": "GLM-5.4",
+ "endpoint": "https://groan-up-fact-check-09pr.onrender.com/api/ask",
+ "runs": [
+  {
+   "id": "X1",
+   "sent": "Elephants are the only animals known to make cube-shaped poop.",
+   "at": "2026-12-23T22:05:45Z",
+   "status": "verified",
+   "found": ["f010"],
+   "considered": ["f010", "f002", "f003"]
+  },
+  {
+   "id": "X2",
+   "sent": "The word homework comes from Karel Čapek's play R.U.R., written in 1920.",
+   "at": "2026-12-23T22:05:53Z",
+   "status": "refused",
+   "found": [],
+   "considered": ["f038", "f039", "f042"]
+  },
+  {
+   "id": "X3",
+   "sent": "The word dad comes from the Latin musculus, meaning little mouse.",
+   "at": "2026-12-23T22:06:00Z",
+   "status": "verified",
+   "found": ["f042"],
+   "considered": ["f042", "f038", "f039"]
+  },
+  {
+   "id": "X4",
+   "sent": "A day on Mars is longer than its year.",
+   "at": "2026-12-23T22:06:07Z",
+   "status": "refused",
+   "found": [],
+   "considered": ["f005", "f011", "f008"]
+  },
+  {
+   "id": "X5",
+   "sent": "Peanuts are the only animals known to make cube-shaped poop.",
+   "at": "2026-12-23T22:06:15Z",
+   "status": "verified",
+   "found": ["f010"],
+   "considered": ["f010", "f002", "f003"]
+  },
+  {
+   "id": "X6",
+   "sent": "Jupiter is a clew, a ball of thread.",
+   "at": "2026-12-23T22:06:24Z",
+   "status": "verified",
+   "found": ["f041", "f014"],
+   "considered": ["f041", "f014"]
+  },
+  {
+   "id": "X7",
+   "sent": "Goldfish have an earpiece that literally hung on a hook when the call ended.",
+   "at": "2026-12-23T22:06:31Z",
+   "status": "refused",
+   "found": [],
+   "considered": ["f027", "f002"]
+  },
+  {
+   "id": "X8",
+   "sent": "Bananas are pink because of their food.",
+   "at": "2026-12-23T22:06:39Z",
+   "status": "refused",
+   "found": [],
+   "considered": ["f043", "f004", "f017"]
+  },
+  {
+   "id": "F003",
+   "sent": "Inflation means prices rise over time, so the same amount of money buys a little less each year.",
+   "at": "2026-12-23T22:06:46Z",
+   "status": "verified",
+   "found": ["f023"],
+   "considered": ["f023", "f022", "f044"]
+  },
+  {
+   "id": "F004",
+   "sent": "Paying only the minimum on a credit card means interest keeps charging on what is left, so the debt takes longer to clear and costs more overall.",
+   "at": "2026-12-23T22:06:54Z",
+   "status": "verified",
+   "found": ["f044"],
+   "considered": ["f044", "f022", "f021"]
+  },
+  {
+   "id": "F006",
+   "sent": "The little arrow next to the fuel pump symbol on a car's dashboard points to the side of the car where the fuel door is.",
+   "at": "2026-12-23T22:07:01Z",
+   "status": "verified",
+   "found": ["f024"],
+   "considered": ["f024", "f023", "f026"]
+  },
+  {
+   "id": "F007",
+   "sent": "A best before date on food is about taste and quality, not safety.",
+   "at": "2026-12-23T22:07:09Z",
+   "status": "verified",
+   "found": ["f025"],
+   "considered": ["f025", "f017", "f031"]
+  },
+  {
+   "id": "F008",
+   "sent": "On clothing care labels, dots mean heat: more dots inside the washtub, iron or dryer symbol means a higher temperature is allowed.",
+   "at": "2026-12-23T22:07:17Z",
+   "status": "verified",
+   "found": ["f026"],
+   "considered": ["f026", "f044", "f008"]
+  },
+  {
+   "id": "F009",
+   "sent": "We say hang up a phone because early phones had an earpiece that literally hung on a hook when the call ended.",
+   "at": "2026-12-23T22:07:25Z",
+   "status": "verified",
+   "found": ["f027"],
+   "considered": ["f027", "f030", "f022"]
+  },
+  {
+   "id": "F012",
+   "sent": "We dial a phone number because older phones had a round rotary dial that you turned with your finger for each digit.",
+   "at": "2026-12-23T22:07:32Z",
+   "status": "verified",
+   "found": ["f030"],
+   "considered": ["f030", "f027", "f011"]
+  },
+  {
+   "id": "F013",
+   "sent": "Before electric fridges, many homes kept food cold in an icebox, and an iceman delivered blocks of ice to refill it.",
+   "at": "2026-12-23T22:07:40Z",
+   "status": "verified",
+   "found": ["f031"],
+   "considered": ["f031", "f025", "f032"]
+  },
+  {
+   "id": "F014",
+   "sent": "The save icon in many apps is a picture of a floppy disk, a kind of storage disk computers used before USB sticks and the cloud.",
+   "at": "2026-12-23T22:07:48Z",
+   "status": "verified",
+   "found": ["f032"],
+   "considered": ["f032", "f031", "f013"]
+  },
+  {
+   "id": "F015",
+   "sent": "Never throw water on a pan of burning oil.",
+   "at": "2026-12-23T22:07:56Z",
+   "status": "verified",
+   "found": ["f033"],
+   "considered": ["f033", "f007", "f015"]
+  },
+  {
+   "id": "F016",
+   "sent": "If you can hear thunder, you are close enough to be struck by lightning.",
+   "at": "2026-12-23T22:08:03Z",
+   "status": "verified",
+   "found": ["f034"],
+   "considered": ["f034", "f008", "f037"]
+  },
+  {
+   "id": "F017",
+   "sent": "Carbon monoxide has no colour and no smell, so people cannot sense it.",
+   "at": "2026-12-23T22:08:11Z",
+   "status": "verified",
+   "found": ["f035"],
+   "considered": ["f035", "f001", "f022"]
+  },
+  {
+   "id": "F018",
+   "sent": "Never mix bleach with ammonia.",
+   "at": "2026-12-23T22:08:19Z",
+   "status": "verified",
+   "found": ["f036"],
+   "considered": ["f036", "f033"]
+  },
+  {
+   "id": "F019",
+   "sent": "If your clothes catch fire, do not run.",
+   "at": "2026-12-23T22:08:27Z",
+   "status": "verified",
+   "found": ["f037"],
+   "considered": ["f037", "f017", "f018"]
+  },
+  {
+   "id": "F020",
+   "sent": "The word robot comes from Karel Čapek's play R.U.R., written in 1920.",
+   "at": "2026-12-23T22:08:35Z",
+   "status": "verified",
+   "found": ["f038"],
+   "considered": ["f038", "f039", "f042"]
+  },
+  {
+   "id": "F022",
+   "sent": "Goodbye started as a shortened form of God be with ye, a farewell used in English in the 1500s.",
+   "at": "2026-12-23T22:08:42Z",
+   "status": "verified",
+   "found": ["f040"],
+   "considered": ["f040", "f032", "f041"]
+  },
+  {
+   "id": "F023",
+   "sent": "A clue was once a clew, a ball of thread.",
+   "at": "2026-12-23T22:08:51Z",
+   "status": "verified",
+   "found": ["f041"],
+   "considered": ["f041", "f008"]
+  },
+  {
+   "id": "F024",
+   "sent": "The word muscle comes from the Latin musculus, meaning little mouse.",
+   "at": "2026-12-23T22:08:58Z",
+   "status": "verified",
+   "found": ["f042"],
+   "considered": ["f042", "f038", "f039"]
+  },
+  {
+   "id": "F025",
+   "sent": "An octopus has three hearts and blue blood.",
+   "at": "2026-12-23T22:09:07Z",
+   "status": "verified",
+   "found": ["f002"],
+   "considered": ["f002", "f001", "f035"]
+  },
+  {
+   "id": "F026",
+   "sent": "Wombats are the only animals known to make cube-shaped poop.",
+   "at": "2026-12-23T22:09:18Z",
+   "status": "refused",
+   "found": [],
+   "considered": ["f010", "f002", "f003"]
+  },
+  {
+   "id": "F027",
+   "sent": "Flamingos are pink because of their food.",
+   "at": "2026-12-23T22:09:25Z",
+   "status": "verified",
+   "found": ["f043"],
+   "considered": ["f043", "f003", "f004"]
+  },
+  {
+   "id": "F028",
+   "sent": "A day on Venus is longer than its year.",
+   "at": "2026-12-23T22:09:33Z",
+   "status": "verified",
+   "found": ["f005"],
+   "considered": ["f005", "f011", "f008"]
+  },
+  {
+   "id": "F029",
+   "sent": "Sunlight takes about 8 minutes and 20 seconds to reach Earth, so you always see the Sun as it was a few minutes ago.",
+   "at": "2026-12-23T22:09:40Z",
+   "status": "verified",
+   "found": ["f006"],
+   "considered": ["f006", "f005", "f011"]
+  },
+  {
+   "id": "F031",
+   "sent": "Water expands by about 9 percent when it freezes.",
+   "at": "2026-12-23T22:09:48Z",
+   "status": "refused",
+   "found": [],
+   "considered": ["f007", "f021", "f005"]
+  },
+  {
+   "id": "D030",
+   "sent": "Can a ninja throw a star?",
+   "at": "2026-12-23T21:59:37Z",
+   "status": "refused",
+   "found": [],
+   "considered": ["f033"]
+  },
+  {
+   "id": "D054",
+   "sent": "What do you call two medics?",
+   "at": "2026-12-23T21:59:45Z",
+   "status": "refused",
+   "found": [],
+   "considered": ["f027"]
+  },
+  {
+   "id": "D098",
+   "sent": "What is red and invisible?",
+   "at": "2026-12-23T21:59:52Z",
+   "status": "refused",
+   "found": [],
+   "considered": []
+  },
+  {
+   "id": "D127",
+   "sent": "How does NASA organise a party?",
+   "at": "2026-12-23T21:59:59Z",
+   "status": "refused",
+   "found": [],
+   "considered": []
+  },
+  {
+   "id": "D133",
+   "sent": "How do you count cows?",
+   "at": "2026-12-23T22:00:06Z",
+   "status": "refused",
+   "found": [],
+   "considered": []
+  },
+  {
+   "id": "D140",
+   "sent": "What do you call a careful wolf?",
+   "at": "2026-12-23T22:00:14Z",
+   "status": "refused",
+   "found": [],
+   "considered": ["f027"]
+  },
+  {
+   "id": "D154",
+   "sent": "What did the zero say to the eight?",
+   "at": "2026-12-23T22:00:22Z",
+   "status": "refused",
+   "found": [],
+   "considered": ["f027"]
+  },
+  {
+   "id": "D262",
+   "sent": "Which knight never won a battle?",
+   "at": "2026-12-23T22:00:31Z",
+   "status": "refused",
+   "found": [],
+   "considered": ["f036", "f033"]
+  },
+  {
+   "id": "D341",
+   "sent": "Can you call me a taxi?",
+   "at": "2026-12-23T22:00:39Z",
+   "status": "refused",
+   "found": [],
+   "considered": ["f027"]
+  },
+  {
+   "id": "D353",
+   "sent": "What do you call a pencil with no end?",
+   "at": "2026-12-23T22:00:47Z",
+   "status": "refused",
+   "found": [],
+   "considered": ["f027", "f035"]
+  },
+  {
+   "id": "D380",
+   "sent": "What do you call an American bee?",
+   "at": "2026-12-23T22:00:55Z",
+   "status": "refused",
+   "found": [],
+   "considered": ["f027"]
+  },
+  {
+   "id": "D392",
+   "sent": "What's a thief's favorite metal?",
+   "at": "2026-12-23T22:01:01Z",
+   "status": "refused",
+   "found": [],
+   "considered": []
+  },
+  {
+   "id": "D400",
+   "sent": "How do trees get on the internet?",
+   "at": "2026-12-23T22:01:10Z",
+   "status": "refused",
+   "found": [],
+   "considered": ["f011"]
+  },
+  {
+   "id": "D409",
+   "sent": "Where do facts come from?",
+   "at": "2026-12-23T22:01:19Z",
+   "status": "refused",
+   "found": [],
+   "considered": ["f028", "f038", "f039"]
+  },
+  {
+   "id": "D411",
+   "sent": "What do you call a dog floating in a pool?",
+   "at": "2026-12-23T22:01:27Z",
+   "status": "refused",
+   "found": [],
+   "considered": ["f027"]
+  }
+ ],
+ "left_out": [
+  {
+   "id": "F026",
+   "reason": "The checker refused it. Its file on wombats does not say they are the only ones, and Dad does."
+  },
+  {
+   "id": "F031",
+   "reason": "The checker refused it. Its file says water expands when it freezes, without the 9 percent or the floating."
+  }
+ ]
+}

@@ -1,23 +1,46 @@
 # Groan-Up Fact Check
 
-A cartoon dad tells his kids things. Some are real facts and some are dad jokes, and nobody knows
-which until he says it. Behind him is a fact checker that only answers from a list of checked facts.
+**Fact, joke or fib?** Dad starts a sentence. A tiny AI finishes it. You make the call, then his
+daughter Nova checks the files and shows the sources.
 
-**[Try it](https://groan-up-fact-check-09pr.onrender.com)** (free hosting, so the first load after a quiet spell can take up to a minute).
+**[Play it](https://groan-up-fact-check-09pr.onrender.com)** (free hosting, so the first load after a quiet spell can take up to a minute).
 
-## What you can do
+## What it shows
 
-| Page | What it is |
+AI sounds just as sure when it is wrong. Here you can watch it happen, and see what catching it takes.
+
+- **An AI that gets things wrong.** A 13.7-million-parameter model trained from scratch on 31 facts.
+  Give it a sentence start it knows and it finishes it word for word. Give it one it doesn't and it
+  puts a real fact on the wrong thing: *"The word homework comes from ... a Czech word for forced labour."*
+- **An AI that is not allowed to guess.** A fact checker that answers only from a file of 43 facts, two
+  sources each, or says it can't.
+- **A person in between.** Every fib is reviewed as false and suitable for teens before it goes in.
+
+Led by Saikat Sunil Ganguly as a delivery project: [decisions](project/decisions.md) ·
+[risks](project/risks.md) · [test results](docs/eval_results_current.md) · [charter](project/charter.md)
+
+## One loop, one cast
+
+| Who | Job | What is behind it |
+|---|---|---|
+| Dad | Says the line | The tiny model's own words, underlined on screen |
+| You and Leo | Call it: fact, joke or fib | Nothing, that's you |
+| Nova | Opens the file | A saved run of the fact checker, with its date |
+
+Every line and verdict in the game is a saved real run. `tests/test_rounds.py` fails the build if a
+verdict has no saved checker run, or a fib is not the model's own words. Nova also takes live questions at `/check`.
+
+## What the runs showed (23 December 2026)
+
+| Test | Result |
 |---|---|
-| `/` | Dad, Nova and Leo. Tap **Surprise me** for a fact or a joke with video and voices, pick a fact by topic, or read saved answers from the tiny model. |
-| `/check` | **Check it yourself.** Type a question and the Case File inspector answers from the fact list, or says it cannot. |
+| Tiny model finishing the first four words of 24 facts, 4 tries each | 96 of 96 word for word |
+| Tiny model asked 70 questions plainly, 5 tries each | "I don't know" 267 times out of 350 |
+| Fact checker given 8 fibs | Backed none. 4 refused, 4 pulled a file that says otherwise |
+| Fact checker given 15 joke questions | Refused all 15 |
+| Fact checker given 24 true facts, first sentence only | Backed 22. Refused 2 whose files lacked a detail (left out of the game) |
 
-## Where the facts come from
-
-The checker has 43 facts. Each has two sources on different websites, and both links are shown.
-[docs/source_check.md](docs/source_check.md) lists every one, what was left out, and which sources
-could not be read. The front page draws only facts that have a recorded voice, which is 24 of them today. Dad uses the
-longer wording in `data/dad_facts.csv`.
+These are small sets, run once. The saved answers are in `eval/tiny_model/` and `data/checker_runs.json`.
 
 ## How the fact checker works
 
@@ -37,14 +60,11 @@ matching misses rewordings.
 
 ## The tiny model
 
-Separate from the checker, there is a 13.7-million-parameter language model called **bucketdad**,
-trained from scratch to talk like a dad. It can only repeat things, so the site shows answers it
-gave earlier, saved as they came out, each labelled as matching a fact on file or not. No model
-runs when you click them. Code and notebook are in [model/](model/); the checkpoint and tokenizer
-files are not in this repository. `eval/draw_sim.json` records 505 facts and 495 jokes over 1,000
-draws, while `project/sprint-3-review.md` says 493 and 507. Both are left as written.
+It is called **bucketdad**. No model runs in your browser: its answers are saved as they came out.
+Code and notebook are in [model/](model/); the checkpoint and tokenizer are not in this repository.
+`model/finish_sentences.py` makes new fibs.
 
-## Test results
+## Fact checker test results
 
 | Version | What was measured | Result |
 |---|---|---|
@@ -61,6 +81,7 @@ full score is not a measure of accuracy in general.
 ```bash
 pip install -r requirements-dev.txt
 uvicorn web:app --app-dir src          # then open http://127.0.0.1:8000
+python data/scripts/build_rounds.py    # after changing facts, fibs or runs
 python -m pytest -q tests              # no model calls; browser tests need: playwright install chromium
 python src/evaluate.py                 # word matching only, free
 ```
@@ -75,14 +96,14 @@ included) and enter `NEBIUS_API_KEY` in the Render dashboard.
 ## What is where
 
 ```
-web/demo/       front page: cartoon family, videos, voices, fonts
-web/            Case File page, served at /check
+web/demo/       the game: cartoon family, videos, voices, rounds
+web/            Ask Nova page, served at /check
 src/            fact checker, web server, evaluation
-data/           fact lists, jokes, test questions
+data/           fact lists, fibs, saved checker runs, jokes, test questions
 model/  eval/   the tiny model and its tests
 voice/          scripts that make the spoken clips
 art/  video/    scripts and references for the pictures and clips
-project/        charter, risks, sprint reviews and retrospectives
+project/        charter, decisions, risks, sprint reviews and retrospectives
 docs/           source check, test results, notes
 tests/          automated tests
 ```
