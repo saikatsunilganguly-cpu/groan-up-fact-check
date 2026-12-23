@@ -46,4 +46,3 @@ footer { font-size: .85rem; display: flex; flex-direction: column; gap: 6px; }
 @keyframes flip { from { opacity: 0; transform: rotateX(-90deg); } }
 /* One switch for both the system setting and the on-page button: app.js adds .calm. */
 body.calm *, body.calm #mascot { animation: none !important; transition: none !important; }
-@media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }

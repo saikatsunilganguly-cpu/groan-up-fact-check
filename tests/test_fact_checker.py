@@ -31,7 +31,7 @@ def test_facts_file_loads_with_unique_ids():
     ids = [f["id"] for f in facts]
     assert len(facts) >= 20
     assert len(ids) == len(set(ids))
-    assert all(f["source"] for f in facts), "every fact needs a source"
+    assert all(len(f["sources"]) == 2 for f in facts), "every fact needs two sources"
 
 
 def test_retrieve_finds_relevant_fact():
@@ -133,7 +133,7 @@ def test_false_premise_is_corrected_by_the_cited_fact():
 
 
 def test_sources_are_urls():
-    assert all(f["source"].startswith("https://") for f in load_facts())
+    assert all(u.startswith("https://") for f in load_facts() for u in f["sources"])
 
 
 def _online(reply: str) -> FactChecker:
