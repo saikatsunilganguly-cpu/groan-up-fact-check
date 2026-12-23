@@ -3,11 +3,12 @@
   const $ = (id) => document.getElementById(id);
   const LIVE = "https://groan-up-fact-check-09pr.onrender.com";
   const NAMES = { dad: "Dad", nova: "Nova", leo: "Leo" };
-  const STAMP = { fact: "Fact", joke: "Joke", fib: "Fib" };
+  const STAMP = { fact: "Fact", fib: "Fib" };
+  const JOKE_AFTER = 3; // Dad interrupts with a joke after this many rounds
   const scene = window.GroanScene;
   const audio = new Audio(); // reused for every line: phones only allow sound from an element a tap started
   let rounds = [], checker = "", reactions = null;
-  let hand = [], at = 0, score = 0, run = 0, timer = null;
+  let hand = [], joke = null, at = 0, score = 0, run = 0, timer = null;
   const seen = new Set();
 
   const el = (tag, cls, text) => {
@@ -72,27 +73,53 @@
     [...$("pips").children].forEach((p, i) => p.classList.toggle("now", i === at));
   }
 
+  // Clearing the last answer shortens the page, which can leave a phone scrolled past the family.
+  function backToFamily() {
+    const top = document.querySelector(".stage").getBoundingClientRect().top;
+    if (top < 0) window.scrollBy({ top: top - 8, behavior: "instant" });
+  }
+
   async function playRound() {
     stop();
     const me = run, r = hand[at];
     $("log").replaceChildren();
     $("reveal").replaceChildren();
     $("call").hidden = true;
+    backToFamily();
     progress();
-    if (r.kind === "joke") {
-      say("dad", r.setup);
-      await speak(r.setup_audio, r.setup, scene.ask); if (me !== run) return;
-      scene.idle();
-      await sleep(900); if (me !== run) return;
-      say("dad", r.line);
-    } else {
-      dadLine(r);
-    }
+    dadLine(r);
     await speak(r.audio, r.line, scene.answer); if (me !== run) return;
     scene.wait();
     $("call").hidden = false;
     $("call").querySelector("button").focus({ preventScroll: true });
     $("call").scrollIntoView({ block: "nearest", behavior: "smooth" });
+  }
+
+  // Nothing to answer here: Dad tells a joke, the kids suffer, the game goes on.
+  async function jokeBreak() {
+    stop();
+    const me = run;
+    $("log").replaceChildren();
+    $("reveal").replaceChildren();
+    backToFamily();
+    $("count").textContent = "Nobody asked, but Dad has a joke";
+    say("dad", joke.setup);
+    await speak(joke.setup_audio, joke.setup, scene.ask); if (me !== run) return;
+    scene.wait();
+    await sleep(1500); if (me !== run) return;
+    say("dad", joke.line);
+    const next = el("button", "big next", "Back to the game");
+    next.type = "button";
+    next.onclick = () => { at++; playRound(); };
+    await speak(joke.audio, joke.line, scene.answer); if (me !== run) return;
+    const mood = pickOne(["groan", "groan", "laugh"]);
+    scene.react(mood);
+    $("reveal").replaceChildren(next);
+    next.scrollIntoView({ block: "nearest", behavior: "smooth" });
+    await sleep(900); if (me !== run) return;
+    const line = pickOne(reactions[mood]);
+    say(line.kid, line.line);
+    await speak(`audio/kids/${line.id}.mp3`, line.line);
   }
 
   function sourcesLine(urls) {
@@ -105,12 +132,9 @@
   }
 
   function checkLine(r) {
-    const sent = r.kind === "joke" ? "the question" : "Dad's line";
-    const found = r.check.found.length;
-    const same = r.kind === "fact" ? "a file that backs it up"
-      : "a file, and it doesn't say what Dad said";
-    const text = found ? `found ${same}` : r.kind === "joke" ? "found no file, because it isn't a fact" : "found no file that backs it up";
-    return el("p", "log-line", `Saved check, ${day(r.check.at)}: Nova sent ${sent} to the fact checker (${checker}). It ${text}.`);
+    const text = !r.check.found.length ? "found no file that backs it up"
+      : r.kind === "fact" ? "found a file that backs it up" : "found a file, and it doesn't say what Dad said";
+    return el("p", "log-line", `Saved check, ${day(r.check.at)}: Nova sent Dad's line to the fact checker (${checker}). It ${text}.`);
   }
 
   // A fib is never shown without its stamp, and the true fact has the last word.
@@ -119,17 +143,13 @@
     const top = el("div", "case-top");
     top.append(el("p", "stamp", STAMP[r.kind]), el("p", "verdict", right ? "You called it." : "Dad got you."));
     card.append(top);
-    if (r.kind === "joke") {
-      card.append(el("p", "on-file", "No file for this one. It was only ever a joke."));
-    } else {
-      card.append(el("h3", "", "What's on file"), el("p", "on-file", r.file));
-      if (r.kind === "fib") {
-        const p = el("p", "why");
-        p.append(el("s", "", r.line), " " + r.why);
-        card.append(p);
-      }
-      card.append(sourcesLine([...r.sources, ...(r.extra_sources || [])]));
+    card.append(el("h3", "", "What's on file"), el("p", "on-file", r.file));
+    if (r.kind === "fib") {
+      const p = el("p", "why");
+      p.append(el("s", "", r.line), " " + r.why);
+      card.append(p);
     }
+    card.append(sourcesLine([...r.sources, ...(r.extra_sources || [])]));
     card.append(checkLine(r));
     return card;
   }
@@ -145,16 +165,16 @@
     const last = at === hand.length - 1;
     const next = el("button", "big next", last ? "See your score" : "Next round");
     next.type = "button";
-    next.onclick = last ? finish : () => { at++; playRound(); };
+    next.onclick = last ? finish : at + 1 === JOKE_AFTER ? jokeBreak : () => { at++; playRound(); };
     $("reveal").replaceChildren(caseCard(r, right), next);
     $("pips").children[at].classList.add(right ? "hit" : "miss");
     $("count").textContent = `Round ${at + 1} of ${hand.length}. Score: ${score}`;
     $("reveal").focus({ preventScroll: true });
     $("reveal").scrollIntoView({ block: matchMedia("(max-width: 46rem)").matches ? "start" : "nearest", behavior: "smooth" });
 
-    const mood = r.kind === "fact" ? "fact" : r.kind === "fib" ? "cringe" : pickOne(["groan", "laugh"]);
-    const line = pickOne(r.kind === "fib" ? [...reactions.cringe, ...reactions.groan.filter((x) => x.id === "nova_groan_2")] : reactions[mood]);
-    scene.react(r.kind === "fact" ? "amazed" : mood);
+    const fib = r.kind === "fib";
+    const line = pickOne(fib ? [...reactions.cringe, ...reactions.groan.filter((x) => x.id === "nova_groan_2")] : reactions.fact);
+    scene.react(fib ? "cringe" : "amazed");
     await sleep(700); if (me !== run) return;
     say(line.kid, line.line);
     await speak(`audio/kids/${line.id}.mp3`, line.line);
@@ -163,6 +183,8 @@
   function finish() {
     stop();
     $("log").replaceChildren();
+    $("reveal").replaceChildren();
+    backToFamily();
     $("call").hidden = true;
     const fooled = hand.length - score;
     const words = score === 5 ? "Dad has nothing left." : score >= 3 ? "Dad demands a rematch." : "Dad is unbearable about this.";
@@ -182,7 +204,7 @@
 
   function start() {
     $("start").hidden = true;
-    hand = GroanDeck.deal(rounds, seen, Math.random);
+    ({ hand, joke } = GroanDeck.deal(rounds, seen, Math.random));
     at = 0; score = 0;
     $("pips").replaceChildren(...hand.map(() => el("li")));
     playRound();
