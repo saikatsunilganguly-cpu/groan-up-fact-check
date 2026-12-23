@@ -9,6 +9,8 @@ const STAMPS = {
 const SEARCH_MS = 900; // long enough for the card shuffle to read as a search
 const TIMEOUT_MS = 30000;
 
+const scene = window.GroanScene;
+scene.mount($("scene"));
 const system = window.matchMedia("(prefers-reduced-motion: reduce)");
 let choice = null; // the visitor's own on/off choice, if they made one
 try { choice = localStorage.getItem("motion"); } catch { /* storage blocked */ }
@@ -16,6 +18,7 @@ const calm = () => (choice ? choice === "off" : system.matches);
 
 function applyMotion() {
   document.body.classList.toggle("calm", calm());
+  scene.hold(calm());
   $("motion").textContent = calm() ? "Motion: off" : "Motion: on";
   $("motion").setAttribute("aria-pressed", String(calm()));
 }
@@ -55,6 +58,7 @@ function reset() {
   ["asked", "searching", "result", "flip", "joke", "votes", "stamp"].forEach((id) => show($(id), false));
   ["facts", "pulled", "vote-reply", "announce"].forEach((id) => { $(id).replaceChildren(); });
   joke = "";
+  scene.stamp();
 }
 
 async function fetchAnswer(question) {
@@ -102,6 +106,7 @@ async function render(data) {
   $("stamp").className = data.status;
   $("stamp").textContent = STAMPS[data.status];
   $("stamp").hidden = false;
+  scene.stamp(data.status, STAMPS[data.status]);
   $("compare").hidden = !data.facts.length;
   $("announce").textContent = [STAMPS[data.status].toLowerCase(), ...spoken, data.note].filter(Boolean).join(". ");
   if (data.note) $("vote-reply").textContent = data.note;
@@ -122,7 +127,8 @@ async function investigate(question) {
   $("announce").textContent = "Checking the files";
   $("asked").scrollIntoView({ behavior: calm() ? "auto" : "smooth", block: "start" });
   try {
-    const [data] = await Promise.all([fetchAnswer(question), wait(calm() ? 0 : SEARCH_MS)]);
+    const looking = calm() ? 0 : Math.max(SEARCH_MS, scene.check());
+    const [data] = await Promise.all([fetchAnswer(question), wait(looking)]);
     show($("searching"), false);
     await render(data);
   } catch (error) {

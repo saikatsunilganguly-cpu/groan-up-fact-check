@@ -3,7 +3,22 @@
 body { margin: 0; color: #e9f0f2; font: 1.0625rem/1.5 "Atkinson Hyperlegible", "Segoe UI", system-ui, sans-serif;
   background: radial-gradient(circle at 1px 1px, rgba(255,255,255,.07) 1.5px, transparent 2px) 0 0 / 22px 22px, #24495a; }
 h1, #stamp, #facts p, #joke { font-family: "Bricolage Grotesque", "Trebuchet MS", system-ui, sans-serif; }
-main { overflow-x: clip; max-width: 34rem; margin: 0 auto; padding: 20px 16px 40px; display: flex; flex-direction: column; gap: 14px; }
+main { max-width: 34rem; margin: 0 auto; padding: 20px 16px 40px; display: flex; flex-direction: column; gap: 14px; }
+.desk { overflow-x: clip; display: flex; flex-direction: column; gap: 14px; min-width: 0; }
+#scene { position: relative; aspect-ratio: 16 / 9; container-type: inline-size; overflow: hidden; border-radius: 14px; background: #1a1410; line-height: 0; }
+#scene img, #scene video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+#scene video { opacity: 0; transition: opacity .22s ease; pointer-events: none; }
+#scene video.on { opacity: 1; }
+#scene .onscreen { position: absolute; z-index: 4; top: 5%; left: 58%; margin: 0; transform: translateX(-50%) rotate(-6deg);
+  font: 800 6cqw/1.1 "Bricolage Grotesque", "Trebuchet MS", system-ui, sans-serif; padding: .2em .5em; border: .8cqw solid; border-radius: 2cqw;
+  background: #fffaf0; color: #6d4a00; white-space: nowrap; box-shadow: 0 1cqw 2cqw rgba(0,0,0,.45); animation: land .4s ease-in both; }
+#scene .onscreen.verified { color: #1f5c3a; } #scene .onscreen.refused { color: #8c2316; }
+@keyframes land { 0% { opacity: 0; transform: translateX(-50%) scale(2.2) rotate(-16deg); } 70% { opacity: 1; transform: translateX(-50%) scale(.94) rotate(-6deg); } }
+@media (min-width: 62rem) {
+  main { max-width: 80rem; flex-direction: row; align-items: flex-start; gap: 24px; }
+  #scene { flex: 1.55 1 0; position: sticky; top: 16px; }
+  .desk { flex: 1 1 0; }
+}
 header { display: flex; align-items: center; gap: 1rem; }
 h1 { margin: 0; font-size: 2.3rem; font-weight: 800; line-height: 1; letter-spacing: -.02em; }
 p { margin: 0; }
