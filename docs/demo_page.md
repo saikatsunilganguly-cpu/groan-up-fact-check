@@ -1,16 +1,14 @@
-# docs/
+# The game page
 
-The demo website. GitHub Pages serves this folder (Settings, Pages, branch `main`, folder `/docs`).
+Files are in `web/demo/`.
 
 | File | What it is |
 |---|---|
-| `index.html` | The page: the living-room scene with Surprise me, Pick a fact, Ask bucketdad (AI, may be wrong) |
-| `scene.js` | The video scene: picks the clip for each moment and times Dad's talking to the voice file |
-| `video/` | The clips (8 s, silent, Veo 3.1 Lite). Each starts and ends on `hub.webp`, so they join in any order |
-| `data/reactions.json` | The kids' reaction lines; audio in `audio/kids/` |
-| `draw.js` | The Surprise me coin flip, made in the page's own code. `node eval/draw_sim.js` checks it over 1,000 draws. |
-| `data/facts.json`, `data/jokes.json` | Built by `voice/export_data.py` from the verified lists |
-| `data/ask.json` | Saved model answers, built by `model/ask_samples.py`, each labelled |
-| `audio/` | Per fact: the fact and Dad's question (`_q`); per joke: setup and punchline (`voice/make_audio.py`) |
+| `index.html`, `game.js`, `demo.css` | The game |
+| `deck.js` | Deals five rounds: 2 facts, 2 fibs, 1 joke, never two on the same topic |
+| `scene.js`, `video/` | The family. Each 8-second clip starts and ends on `hub.webp`, so they join in any order |
+| `data/rounds.json` | Every line and verdict. Built by `data/scripts/build_rounds.py`; don't edit it by hand |
+| `data/reactions.json`, `audio/kids/` | The kids' reactions |
+| `audio/` | Dad's lines |
 
-To try it on your computer: `python -m http.server` inside this folder, then open http://localhost:8000. Opening the file directly won't load the data.
+The game needs no server, so it also runs from any static host. Only Ask Nova needs one.

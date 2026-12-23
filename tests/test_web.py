@@ -119,12 +119,12 @@ def test_pages_and_security_headers_are_served():
     assert app.get("/static/../src/web.py").status_code == 404
 
 
-def test_front_page_is_the_family_demo_and_case_file_is_at_check():
+def test_front_page_is_the_game_and_ask_nova_is_at_check():
     app = serve()
-    assert "Dad asks Nova and Leo" in app.get("/").text
+    assert "Dad starts a sentence" in app.get("/").text
     assert 'href="/check"' in app.get("/").text
-    assert "The Groan Files" in app.get("/check").text
-    for path in ("/demo.js", "/demo.css", "/scene.js", "/fonts/fonts.css", "/data/facts.json", "/video/talk.mp4"):
+    assert "Ask Nova" in app.get("/check").text
+    for path in ("/game.js", "/deck.js", "/demo.css", "/scene.js", "/fonts/fonts.css", "/data/rounds.json", "/video/talk.mp4"):
         assert app.get(path).status_code == 200, path
     # The security policy blocks inline code, so neither page may rely on it.
     for page in ("/", "/check"):

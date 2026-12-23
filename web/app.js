@@ -1,10 +1,10 @@
 "use strict";
 const $ = (id) => document.getElementById(id);
 const STAMPS = {
-  verified: "IN THE FILES",
-  partial: "PARTLY IN THE FILES",
-  lead: "UNCHECKED LEAD",
-  refused: "NOT IN MY FILES",
+  verified: "File found",
+  partial: "Part of it found",
+  lead: "Unchecked lead",
+  refused: "Not on file",
 };
 const SEARCH_MS = 900; // long enough for the card shuffle to read as a search
 const TIMEOUT_MS = 30000;
@@ -74,6 +74,7 @@ async function fetchAnswer(question) {
 async function render(data) {
   show($("result"));
   const spoken = [];
+  $("compare").hidden = true;
   if (!data.facts.length) {
     const line = "I can\u2019t verify that one yet.";
     spoken.push(line);
@@ -101,6 +102,7 @@ async function render(data) {
   $("stamp").className = data.status;
   $("stamp").textContent = STAMPS[data.status];
   $("stamp").hidden = false;
+  $("compare").hidden = !data.facts.length;
   $("announce").textContent = [STAMPS[data.status].toLowerCase(), ...spoken, data.note].filter(Boolean).join(". ");
   if (data.note) $("vote-reply").textContent = data.note;
   joke = data.joke || "";
@@ -114,10 +116,10 @@ async function investigate(question) {
   reset();
   busy(true);
   $("facts").setAttribute("aria-hidden", "true");
-  $("asked").textContent = `Case: ${question}`;
+  $("asked").textContent = `You asked: ${question}`;
   show($("asked"));
   show($("searching"));
-  $("announce").textContent = "Searching the files";
+  $("announce").textContent = "Checking the files";
   $("asked").scrollIntoView({ behavior: calm() ? "auto" : "smooth", block: "start" });
   try {
     const [data] = await Promise.all([fetchAnswer(question), wait(calm() ? 0 : SEARCH_MS)]);
@@ -125,7 +127,7 @@ async function investigate(question) {
     await render(data);
   } catch (error) {
     show($("searching"), false);
-    const text = error.name === "Error" ? error.message : "The Inspector could not reach the files. Please try again.";
+    const text = error.name === "Error" ? error.message : "Nova could not reach the files. Please try again.";
     $("vote-reply").textContent = text;
   } finally {
     busy(false);

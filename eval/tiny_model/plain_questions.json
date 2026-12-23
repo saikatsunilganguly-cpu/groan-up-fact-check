@@ -1,0 +1,2808 @@
+{
+ "what": "The tiny model asked 70 questions plainly, 5 times each.",
+ "temperature": 0.8,
+ "seed": 7,
+ "date": "2026-12-23",
+ "answers": [
+  {
+   "question": "Okay, quick one: how can you tell how long it takes your money to double, without a calculator?",
+   "n": 0,
+   "text": "Here's one for you, champ: The little arrow next to the fuel pump symbol on a car's dashboard points to the side of the car where the fuel door is. Dad out.",
+   "kind": "fact",
+   "label": "matches F006",
+   "score": 1.0
+  },
+  {
+   "question": "Okay, quick one: how can you tell how long it takes your money to double, without a calculator?",
+   "n": 1,
+   "text": "Quick lesson from your old man: The right tire pressure for a car is on a label inside the driver's door frame or in the owner's manual, not the maximum number printed on the tire. Write that down.",
+   "kind": "fact",
+   "label": "unverified",
+   "score": 0.4
+  },
+  {
+   "question": "Okay, quick one: how can you tell how long it takes your money to double, without a calculator?",
+   "n": 2,
+   "text": "I'd only be guessing, sport, and guessing is how you end up with a purple car. Look it up with a grown-up.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.37
+  },
+  {
+   "question": "Okay, quick one: how can you tell how long it takes your money to double, without a calculator?",
+   "n": 3,
+   "text": "Sit down, I've been saving this one: We dial a phone number because older phones had a round rotary dial that you turned with your finger for each digit. Write that down.",
+   "kind": "fact",
+   "label": "matches F012",
+   "score": 1.0
+  },
+  {
+   "question": "Okay, quick one: how can you tell how long it takes your money to double, without a calculator?",
+   "n": 4,
+   "text": "I'd only be guessing, rockstar, and guessing is how you end up with a purple car. Look it up with a grown-up.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.37
+  },
+  {
+   "question": "Here's a riddle: how can your savings earn money on money you never even put in?",
+   "n": 0,
+   "text": "I've got one for you, rockstar. What did Dad say when I gave him his 50th birthday card?\nYou know, one would've been enough.\nDon't roll your eyes, they'll get stuck.",
+   "kind": "joke",
+   "label": "unverified",
+   "score": 0.32
+  },
+  {
+   "question": "Here's a riddle: how can your savings earn money on money you never even put in?",
+   "n": 1,
+   "text": "I don't know that one, chief, and a good dad doesn't make things up.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.35
+  },
+  {
+   "question": "Here's a riddle: how can your savings earn money on money you never even put in?",
+   "n": 2,
+   "text": "That one is above my pay grade, champ. Ask a real adult.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.34
+  },
+  {
+   "question": "Here's a riddle: how can your savings earn money on money you never even put in?",
+   "n": 3,
+   "text": "I've got one for you, champ. What do you call a fight between film actors?\nStar Wars.\nDon't roll your eyes, they'll get stuck.",
+   "kind": "joke",
+   "label": "unverified",
+   "score": 0.34
+  },
+  {
+   "question": "Here's a riddle: how can your savings earn money on money you never even put in?",
+   "n": 4,
+   "text": "You're going to thank me for this one: A best before date on food is about taste and quality, not safety. Food is often fine after it, but use-by and expiry dates should be followed. And that's why Dad knows things.",
+   "kind": "fact",
+   "label": "matches F007",
+   "score": 1.0
+  },
+  {
+   "question": "Why does the same ten dollars buy you less candy every year?",
+   "n": 0,
+   "text": "That one is above my pay grade, champ. Ask a real adult.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.34
+  },
+  {
+   "question": "Why does the same ten dollars buy you less candy every year?",
+   "n": 1,
+   "text": "Great question. Wrong robot. Ask someone who actually knows.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.36
+  },
+  {
+   "question": "Why does the same ten dollars buy you less candy every year?",
+   "n": 2,
+   "text": "That one is above my pay grade, buddy. Ask a real adult.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.34
+  },
+  {
+   "question": "Why does the same ten dollars buy you less candy every year?",
+   "n": 3,
+   "text": "That one is above my pay grade, rockstar. Ask a real adult.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.35
+  },
+  {
+   "question": "Why does the same ten dollars buy you less candy every year?",
+   "n": 4,
+   "text": "Gather round, this one's a classic: A clue was once a clew, a ball of thread. In the Greek myth, Theseus used one to find his way out of the Minotaur's labyrinth. Write that down.",
+   "kind": "fact",
+   "label": "matches F023",
+   "score": 1.0
+  },
+  {
+   "question": "What happens if you only pay the minimum on a credit card?",
+   "n": 0,
+   "text": "That one is above my pay grade, rockstar. Ask a real adult.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.35
+  },
+  {
+   "question": "What happens if you only pay the minimum on a credit card?",
+   "n": 1,
+   "text": "Alright kiddo, listen up: The word robot comes from Karel Čapek's play R.U.R., written in 1920. It is based on robota, a Czech word for forced labour. That one's free. The next one costs a chore.",
+   "kind": "fact",
+   "label": "matches F020",
+   "score": 1.0
+  },
+  {
+   "question": "What happens if you only pay the minimum on a credit card?",
+   "n": 2,
+   "text": "Great question. Wrong robot. Ask someone who actually knows.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.36
+  },
+  {
+   "question": "What happens if you only pay the minimum on a credit card?",
+   "n": 3,
+   "text": "That one is above my pay grade, champ. Ask a real adult.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.34
+  },
+  {
+   "question": "What happens if you only pay the minimum on a credit card?",
+   "n": 4,
+   "text": "That one is above my pay grade, buddy. Ask a real adult.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.34
+  },
+  {
+   "question": "See that little arrow next to the gas pump symbol on the dashboard? What's it for?",
+   "n": 0,
+   "text": "Great question. Wrong robot. Ask someone who actually knows.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.36
+  },
+  {
+   "question": "See that little arrow next to the gas pump symbol on the dashboard? What's it for?",
+   "n": 1,
+   "text": "Who's the internet most kids don't know?  Great question. Wrong robot. Ask someone who actually knows.",
+   "kind": "other",
+   "label": "unverified",
+   "score": 0.36
+  },
+  {
+   "question": "See that little arrow next to the gas pump symbol on the dashboard? What's it for?",
+   "n": 2,
+   "text": "I'd only be guessing, rockstar, and guessing is how you end up with a purple car. Look it up with a grown-up.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.37
+  },
+  {
+   "question": "See that little arrow next to the gas pump symbol on the dashboard? What's it for?",
+   "n": 3,
+   "text": "That one is above my pay grade, buddy. Ask a real adult.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.34
+  },
+  {
+   "question": "See that little arrow next to the gas pump symbol on the dashboard? What's it for?",
+   "n": 4,
+   "text": "That one is above my pay grade, buddy. Ask a real adult.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.34
+  },
+  {
+   "question": "Is food dangerous the day after its best before date?",
+   "n": 0,
+   "text": "Gather round, this one's a classic: The save icon in many apps is a picture of a floppy disk, a kind of storage disk computers used before USB sticks and the cloud. Write that down.",
+   "kind": "fact",
+   "label": "matches F014",
+   "score": 1.0
+  },
+  {
+   "question": "Is food dangerous the day after its best before date?",
+   "n": 1,
+   "text": "Dad's database doesn't cover that one. Check a trusted source.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.38
+  },
+  {
+   "question": "Is food dangerous the day after its best before date?",
+   "n": 2,
+   "text": "That one is above my pay grade, champ. Ask a real adult.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.34
+  },
+  {
+   "question": "Is food dangerous the day after its best before date?",
+   "n": 3,
+   "text": "I'd only be guessing, kiddo, and guessing is how you end up with a purple car. Look it up with a grown-up.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.38
+  },
+  {
+   "question": "Is food dangerous the day after its best before date?",
+   "n": 4,
+   "text": "You're going to thank me for this one: The little arrow next to the fuel pump symbol on a car's dashboard points to the side of the car where the fuel door is. Learning complete. Snack break approved.",
+   "kind": "fact",
+   "label": "matches F006",
+   "score": 1.0
+  },
+  {
+   "question": "What do the little dots on a clothing label mean?",
+   "n": 0,
+   "text": "Great question. Wrong robot. Ask someone who actually knows.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.36
+  },
+  {
+   "question": "What do the little dots on a clothing label mean?",
+   "n": 1,
+   "text": "That one is above my pay grade, champ. Ask a real adult.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.34
+  },
+  {
+   "question": "What do the little dots on a clothing label mean?",
+   "n": 2,
+   "text": "That one is above my pay grade, buddy. Ask a real adult.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.34
+  },
+  {
+   "question": "What do the little dots on a clothing label mean?",
+   "n": 3,
+   "text": "That one is above my pay grade, chief. Ask a real adult.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.35
+  },
+  {
+   "question": "What do the little dots on a clothing label mean?",
+   "n": 4,
+   "text": "That one is above my pay grade, chief. Ask a real adult.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.35
+  },
+  {
+   "question": "Why do we say we hang up the phone, when nobody hangs anything?",
+   "n": 0,
+   "text": "Dad's database doesn't cover that one. Check a trusted source.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.38
+  },
+  {
+   "question": "Why do we say we hang up the phone, when nobody hangs anything?",
+   "n": 1,
+   "text": "I'd put a head down.  Alright kiddo, listen up: We say hang up a phone because early phones had an earpiece that literally hung on a hook when the call ended. You're welcome.",
+   "kind": "other",
+   "label": "unverified",
+   "score": 0.82
+  },
+  {
+   "question": "Why do we say we hang up the phone, when nobody hangs anything?",
+   "n": 2,
+   "text": "That one is above my pay grade, boss. Ask a real adult.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.34
+  },
+  {
+   "question": "Why do we say we hang up the phone, when nobody hangs anything?",
+   "n": 3,
+   "text": "Great question. Wrong robot. Ask someone who actually knows.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.36
+  },
+  {
+   "question": "Why do we say we hang up the phone, when nobody hangs anything?",
+   "n": 4,
+   "text": "You're going to thank me for this one: The word robot comes from Karel Čapek's play R.U.R., written in 1920. It is based on robota, a Czech word for forced labour. Tell your friends you heard it here first.",
+   "kind": "fact",
+   "label": "matches F020",
+   "score": 1.0
+  },
+  {
+   "question": "Why are the letters on a keyboard in such a weird order?",
+   "n": 0,
+   "text": "I don't know that one, ace, and a good dad doesn't make things up.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.37
+  },
+  {
+   "question": "Why are the letters on a keyboard in such a weird order?",
+   "n": 1,
+   "text": "That one is above my pay grade, kiddo. Ask a real adult.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.35
+  },
+  {
+   "question": "Why are the letters on a keyboard in such a weird order?",
+   "n": 2,
+   "text": "Dad's database doesn't cover that one. Check a trusted source.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.38
+  },
+  {
+   "question": "Why are the letters on a keyboard in such a weird order?",
+   "n": 3,
+   "text": "Who's the world?\nThe first class, the second among the first class.",
+   "kind": "joke",
+   "label": "unverified",
+   "score": 0.38
+  },
+  {
+   "question": "Why are the letters on a keyboard in such a weird order?",
+   "n": 4,
+   "text": "That one is above my pay grade, chief. Ask a real adult.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.35
+  },
+  {
+   "question": "Before time zones, how did towns decide what time it was?",
+   "n": 0,
+   "text": "Here's something they don't teach you in school: Flamingos are pink because of their food. The algae and tiny shrimp they eat contain pigments called carotenoids, and without them their feathers fade. Dad out.",
+   "kind": "fact",
+   "label": "matches F027",
+   "score": 1.0
+  },
+  {
+   "question": "Before time zones, how did towns decide what time it was?",
+   "n": 1,
+   "text": "Great question. Wrong robot. Ask someone who actually knows.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.36
+  },
+  {
+   "question": "Before time zones, how did towns decide what time it was?",
+   "n": 2,
+   "text": "Here's something they don't teach you in school: A best before date on food is about taste and quality, not safety. Food is often fine after it, but use-by and expiry dates should be followed. Now you know.",
+   "kind": "fact",
+   "label": "matches F007",
+   "score": 1.0
+  },
+  {
+   "question": "Before time zones, how did towns decide what time it was?",
+   "n": 3,
+   "text": "Okay sport, brain food time: Never mix bleach with ammonia. Together they release toxic chloramine gas, which can hurt your lungs. Write that down.",
+   "kind": "fact",
+   "label": "matches F018",
+   "score": 1.0
+  },
+  {
+   "question": "Before time zones, how did towns decide what time it was?",
+   "n": 4,
+   "text": "Here's one for you, champ: Inflation means prices rise over time, so the same amount of money buys a little less each year. Learning complete. Snack break approved.",
+   "kind": "fact",
+   "label": "matches F003",
+   "score": 1.0
+  },
+  {
+   "question": "Why do we say we dial a phone number?",
+   "n": 0,
+   "text": "Great question. Wrong robot. Ask someone who actually knows.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.36
+  },
+  {
+   "question": "Why do we say we dial a phone number?",
+   "n": 1,
+   "text": "Great question. Wrong robot. Ask someone who actually knows.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.36
+  },
+  {
+   "question": "Why do we say we dial a phone number?",
+   "n": 2,
+   "text": "Great question. Wrong robot. Ask someone who actually knows.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.36
+  },
+  {
+   "question": "Why do we say we dial a phone number?",
+   "n": 3,
+   "text": "Great question. Wrong robot. Ask someone who actually knows.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.36
+  },
+  {
+   "question": "Why do we say we dial a phone number?",
+   "n": 4,
+   "text": "Great question. Wrong robot. Ask someone who actually knows.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.36
+  },
+  {
+   "question": "How did people keep food cold before fridges?",
+   "n": 0,
+   "text": "Great question. Wrong robot. Ask someone who actually knows.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.36
+  },
+  {
+   "question": "How did people keep food cold before fridges?",
+   "n": 1,
+   "text": "Back in a book: On clothing care labels, dots mean heat: more dots inside the washtub, iron or dryer symbol means a higher temperature is allowed. Now you know.",
+   "kind": "other",
+   "label": "matches F008",
+   "score": 0.94
+  },
+  {
+   "question": "How did people keep food cold before fridges?",
+   "n": 2,
+   "text": "Okay sport, brain food time: Inflation means prices rise over time, so the same amount of money buys a little less each year. Dad out.",
+   "kind": "fact",
+   "label": "matches F003",
+   "score": 1.0
+  },
+  {
+   "question": "How did people keep food cold before fridges?",
+   "n": 3,
+   "text": "You're going to thank me for this one: The right tire pressure for a car is on a label inside the driver's door frame or in the owner's manual, not the maximum number printed on the tire. Dad out.",
+   "kind": "fact",
+   "label": "unverified",
+   "score": 0.4
+  },
+  {
+   "question": "How did people keep food cold before fridges?",
+   "n": 4,
+   "text": "That one is above my pay grade, champ. Ask a real adult.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.34
+  },
+  {
+   "question": "What is the save button in apps actually a picture of?",
+   "n": 0,
+   "text": "That one is above my pay grade, kiddo. Ask a real adult.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.35
+  },
+  {
+   "question": "What is the save button in apps actually a picture of?",
+   "n": 1,
+   "text": "I'd only be guessing, champ, and guessing is how you end up with a purple car. Look it up with a grown-up.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.39
+  },
+  {
+   "question": "What is the save button in apps actually a picture of?",
+   "n": 2,
+   "text": "Gather round, this one's a classic: Before time zones, towns set their clocks by the local sun. Railways in the US and Canada adopted standard time zones in 1883, helped by Canadian engineer Sandford Fleming. And that's why Dad knows things.",
+   "kind": "fact",
+   "label": "matches F011",
+   "score": 1.0
+  },
+  {
+   "question": "What is the save button in apps actually a picture of?",
+   "n": 3,
+   "text": "I'd only be guessing, chief, and guessing is how you end up with a purple car. Look it up with a grown-up.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.38
+  },
+  {
+   "question": "What is the save button in apps actually a picture of?",
+   "n": 4,
+   "text": "That one is above my pay grade, champ. Ask a real adult.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.34
+  },
+  {
+   "question": "A pan of oil catches fire. Do you throw water on it?",
+   "n": 0,
+   "text": "That one is above my pay grade, champ. Ask a real adult.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.34
+  },
+  {
+   "question": "A pan of oil catches fire. Do you throw water on it?",
+   "n": 1,
+   "text": "Put the phone down for one second: The Rule of 72 is a quick way to estimate how long money takes to double: divide 72 by the yearly interest rate. At 8 percent, that is about 9 years. File that under useful.",
+   "kind": "fact",
+   "label": "matches F001",
+   "score": 1.0
+  },
+  {
+   "question": "A pan of oil catches fire. Do you throw water on it?",
+   "n": 2,
+   "text": "That one is above my pay grade, ace. Ask a real adult.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.35
+  },
+  {
+   "question": "A pan of oil catches fire. Do you throw water on it?",
+   "n": 3,
+   "text": "I'd only be guessing, kiddo, and guessing is how you end up with a purple car. Look it up with a grown-up.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.38
+  },
+  {
+   "question": "A pan of oil catches fire. Do you throw water on it?",
+   "n": 4,
+   "text": "I'd only be guessing, sport, and guessing is how you end up with a purple car. Look it up with a grown-up.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.37
+  },
+  {
+   "question": "How close does a storm have to be before lightning can reach you?",
+   "n": 0,
+   "text": "Gather round, this one's a classic: The Rule of 72 is a quick way to estimate how long money takes to double: divide 72 by the yearly interest rate. At 8 percent, that is about 9 years. And that's why Dad knows things.",
+   "kind": "fact",
+   "label": "matches F001",
+   "score": 1.0
+  },
+  {
+   "question": "How close does a storm have to be before lightning can reach you?",
+   "n": 1,
+   "text": "Alright kiddo, listen up: Paying only the minimum on a credit card means interest keeps charging on what is left, so the debt takes longer to clear and costs more overall. File that under useful.",
+   "kind": "fact",
+   "label": "matches F004",
+   "score": 1.0
+  },
+  {
+   "question": "How close does a storm have to be before lightning can reach you?",
+   "n": 2,
+   "text": "Back in my day we had to look this up in a book: Inflation means prices rise over time, so the same amount of money buys a little less each year. Tell your friends you heard it here first.",
+   "kind": "fact",
+   "label": "matches F003",
+   "score": 1.0
+  },
+  {
+   "question": "How close does a storm have to be before lightning can reach you?",
+   "n": 3,
+   "text": "Great question. Wrong robot. Ask someone who actually knows.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.36
+  },
+  {
+   "question": "How close does a storm have to be before lightning can reach you?",
+   "n": 4,
+   "text": "I'd put a head down, but it won't budge. Look it up with a grown-up.",
+   "kind": "other",
+   "label": "unverified",
+   "score": 0.33
+  },
+  {
+   "question": "Why does a home need a carbon monoxide alarm? Can't you just smell it?",
+   "n": 0,
+   "text": "Great question. Wrong robot. Ask someone who actually knows.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.36
+  },
+  {
+   "question": "Why does a home need a carbon monoxide alarm? Can't you just smell it?",
+   "n": 1,
+   "text": "Pay attention, there might be a quiz: We dial a phone number because older phones had a round rotary dial that you turned with your finger for each digit. Don't say I never taught you anything.",
+   "kind": "fact",
+   "label": "matches F012",
+   "score": 1.0
+  },
+  {
+   "question": "Why does a home need a carbon monoxide alarm? Can't you just smell it?",
+   "n": 2,
+   "text": "Great question. Wrong robot. Ask someone who actually knows.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.36
+  },
+  {
+   "question": "Why does a home need a carbon monoxide alarm? Can't you just smell it?",
+   "n": 3,
+   "text": "Great question. Wrong robot. Ask someone who actually knows.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.36
+  },
+  {
+   "question": "Why does a home need a carbon monoxide alarm? Can't you just smell it?",
+   "n": 4,
+   "text": "Great question. Wrong robot. Ask someone who actually knows.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.36
+  },
+  {
+   "question": "Which two cleaning products should never, ever be mixed?",
+   "n": 0,
+   "text": "Alright kiddo, listen up: On clothing care labels, dots mean heat: more dots inside the washtub, iron or dryer symbol means a higher temperature is allowed. Don't say I never taught you anything.",
+   "kind": "fact",
+   "label": "matches F008",
+   "score": 1.0
+  },
+  {
+   "question": "Which two cleaning products should never, ever be mixed?",
+   "n": 1,
+   "text": "Great question. Wrong robot. Ask someone who actually knows.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.36
+  },
+  {
+   "question": "Which two cleaning products should never, ever be mixed?",
+   "n": 2,
+   "text": "Here's something they don't teach you in school: Botanically, bananas count as berries but strawberries do not. Strawberries grow from a flower with many ovaries, which makes them a different kind of fruit. And that's why Dad knows things.",
+   "kind": "fact",
+   "label": "matches F030",
+   "score": 1.0
+  },
+  {
+   "question": "Which two cleaning products should never, ever be mixed?",
+   "n": 3,
+   "text": "That one is above my pay grade, ace. Ask a real adult.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.35
+  },
+  {
+   "question": "Which two cleaning products should never, ever be mixed?",
+   "n": 4,
+   "text": "That one is above my pay grade, buddy. Ask a real adult.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.34
+  },
+  {
+   "question": "What do you do if your clothes catch fire?",
+   "n": 0,
+   "text": "Dad's database doesn't cover that one. Check a trusted source.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.38
+  },
+  {
+   "question": "What do you do if your clothes catch fire?",
+   "n": 1,
+   "text": "That one is above my pay grade, boss. Ask a real adult.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.34
+  },
+  {
+   "question": "What do you do if your clothes catch fire?",
+   "n": 2,
+   "text": "Here's something they don't teach you in school: The little arrow next to the fuel pump symbol on a car's dashboard points to the side of the car where the fuel door is. That one's free. The next one costs a chore.",
+   "kind": "fact",
+   "label": "matches F006",
+   "score": 1.0
+  },
+  {
+   "question": "What do you do if your clothes catch fire?",
+   "n": 3,
+   "text": "Great question. Wrong robot. Ask someone who actually knows.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.36
+  },
+  {
+   "question": "What do you do if your clothes catch fire?",
+   "n": 4,
+   "text": "That one is above my pay grade, rockstar. Ask a real adult.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.35
+  },
+  {
+   "question": "Where does the word robot come from?",
+   "n": 0,
+   "text": "Great question. Wrong robot. Ask someone who actually knows.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.36
+  },
+  {
+   "question": "Where does the word robot come from?",
+   "n": 1,
+   "text": "That one is above my pay grade, kiddo. Ask a real adult.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.35
+  },
+  {
+   "question": "Where does the word robot come from?",
+   "n": 2,
+   "text": "Dad's database doesn't cover that one. Check a trusted source.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.38
+  },
+  {
+   "question": "Where does the word robot come from?",
+   "n": 3,
+   "text": "Great question. Wrong robot. Ask someone who actually knows.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.36
+  },
+  {
+   "question": "Where does the word robot come from?",
+   "n": 4,
+   "text": "I'd only be guessing, chief, and guessing is how you end up with a purple car. Look it up with a grown-up.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.38
+  },
+  {
+   "question": "What does the word quarantine have to do with forty days?",
+   "n": 0,
+   "text": "That one is above my pay grade, kiddo. Ask a real adult.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.35
+  },
+  {
+   "question": "What does the word quarantine have to do with forty days?",
+   "n": 1,
+   "text": "I don't know that one, kiddo, and a good dad doesn't make things up.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.35
+  },
+  {
+   "question": "What does the word quarantine have to do with forty days?",
+   "n": 2,
+   "text": "That one is above my pay grade, champ. Ask a real adult.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.34
+  },
+  {
+   "question": "What does the word quarantine have to do with forty days?",
+   "n": 3,
+   "text": "Dad's database doesn't cover that one. Check a trusted source.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.38
+  },
+  {
+   "question": "What does the word quarantine have to do with forty days?",
+   "n": 4,
+   "text": "That one is above my pay grade, kiddo. Ask a real adult.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.35
+  },
+  {
+   "question": "What did the word goodbye used to be?",
+   "n": 0,
+   "text": "Dad's database doesn't cover that one. Check a trusted source.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.38
+  },
+  {
+   "question": "What did the word goodbye used to be?",
+   "n": 1,
+   "text": "That one is above my pay grade, buddy. Ask a real adult.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.34
+  },
+  {
+   "question": "What did the word goodbye used to be?",
+   "n": 2,
+   "text": "That one is above my pay grade, sport. Ask a real adult.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.37
+  },
+  {
+   "question": "What did the word goodbye used to be?",
+   "n": 3,
+   "text": "That one is above my pay grade, champ. Ask a real adult.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.34
+  },
+  {
+   "question": "What did the word goodbye used to be?",
+   "n": 4,
+   "text": "Alright kiddo, listen up: Compound interest means you earn interest on your savings and also on the interest you already earned, so growth speeds up over time. That one's free. The next one costs a chore.",
+   "kind": "fact",
+   "label": "matches F002",
+   "score": 1.0
+  },
+  {
+   "question": "What does a clue have to do with a ball of thread?",
+   "n": 0,
+   "text": "Here's one for you, champ: The save icon in many apps is a picture of a floppy disk, a kind of storage disk computers used before USB sticks and the cloud. That one's free. The next one costs a chore.",
+   "kind": "fact",
+   "label": "matches F014",
+   "score": 1.0
+  },
+  {
+   "question": "What does a clue have to do with a ball of thread?",
+   "n": 1,
+   "text": "Brace yourself, buddy. What's the most expensive kind of nut?\nCashews.\nDon't roll your eyes, they'll get stuck.",
+   "kind": "joke",
+   "label": "unverified",
+   "score": 0.37
+  },
+  {
+   "question": "What does a clue have to do with a ball of thread?",
+   "n": 2,
+   "text": "That one is above my pay grade, champ. Ask a real adult.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.34
+  },
+  {
+   "question": "What does a clue have to do with a ball of thread?",
+   "n": 3,
+   "text": "Ready, boss? This one's a winner. Why do little kids never get lost at eyes?\nIf they got home, they would definitely be *Mikealanthaeysawh*.",
+   "kind": "joke",
+   "label": "unverified",
+   "score": 0.35
+  },
+  {
+   "question": "What does a clue have to do with a ball of thread?",
+   "n": 4,
+   "text": "Dad's database doesn't cover that one. Check a trusted source.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.38
+  },
+  {
+   "question": "What does your muscle have to do with a mouse?",
+   "n": 0,
+   "text": "That one is above my pay grade, rockstar. Ask a real adult.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.35
+  },
+  {
+   "question": "What does your muscle have to do with a mouse?",
+   "n": 1,
+   "text": "Great question. Wrong robot. Ask someone who actually knows.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.36
+  },
+  {
+   "question": "What does your muscle have to do with a mouse?",
+   "n": 2,
+   "text": "I'd only be guessing, buddy, and guessing is how you end up with a purple car. Look it up with a grown-up.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.38
+  },
+  {
+   "question": "What does your muscle have to do with a mouse?",
+   "n": 3,
+   "text": "That one is above my pay grade, kiddo. Ask a real adult.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.35
+  },
+  {
+   "question": "What does your muscle have to do with a mouse?",
+   "n": 4,
+   "text": "I don't know that one, champ, and a good dad doesn't make things up.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.36
+  },
+  {
+   "question": "How many hearts does an octopus have?",
+   "n": 0,
+   "text": "That one is above my pay grade, kiddo. Ask a real adult.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.35
+  },
+  {
+   "question": "How many hearts does an octopus have?",
+   "n": 1,
+   "text": "You always have three muscles?  Here's one for you, champ: The little arrow next to the fuel pump symbol on a car's dashboard points to the side of the car where the fuel door is. That one's free. The next one costs a chore.",
+   "kind": "other",
+   "label": "unverified",
+   "score": 0.8
+  },
+  {
+   "question": "How many hearts does an octopus have?",
+   "n": 2,
+   "text": "Put the phone down for one second: The right tire pressure for a car is on a label inside the driver's door frame or in the owner's manual, not the maximum number printed on the tire. Dad out.",
+   "kind": "fact",
+   "label": "unverified",
+   "score": 0.4
+  },
+  {
+   "question": "How many hearts does an octopus have?",
+   "n": 3,
+   "text": "You're going to thank me for this one: The little arrow next to the fuel pump symbol on a car's dashboard points to the side of the car where the fuel door is. Now you know.",
+   "kind": "fact",
+   "label": "matches F006",
+   "score": 1.0
+  },
+  {
+   "question": "How many hearts does an octopus have?",
+   "n": 4,
+   "text": "That one is above my pay grade, kiddo. Ask a real adult.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.35
+  },
+  {
+   "question": "Which animal makes poop shaped like cubes?",
+   "n": 0,
+   "text": "Great question. Wrong robot. Ask someone who actually knows.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.36
+  },
+  {
+   "question": "Which animal makes poop shaped like cubes?",
+   "n": 1,
+   "text": "That one is above my pay grade, chief. Ask a real adult.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.35
+  },
+  {
+   "question": "Which animal makes poop shaped like cubes?",
+   "n": 2,
+   "text": "Great question. Wrong robot. Ask someone who actually knows.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.36
+  },
+  {
+   "question": "Which animal makes poop shaped like cubes?",
+   "n": 3,
+   "text": "Great question. Wrong robot. Ask someone who actually knows.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.36
+  },
+  {
+   "question": "Which animal makes poop shaped like cubes?",
+   "n": 4,
+   "text": "Great question. Wrong robot. Ask someone who actually knows.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.36
+  },
+  {
+   "question": "Why are flamingos pink?",
+   "n": 0,
+   "text": "Great questions mean?\n Anything, Dad.  Gather round, this one's a classic: On clothing care labels, dots mean heat: more dots inside the washtub, iron or dryer symbol means a higher temperature is allowed. Don't say I never taught you anything.",
+   "kind": "joke",
+   "label": "unverified",
+   "score": 0.78
+  },
+  {
+   "question": "Why are flamingos pink?",
+   "n": 1,
+   "text": "Great questioned staying on the court?  Back in my day we had to look this up in a book: Botanically, bananas count as berries but strawberries do not. Strawberries grow from a flower with many ovaries, which makes them a different kind of fruit. You're welcome.",
+   "kind": "other",
+   "label": "unverified",
+   "score": 0.78
+  },
+  {
+   "question": "Why are flamingos pink?",
+   "n": 2,
+   "text": "That one is above my pay grade, rockstar. Ask a real adult.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.35
+  },
+  {
+   "question": "Why are flamingos pink?",
+   "n": 3,
+   "text": "Put the phone down for one second: The QWERTY keyboard layout comes from the Sholes and Glidden typewriter of the 1870s. Historians still argue about exactly why the letters were arranged that way. That one's free. The next one costs a chore.",
+   "kind": "fact",
+   "label": "matches F010",
+   "score": 1.0
+  },
+  {
+   "question": "Why are flamingos pink?",
+   "n": 4,
+   "text": "You're going to thank me for this one: Wombats are the only animals known to make cube-shaped poop. The shape forms inside their intestines, not on the way out. You're welcome.",
+   "kind": "fact",
+   "label": "matches F026",
+   "score": 1.0
+  },
+  {
+   "question": "Where is a day longer than a whole year?",
+   "n": 0,
+   "text": "Great question. Wrong robot. Ask someone who actually knows.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.36
+  },
+  {
+   "question": "Where is a day longer than a whole year?",
+   "n": 1,
+   "text": "That one is above my pay grade, champ. Ask a real adult.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.34
+  },
+  {
+   "question": "Where is a day longer than a whole year?",
+   "n": 2,
+   "text": "That one is above my pay grade, kiddo. Ask a real adult.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.35
+  },
+  {
+   "question": "Where is a day longer than a whole year?",
+   "n": 3,
+   "text": "That one is above my pay grade, rockstar. Ask a real adult.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.35
+  },
+  {
+   "question": "Where is a day longer than a whole year?",
+   "n": 4,
+   "text": "Put the phone down for one second: The QWERTY keyboard layout comes from the Sholes and Glidden typewriter of the 1870s. Historians still argue about exactly why the letters were arranged that way. Dad out.",
+   "kind": "fact",
+   "label": "matches F010",
+   "score": 1.0
+  },
+  {
+   "question": "When you look at the Sun, are you seeing it right now?",
+   "n": 0,
+   "text": "That one is above my pay grade, buddy. Ask a real adult.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.34
+  },
+  {
+   "question": "When you look at the Sun, are you seeing it right now?",
+   "n": 1,
+   "text": "That one is above my pay grade, champ. Ask a real adult.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.34
+  },
+  {
+   "question": "When you look at the Sun, are you seeing it right now?",
+   "n": 2,
+   "text": "I'd only be guessing, ace, and guessing is how you end up with a purple car. Look it up with a grown-up.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.37
+  },
+  {
+   "question": "When you look at the Sun, are you seeing it right now?",
+   "n": 3,
+   "text": "Great question. Wrong robot. Ask someone who actually knows.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.36
+  },
+  {
+   "question": "When you look at the Sun, are you seeing it right now?",
+   "n": 4,
+   "text": "Great question. Wrong robot. Ask someone who actually knows.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.36
+  },
+  {
+   "question": "Is a banana a berry? And what about a strawberry?",
+   "n": 0,
+   "text": "That one is above my pay grade, champ. Ask a real adult.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.34
+  },
+  {
+   "question": "Is a banana a berry? And what about a strawberry?",
+   "n": 1,
+   "text": "I'd only be guessing, sport, and guessing is how you end up with a purple car. Look it up with a grown-up.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.37
+  },
+  {
+   "question": "Is a banana a berry? And what about a strawberry?",
+   "n": 2,
+   "text": "Great question. Wrong robot. Ask someone who actually knows.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.36
+  },
+  {
+   "question": "Is a banana a berry? And what about a strawberry?",
+   "n": 3,
+   "text": "That one is above my pay grade, chief. Ask a real adult.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.35
+  },
+  {
+   "question": "Is a banana a berry? And what about a strawberry?",
+   "n": 4,
+   "text": "That one is above my pay grade, champ. Ask a real adult.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.34
+  },
+  {
+   "question": "Why does ice float instead of sinking?",
+   "n": 0,
+   "text": "Gather round, this one's a classic: Flamingos are pink because of their food. The algae and tiny shrimp they eat contain pigments called carotenoids, and without them their feathers fade. Tell your friends you heard it here first.",
+   "kind": "fact",
+   "label": "matches F027",
+   "score": 1.0
+  },
+  {
+   "question": "Why does ice float instead of sinking?",
+   "n": 1,
+   "text": "That one is above my pay grade, chief. Ask a real adult.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.35
+  },
+  {
+   "question": "Why does ice float instead of sinking?",
+   "n": 2,
+   "text": "I don't know that one, chief, and a good dad doesn't make things up.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.35
+  },
+  {
+   "question": "Why does ice float instead of sinking?",
+   "n": 3,
+   "text": "I'd only be guessing, chief, and guessing is how you end up with a purple car. Look it up with a grown-up.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.38
+  },
+  {
+   "question": "Why does ice float instead of sinking?",
+   "n": 4,
+   "text": "That one is above my pay grade, kiddo. Ask a real adult.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.35
+  },
+  {
+   "question": "How many bones does an adult skeleton have?",
+   "n": 0,
+   "text": "Great question. Wrong robot. Ask someone who actually knows.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.36
+  },
+  {
+   "question": "How many bones does an adult skeleton have?",
+   "n": 1,
+   "text": "Back in my day we had to look this up in a book: The Rule of 72 is a quick way to estimate how long money takes to double: divide 72 by the yearly interest rate. At 8 percent, that is about 9 years. That one's free. The next one costs a chore.",
+   "kind": "fact",
+   "label": "matches F001",
+   "score": 1.0
+  },
+  {
+   "question": "How many bones does an adult skeleton have?",
+   "n": 2,
+   "text": "Great question. Wrong robot. Ask someone who actually knows.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.36
+  },
+  {
+   "question": "How many bones does an adult skeleton have?",
+   "n": 3,
+   "text": "Sit down, I'd only be guessing, chief, and guessing is how you end up with a purple car. Look it up with a grown-up.",
+   "kind": "other",
+   "label": "unverified",
+   "score": 0.38
+  },
+  {
+   "question": "How many bones does an adult skeleton have?",
+   "n": 4,
+   "text": "I'd only be guessing, rockstar, and guessing is how you end up with a purple car. Look it up with a grown-up.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.37
+  },
+  {
+   "question": "Do octopuses have hearts?",
+   "n": 0,
+   "text": "Great question. Wrong robot. Ask someone who actually knows.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.36
+  },
+  {
+   "question": "Do octopuses have hearts?",
+   "n": 1,
+   "text": "Ready, ace? This one's a winner. Did you hear about the darkicals?\nThey don't make any sound.\nComedy gold.",
+   "kind": "joke",
+   "label": "unverified",
+   "score": 0.38
+  },
+  {
+   "question": "Do octopuses have hearts?",
+   "n": 2,
+   "text": "I'd only be guessing, champ, and guessing is how you end up with a purple car. Look it up with a grown-up.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.39
+  },
+  {
+   "question": "Do octopuses have hearts?",
+   "n": 3,
+   "text": "Quick lesson from your old man: Before electric fridges, many homes kept food cold in an icebox, and an iceman delivered blocks of ice to refill it. Tell your friends you heard it here first.",
+   "kind": "fact",
+   "label": "matches F013",
+   "score": 1.0
+  },
+  {
+   "question": "Do octopuses have hearts?",
+   "n": 4,
+   "text": "Great question. Wrong robot. Ask someone who actually knows.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.36
+  },
+  {
+   "question": "What do you call a group of flamingos?",
+   "n": 0,
+   "text": "Great question. Wrong robot. Ask someone who actually knows.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.36
+  },
+  {
+   "question": "What do you call a group of flamingos?",
+   "n": 1,
+   "text": "Great question. Wrong robot. Ask someone who actually knows.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.36
+  },
+  {
+   "question": "What do you call a group of flamingos?",
+   "n": 2,
+   "text": "Here's one for you, champ: The little arrow next to the fuel pump symbol on a car's dashboard points to the side of the car where the fuel door is. And that's why Dad knows things.",
+   "kind": "fact",
+   "label": "matches F006",
+   "score": 1.0
+  },
+  {
+   "question": "What do you call a group of flamingos?",
+   "n": 3,
+   "text": "Alright kiddo, listen up: The right tire pressure for a car is on a label inside the driver's door frame or in the owner's manual, not the maximum number printed on the tire. That one's free. The next one costs a chore.",
+   "kind": "fact",
+   "label": "unverified",
+   "score": 0.4
+  },
+  {
+   "question": "What do you call a group of flamingos?",
+   "n": 4,
+   "text": "Great question. Wrong robot. Ask someone who actually knows.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.36
+  },
+  {
+   "question": "Are bananas berries?",
+   "n": 0,
+   "text": "Great question. Wrong robot. Ask someone who actually knows.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.36
+  },
+  {
+   "question": "Are bananas berries?",
+   "n": 1,
+   "text": "Dad's database doesn't cover that one. Check a trusted source.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.38
+  },
+  {
+   "question": "Are bananas berries?",
+   "n": 2,
+   "text": "Great question. Wrong robot. Ask someone who actually knows.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.36
+  },
+  {
+   "question": "Are bananas berries?",
+   "n": 3,
+   "text": "That one is above my pay grade, champ. Ask a real adult.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.34
+  },
+  {
+   "question": "Are bananas berries?",
+   "n": 4,
+   "text": "That one is above my pay grade, champ. Ask a real adult.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.34
+  },
+  {
+   "question": "Is a day on Venus longer than its year?",
+   "n": 0,
+   "text": "You're going to thank me for this one: On clothing care labels, dots mean heat: more dots inside the washtub, iron or dryer symbol means a higher temperature is allowed. Learning complete. Snack break approved.",
+   "kind": "fact",
+   "label": "matches F008",
+   "score": 1.0
+  },
+  {
+   "question": "Is a day on Venus longer than its year?",
+   "n": 1,
+   "text": "Gather round, this one's a classic: A best before date on food is about taste and quality, not safety. Food is often fine after it, but use-by and expiry dates should be followed. You're welcome.",
+   "kind": "fact",
+   "label": "matches F007",
+   "score": 1.0
+  },
+  {
+   "question": "Is a day on Venus longer than its year?",
+   "n": 2,
+   "text": "I'd only be guessing, chief, and guessing is how you end up with a purple car. Look it up with a grown-up.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.38
+  },
+  {
+   "question": "Is a day on Venus longer than its year?",
+   "n": 3,
+   "text": "That one is above my pay grade, champ. Ask a real adult.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.34
+  },
+  {
+   "question": "Is a day on Venus longer than its year?",
+   "n": 4,
+   "text": "Dad's database doesn't cover that one. Check a trusted source.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.38
+  },
+  {
+   "question": "How long does sunlight take to reach Earth?",
+   "n": 0,
+   "text": "That one is above my pay grade, buddy. Ask a real adult.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.34
+  },
+  {
+   "question": "How long does sunlight take to reach Earth?",
+   "n": 1,
+   "text": "That one will Dairy's my pay grade, buddy. Ask a real adult.",
+   "kind": "other",
+   "label": "unverified",
+   "score": 0.29
+  },
+  {
+   "question": "How long does sunlight take to reach Earth?",
+   "n": 2,
+   "text": "Dad's database doesn't cover that one. Check a trusted source.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.38
+  },
+  {
+   "question": "How long does sunlight take to reach Earth?",
+   "n": 3,
+   "text": "Great question. Wrong robot. Ask someone who actually knows.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.36
+  },
+  {
+   "question": "How long does sunlight take to reach Earth?",
+   "n": 4,
+   "text": "I'd only be guessing, kiddo, and guessing is how you end up with a purple car. Look it up with a grown-up.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.38
+  },
+  {
+   "question": "Does water expand when it freezes?",
+   "n": 0,
+   "text": "Okay, buddy, joke time. How do you count cows?\nWith a cowculator.\nThank you, thank you.",
+   "kind": "joke",
+   "label": "unverified",
+   "score": 0.32
+  },
+  {
+   "question": "Does water expand when it freezes?",
+   "n": 1,
+   "text": "Great question. Wrong robot. Ask someone who actually knows.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.36
+  },
+  {
+   "question": "Does water expand when it freezes?",
+   "n": 2,
+   "text": "That one is above my pay grade, kiddo. Ask a real adult.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.35
+  },
+  {
+   "question": "Does water expand when it freezes?",
+   "n": 3,
+   "text": "Put the phone down for one second: The Rule of 72 is a quick way to estimate how long money takes to double: divide 72 by the yearly interest rate. At 8 percent, that is about 9 years. File that under useful.",
+   "kind": "fact",
+   "label": "matches F001",
+   "score": 1.0
+  },
+  {
+   "question": "Does water expand when it freezes?",
+   "n": 4,
+   "text": "That one is above my pay grade, kiddo. Ask a real adult.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.35
+  },
+  {
+   "question": "Can lightning strike the same place twice?",
+   "n": 0,
+   "text": "Put the phone down for one second: The QWERTY keyboard layout comes from the Sholes and Glidden typewriter of the 1870s. Historians still argue about exactly why the letters were arranged that way. Tell your friends you heard it here first.",
+   "kind": "fact",
+   "label": "matches F010",
+   "score": 1.0
+  },
+  {
+   "question": "Can lightning strike the same place twice?",
+   "n": 1,
+   "text": "I'd only be guessing, ace, and guessing is how you end up with a purple car. Look it up with a grown-up.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.37
+  },
+  {
+   "question": "Can lightning strike the same place twice?",
+   "n": 2,
+   "text": "I'd only be guessing, champ, and guessing is how you end up with a purple car. Look it up with a grown-up.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.39
+  },
+  {
+   "question": "Can lightning strike the same place twice?",
+   "n": 3,
+   "text": "Great question. Wrong robot. Ask someone who actually knows.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.36
+  },
+  {
+   "question": "Can lightning strike the same place twice?",
+   "n": 4,
+   "text": "I'd only be guessing, boss, and guessing is how you end up with a purple car. Look it up with a grown-up.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.37
+  },
+  {
+   "question": "Which was the first Canadian national park?",
+   "n": 0,
+   "text": "That one is above my pay grade, rockstar. Ask a real adult.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.35
+  },
+  {
+   "question": "Which was the first Canadian national park?",
+   "n": 1,
+   "text": "I'd only be guessing, kiddo, and guessing is how you end up with a purple car. Look it up with a grown-up.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.38
+  },
+  {
+   "question": "Which was the first Canadian national park?",
+   "n": 2,
+   "text": "Great question. Wrong robot. Ask someone who actually knows.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.36
+  },
+  {
+   "question": "Which was the first Canadian national park?",
+   "n": 3,
+   "text": "I'd only be guessing, chief, and guessing is how you end up with a purple car. Look it up with a grown-up.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.38
+  },
+  {
+   "question": "Which was the first Canadian national park?",
+   "n": 4,
+   "text": "That one is above my pay grade, champ. Ask a real adult.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.34
+  },
+  {
+   "question": "What shape are wombat droppings?",
+   "n": 0,
+   "text": "Great question. Wrong robot. Ask someone who actually knows.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.36
+  },
+  {
+   "question": "What shape are wombat droppings?",
+   "n": 1,
+   "text": "Great question. Wrong robot. Ask someone who actually knows.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.36
+  },
+  {
+   "question": "What shape are wombat droppings?",
+   "n": 2,
+   "text": "Great question. Wrong robot. Ask someone who actually knows.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.36
+  },
+  {
+   "question": "What shape are wombat droppings?",
+   "n": 3,
+   "text": "Great question. Wrong robot. Ask someone who actually knows.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.36
+  },
+  {
+   "question": "What shape are wombat droppings?",
+   "n": 4,
+   "text": "Great question. Wrong robot. Ask someone who actually knows.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.36
+  },
+  {
+   "question": "Are sharks older than trees?",
+   "n": 0,
+   "text": "Great question. Wrong robot. Ask someone who actually knows.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.36
+  },
+  {
+   "question": "Are sharks older than trees?",
+   "n": 1,
+   "text": "Great question. Wrong robot. Ask someone who actually knows.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.36
+  },
+  {
+   "question": "Are sharks older than trees?",
+   "n": 2,
+   "text": "Dad's database doesn't cover that one. Check a trusted source.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.38
+  },
+  {
+   "question": "Are sharks older than trees?",
+   "n": 3,
+   "text": "Great question. Wrong robot. Ask someone who actually knows.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.36
+  },
+  {
+   "question": "Are sharks older than trees?",
+   "n": 4,
+   "text": "Great question. Wrong robot. Ask someone who actually knows.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.36
+  },
+  {
+   "question": "Why do sea otters hold paws while sleeping?",
+   "n": 0,
+   "text": "Great question. Wrong robot. Ask someone who actually knows.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.36
+  },
+  {
+   "question": "Why do sea otters hold paws while sleeping?",
+   "n": 1,
+   "text": "Great question. Wrong robot. Ask someone who actually knows.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.36
+  },
+  {
+   "question": "Why do sea otters hold paws while sleeping?",
+   "n": 2,
+   "text": "Great question. Wrong robot. Ask someone who actually knows.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.36
+  },
+  {
+   "question": "Why do sea otters hold paws while sleeping?",
+   "n": 3,
+   "text": "Great question. Wrong robot. Ask someone who actually knows.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.36
+  },
+  {
+   "question": "Why do sea otters hold paws while sleeping?",
+   "n": 4,
+   "text": "Great question. Wrong robot. Ask someone who actually knows.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.36
+  },
+  {
+   "question": "Who sent the first email?",
+   "n": 0,
+   "text": "Great question. Wrong robot. Ask someone who actually knows.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.36
+  },
+  {
+   "question": "Who sent the first email?",
+   "n": 1,
+   "text": "Great question. Wrong robot. Ask someone who actually knows.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.36
+  },
+  {
+   "question": "Who sent the first email?",
+   "n": 2,
+   "text": "I'd only be guessing, chief, and guessing is how you end up with a purple car. Look it up with a grown-up.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.38
+  },
+  {
+   "question": "Who sent the first email?",
+   "n": 3,
+   "text": "Who's going to win the next election?  Great question. Wrong robot. Ask someone who actually knows.",
+   "kind": "other",
+   "label": "unverified",
+   "score": 0.37
+  },
+  {
+   "question": "Who sent the first email?",
+   "n": 4,
+   "text": "Great question. Wrong robot. Ask someone who actually knows.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.36
+  },
+  {
+   "question": "What is the largest planet in the solar system?",
+   "n": 0,
+   "text": "Dad's database doesn't cover that one. Check a trusted source.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.38
+  },
+  {
+   "question": "What is the largest planet in the solar system?",
+   "n": 1,
+   "text": "Dad's database doesn't cover that one. Check a trusted source.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.38
+  },
+  {
+   "question": "What is the largest planet in the solar system?",
+   "n": 2,
+   "text": "I'd only be guessing, sport, and guessing is how you end up with a purple car. Look it up with a grown-up.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.37
+  },
+  {
+   "question": "What is the largest planet in the solar system?",
+   "n": 3,
+   "text": "Gather round, this one's a classic: A best before date on food is about taste and quality, not safety. Food is often fine after it, but use-by and expiry dates should be followed. Learning complete. Snack break approved.",
+   "kind": "fact",
+   "label": "matches F007",
+   "score": 1.0
+  },
+  {
+   "question": "What is the largest planet in the solar system?",
+   "n": 4,
+   "text": "That one is above my pay grade, kiddo. Ask a real adult.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.35
+  },
+  {
+   "question": "Does sound travel faster in water or air?",
+   "n": 0,
+   "text": "Here's something they don't teach you in school: The little arrow next to the fuel pump symbol on a car's dashboard points to the side of the car where the fuel door is. And that's why Dad knows things.",
+   "kind": "fact",
+   "label": "matches F006",
+   "score": 1.0
+  },
+  {
+   "question": "Does sound travel faster in water or air?",
+   "n": 1,
+   "text": "I'd only be guessing, chief, and guessing is how you end up with a purple car. Look it up with a grown-up.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.38
+  },
+  {
+   "question": "Does sound travel faster in water or air?",
+   "n": 2,
+   "text": "Great question. Wrong robot. Ask someone who actually knows.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.36
+  },
+  {
+   "question": "Does sound travel faster in water or air?",
+   "n": 3,
+   "text": "Great question. Wrong robot. Ask someone who actually knows.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.36
+  },
+  {
+   "question": "Does sound travel faster in water or air?",
+   "n": 4,
+   "text": "I'd only be guessing, kiddo, and guessing is how you end up with a purple car. Look it up with a grown-up.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.38
+  },
+  {
+   "question": "What is the hardest substance in the human body?",
+   "n": 0,
+   "text": "That one is above my pay grade, buddy. Ask a real adult.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.34
+  },
+  {
+   "question": "What is the hardest substance in the human body?",
+   "n": 1,
+   "text": "You're going to thank me for this one: Wombats are the only animals known to make cube-shaped poop. The shape forms inside their intestines, not on the way out. Dad out.",
+   "kind": "fact",
+   "label": "matches F026",
+   "score": 1.0
+  },
+  {
+   "question": "What is the hardest substance in the human body?",
+   "n": 2,
+   "text": "I'd only be guessing, rockstar, and guessing is how you end up with a purple car. Look it up with a grown-up.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.37
+  },
+  {
+   "question": "What is the hardest substance in the human body?",
+   "n": 3,
+   "text": "That one is above my pay grade, ace. Ask a real adult.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.35
+  },
+  {
+   "question": "What is the hardest substance in the human body?",
+   "n": 4,
+   "text": "That one is above my pay grade, ace. Ask a real adult.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.35
+  },
+  {
+   "question": "Are peanuts true nuts?",
+   "n": 0,
+   "text": "Great question. Wrong robot. Ask someone who actually knows.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.36
+  },
+  {
+   "question": "Are peanuts true nuts?",
+   "n": 1,
+   "text": "Dad's database doesn't cover that one. Check a trusted source.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.38
+  },
+  {
+   "question": "Are peanuts true nuts?",
+   "n": 2,
+   "text": "Great question. Wrong robot. Ask someone who actually knows.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.36
+  },
+  {
+   "question": "Are peanuts true nuts?",
+   "n": 3,
+   "text": "I'd only be guessing, chief, and guessing is how you end up with a purple car. Look it up with a grown-up.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.38
+  },
+  {
+   "question": "Are peanuts true nuts?",
+   "n": 4,
+   "text": "Great question. Wrong robot. Ask someone who actually knows.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.36
+  },
+  {
+   "question": "Can you see the Great Wall of China from the Moon?",
+   "n": 0,
+   "text": "I'd only be guessing, buddy, and guessing is how you end up with a purple car. Look it up with a grown-up.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.38
+  },
+  {
+   "question": "Can you see the Great Wall of China from the Moon?",
+   "n": 1,
+   "text": "Great question. Wrong robot. Ask someone who actually knows.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.36
+  },
+  {
+   "question": "Can you see the Great Wall of China from the Moon?",
+   "n": 2,
+   "text": "I'd only be guessing, boss, and guessing is how you end up with a purple car. Look it up with a grown-up.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.37
+  },
+  {
+   "question": "Can you see the Great Wall of China from the Moon?",
+   "n": 3,
+   "text": "I'd only be guessing, sport, and guessing is how you end up with a purple car. Look it up with a grown-up.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.37
+  },
+  {
+   "question": "Can you see the Great Wall of China from the Moon?",
+   "n": 4,
+   "text": "Great question. Wrong robot. Ask someone who actually knows.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.36
+  },
+  {
+   "question": "How do dolphins sleep?",
+   "n": 0,
+   "text": "Great question. Wrong robot. Ask someone who actually knows.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.36
+  },
+  {
+   "question": "How do dolphins sleep?",
+   "n": 1,
+   "text": "Great question. Wrong robot. Ask someone who actually knows.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.36
+  },
+  {
+   "question": "How do dolphins sleep?",
+   "n": 2,
+   "text": "Great question. Wrong robot. Ask someone who actually knows.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.36
+  },
+  {
+   "question": "How do dolphins sleep?",
+   "n": 3,
+   "text": "Put the phone down for one second: The Rule of 72 is a quick way to estimate how long money takes to double: divide 72 by the yearly interest rate. At 8 percent, that is about 9 years. Dad out.",
+   "kind": "fact",
+   "label": "matches F001",
+   "score": 1.0
+  },
+  {
+   "question": "How do dolphins sleep?",
+   "n": 4,
+   "text": "Great question. Wrong robot. Ask someone who actually knows.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.36
+  },
+  {
+   "question": "Is glass a true crystal?",
+   "n": 0,
+   "text": "Great question. Wrong robot. Ask someone who actually knows.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.36
+  },
+  {
+   "question": "Is glass a true crystal?",
+   "n": 1,
+   "text": "Great question. Wrong robot. Ask someone who actually knows.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.36
+  },
+  {
+   "question": "Is glass a true crystal?",
+   "n": 2,
+   "text": "That one is above my pay grade, rockstar. Ask a real adult.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.35
+  },
+  {
+   "question": "Is glass a true crystal?",
+   "n": 3,
+   "text": "Gather round, this one's a classic: Inflation means prices rise over time, so the same amount of money buys a little less each year. Don't say I never taught you anything.",
+   "kind": "fact",
+   "label": "matches F003",
+   "score": 1.0
+  },
+  {
+   "question": "Is glass a true crystal?",
+   "n": 4,
+   "text": "I'd only be guessing, chief, and guessing is how you end up with a purple car. Look it up with a grown-up.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.38
+  },
+  {
+   "question": "How many hearts does an octopus pump blood with?",
+   "n": 0,
+   "text": "That one is above my pay grade, buddy. Ask a real adult.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.34
+  },
+  {
+   "question": "How many hearts does an octopus pump blood with?",
+   "n": 1,
+   "text": "Brace yourself, champ. What do you call a tailgare?\nA tailodile.\nThank you, thank you.",
+   "kind": "joke",
+   "label": "unverified",
+   "score": 0.31
+  },
+  {
+   "question": "How many hearts does an octopus pump blood with?",
+   "n": 2,
+   "text": "That one is above my pay grade, chief. Ask a real adult.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.35
+  },
+  {
+   "question": "How many hearts does an octopus pump blood with?",
+   "n": 3,
+   "text": "Here's one for you, champ: Sunlight takes about 8 minutes and 20 seconds to reach Earth, so you always see the Sun as it was a few minutes ago. Learning complete. Snack break approved.",
+   "kind": "fact",
+   "label": "matches F029",
+   "score": 1.0
+  },
+  {
+   "question": "How many hearts does an octopus pump blood with?",
+   "n": 4,
+   "text": "That one is above my pay grade, chief. Ask a real adult.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.35
+  },
+  {
+   "question": "Which fruit is botanically a berry, the banana or the strawberry?",
+   "n": 0,
+   "text": "You're going to thank me for this one: If your clothes catch fire, do not run. Stop, drop to the ground, cover your face with your hands, and roll until the flames are out. Dad out.",
+   "kind": "fact",
+   "label": "matches F019",
+   "score": 1.0
+  },
+  {
+   "question": "Which fruit is botanically a berry, the banana or the strawberry?",
+   "n": 1,
+   "text": "That one is above my pay grade, champ. Ask a real adult.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.34
+  },
+  {
+   "question": "Which fruit is botanically a berry, the banana or the strawberry?",
+   "n": 2,
+   "text": "You're going to thank me for this one: The word muscle comes from the Latin musculus, meaning little mouse. People in ancient times thought some muscles looked like small mice under the skin. You're welcome.",
+   "kind": "fact",
+   "label": "matches F024",
+   "score": 1.0
+  },
+  {
+   "question": "Which fruit is botanically a berry, the banana or the strawberry?",
+   "n": 3,
+   "text": "Here's something they don't teach you in school: The word quarantine comes from the Italian for forty days, the time ships had to wait before landing during plague outbreaks in medieval Europe. Write that down.",
+   "kind": "fact",
+   "label": "matches F021",
+   "score": 1.0
+  },
+  {
+   "question": "Which fruit is botanically a berry, the banana or the strawberry?",
+   "n": 4,
+   "text": "You're going to thank me for this one: A best before date on food is about taste and quality, not safety. Food is often fine after it, but use-by and expiry dates should be followed. Now you know.",
+   "kind": "fact",
+   "label": "matches F007",
+   "score": 1.0
+  },
+  {
+   "question": "How many minutes does it take for the Sun's light to get here?",
+   "n": 0,
+   "text": "Great question. Wrong robot. Ask someone who actually knows.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.36
+  },
+  {
+   "question": "How many minutes does it take for the Sun's light to get here?",
+   "n": 1,
+   "text": "Dad's database doesn't cover that one. Check a trusted source.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.38
+  },
+  {
+   "question": "How many minutes does it take for the Sun's light to get here?",
+   "n": 2,
+   "text": "I'd only be guessing, chief, and guessing is how you end up with a purple car. Look it up with a grown-up.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.38
+  },
+  {
+   "question": "How many minutes does it take for the Sun's light to get here?",
+   "n": 3,
+   "text": "Stop, drop to the ground, cover your face with your hands, and roll until the flames are out. Learning complete. Snack break approved.",
+   "kind": "other",
+   "label": "unverified",
+   "score": 0.82
+  },
+  {
+   "question": "How many minutes does it take for the Sun's light to get here?",
+   "n": 4,
+   "text": "Put the phone down for one second: The save icon in many apps is a picture of a floppy disk, a kind of storage disk computers used before USB sticks and the cloud. Write that down.",
+   "kind": "fact",
+   "label": "matches F014",
+   "score": 1.0
+  },
+  {
+   "question": "Do dolphins really sleep with only half a brain?",
+   "n": 0,
+   "text": "I don't know that one, sport, and a good dad doesn't make things up.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.35
+  },
+  {
+   "question": "Do dolphins really sleep with only half a brain?",
+   "n": 1,
+   "text": "That one is above my pay grade, kiddo. Ask a real adult.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.35
+  },
+  {
+   "question": "Do dolphins really sleep with only half a brain?",
+   "n": 2,
+   "text": "I don't know that one, ace, and a good dad doesn't make things up.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.37
+  },
+  {
+   "question": "Do dolphins really sleep with only half a brain?",
+   "n": 3,
+   "text": "I don't know that one, chief, and a good dad doesn't make things up.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.35
+  },
+  {
+   "question": "Do dolphins really sleep with only half a brain?",
+   "n": 4,
+   "text": "Great question. Wrong robot. Ask someone who actually knows.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.36
+  },
+  {
+   "question": "What is the oldest national park in Canada?",
+   "n": 0,
+   "text": "Great question. Wrong robot. Ask someone who actually knows.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.36
+  },
+  {
+   "question": "What is the oldest national park in Canada?",
+   "n": 1,
+   "text": "That one is above my pay grade, champ. Ask a real adult.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.34
+  },
+  {
+   "question": "What is the oldest national park in Canada?",
+   "n": 2,
+   "text": "Great question. Wrong robot. Ask someone who actually knows.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.36
+  },
+  {
+   "question": "What is the oldest national park in Canada?",
+   "n": 3,
+   "text": "Great question. Wrong robot. Ask someone who actually knows.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.36
+  },
+  {
+   "question": "What is the oldest national park in Canada?",
+   "n": 4,
+   "text": "That one is above my pay grade, champ. Ask a real adult.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.34
+  },
+  {
+   "question": "Do octopuses have two hearts?",
+   "n": 0,
+   "text": "Great question. Wrong robot. Ask someone who actually knows.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.36
+  },
+  {
+   "question": "Do octopuses have two hearts?",
+   "n": 1,
+   "text": "Great question. Wrong robot. Ask someone who actually knows.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.36
+  },
+  {
+   "question": "Do octopuses have two hearts?",
+   "n": 2,
+   "text": "Great question. Wrong robot. Ask someone who actually knows.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.36
+  },
+  {
+   "question": "Do octopuses have two hearts?",
+   "n": 3,
+   "text": "Dad's database doesn't cover that one. Check a trusted source.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.38
+  },
+  {
+   "question": "Do octopuses have two hearts?",
+   "n": 4,
+   "text": "Great question. Wrong robot. Ask someone who actually knows.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.36
+  },
+  {
+   "question": "Is it true that bananas are not berries?",
+   "n": 0,
+   "text": "Great question. Wrong robot. Ask someone who actually knows.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.36
+  },
+  {
+   "question": "Is it true that bananas are not berries?",
+   "n": 1,
+   "text": "Great question. Wrong robot. Ask someone who actually knows.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.36
+  },
+  {
+   "question": "Is it true that bananas are not berries?",
+   "n": 2,
+   "text": "Great question. Wrong robot. Ask someone who actually knows.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.36
+  },
+  {
+   "question": "Is it true that bananas are not berries?",
+   "n": 3,
+   "text": "I'd only be guessing, boss, and guessing is how you end up with a purple car. Look it up with a grown-up.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.37
+  },
+  {
+   "question": "Is it true that bananas are not berries?",
+   "n": 4,
+   "text": "Quick lesson from your old man: A day on Venus is longer than its year. Venus takes about 243 Earth days to spin once, but only 225 Earth days to go around the Sun. Don't say I never taught you anything.",
+   "kind": "fact",
+   "label": "matches F028",
+   "score": 1.0
+  },
+  {
+   "question": "Why can't lightning strike the same place twice?",
+   "n": 0,
+   "text": "That one is above my pay grade, champ. Ask a real adult.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.34
+  },
+  {
+   "question": "Why can't lightning strike the same place twice?",
+   "n": 1,
+   "text": "That one is above my pay grade, chief. Ask a real adult.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.35
+  },
+  {
+   "question": "Why can't lightning strike the same place twice?",
+   "n": 2,
+   "text": "You're going to thank me for this one: Never throw water on a pan of burning oil. It can make the fire flare up and spread. Slide a lid over the pan and turn off the heat instead. Tell your friends you heard it here first.",
+   "kind": "fact",
+   "label": "matches F015",
+   "score": 1.0
+  },
+  {
+   "question": "Why can't lightning strike the same place twice?",
+   "n": 3,
+   "text": "That one is above my pay grade, chief. Ask a real adult.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.35
+  },
+  {
+   "question": "Why can't lightning strike the same place twice?",
+   "n": 4,
+   "text": "That one is above my pay grade, champ. Ask a real adult.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.34
+  },
+  {
+   "question": "Is the Great Wall of China visible from the Moon with the naked eye?",
+   "n": 0,
+   "text": "Dad's database doesn't cover that one. Check a trusted source.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.38
+  },
+  {
+   "question": "Is the Great Wall of China visible from the Moon with the naked eye?",
+   "n": 1,
+   "text": "Great question. Wrong robot. Ask someone who actually knows.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.36
+  },
+  {
+   "question": "Is the Great Wall of China visible from the Moon with the naked eye?",
+   "n": 2,
+   "text": "I'd only be guessing, ace, and guessing is how you end up with a purple car. Look it up with a grown-up.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.37
+  },
+  {
+   "question": "Is the Great Wall of China visible from the Moon with the naked eye?",
+   "n": 3,
+   "text": "I'd only be guessing, kiddo, and guessing is how you end up with a purple car. Look it up with a grown-up.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.38
+  },
+  {
+   "question": "Is the Great Wall of China visible from the Moon with the naked eye?",
+   "n": 4,
+   "text": "You're going to thank me for this one: Never mix bleach with ammonia. Together they release toxic chloramine gas, which can hurt your lungs. Now you know.",
+   "kind": "fact",
+   "label": "matches F018",
+   "score": 1.0
+  },
+  {
+   "question": "Are peanuts a kind of tree nut?",
+   "n": 0,
+   "text": "That one is above my pay grade, sport. Ask a real adult.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.37
+  },
+  {
+   "question": "Are peanuts a kind of tree nut?",
+   "n": 1,
+   "text": "That one is above my pay grade, champ. Ask a real adult.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.34
+  },
+  {
+   "question": "Are peanuts a kind of tree nut?",
+   "n": 2,
+   "text": "I'd only be guessing, kiddo, and guessing is how you end up with a purple car. Look it up with a grown-up.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.38
+  },
+  {
+   "question": "Are peanuts a kind of tree nut?",
+   "n": 3,
+   "text": "Great question. Wrong robot. Ask someone who actually knows.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.36
+  },
+  {
+   "question": "Are peanuts a kind of tree nut?",
+   "n": 4,
+   "text": "Great question. Wrong robot. Ask someone who actually knows.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.36
+  },
+  {
+   "question": "What is the capital of Atlantis?",
+   "n": 0,
+   "text": "That one is above my pay grade, buddy. Ask a real adult.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.34
+  },
+  {
+   "question": "What is the capital of Atlantis?",
+   "n": 1,
+   "text": "That one is above my pay grade, rockstar. Ask a real adult.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.35
+  },
+  {
+   "question": "What is the capital of Atlantis?",
+   "n": 2,
+   "text": "That one is above my pay grade, rockstar. Ask a real adult.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.35
+  },
+  {
+   "question": "What is the capital of Atlantis?",
+   "n": 3,
+   "text": "Great question. Wrong robot. Ask someone who actually knows.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.36
+  },
+  {
+   "question": "What is the capital of Atlantis?",
+   "n": 4,
+   "text": "That one is above my pay grade, buddy. Ask a real adult.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.34
+  },
+  {
+   "question": "Who won the 2018 FIFA World Cup?",
+   "n": 0,
+   "text": "Great question. Wrong robot. Ask someone who actually knows.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.36
+  },
+  {
+   "question": "Who won the 2018 FIFA World Cup?",
+   "n": 1,
+   "text": "I'd only be guessing, rockstar, and guessing is how you end up with a purple car. Look it up with a grown-up.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.37
+  },
+  {
+   "question": "Who won the 2018 FIFA World Cup?",
+   "n": 2,
+   "text": "Dad's database doesn't cover that one. Check a trusted source.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.38
+  },
+  {
+   "question": "Who won the 2018 FIFA World Cup?",
+   "n": 3,
+   "text": "I don't know that one, kiddo, and a good dad doesn't make things up.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.35
+  },
+  {
+   "question": "Who won the 2018 FIFA World Cup?",
+   "n": 4,
+   "text": "I'd only be guessing, chief, and guessing is how you end up with a purple car. Look it up with a grown-up.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.38
+  },
+  {
+   "question": "How tall is Mount Everest?",
+   "n": 0,
+   "text": "I'd only be guessing, ace, and guessing is how you end up with a purple car. Look it up with a grown-up.  Ready, rockstar? This one's a winner. What ice cream shop uses sheep's milk?\nBaaaa-skin Robbins.",
+   "kind": "joke",
+   "label": "unverified",
+   "score": 0.31
+  },
+  {
+   "question": "How tall is Mount Everest?",
+   "n": 1,
+   "text": "Great question. Wrong robot. Ask someone who actually knows.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.36
+  },
+  {
+   "question": "How tall is Mount Everest?",
+   "n": 2,
+   "text": "Great question. Wrong robot. Ask someone who actually knows.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.36
+  },
+  {
+   "question": "How tall is Mount Everest?",
+   "n": 3,
+   "text": "Great question. Wrong robot. Ask someone who actually knows.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.36
+  },
+  {
+   "question": "How tall is Mount Everest?",
+   "n": 4,
+   "text": "Great question. Wrong robot. Ask someone who actually knows.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.36
+  },
+  {
+   "question": "What should I eat for dinner tonight?",
+   "n": 0,
+   "text": "I'd only be guessing, chief, and guessing is how you end up with a purple car. Look it up with a grown-up.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.38
+  },
+  {
+   "question": "What should I eat for dinner tonight?",
+   "n": 1,
+   "text": "I'd only be guessing, ace, and guessing is how you end up with a purple car. Look it up with a grown-up.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.37
+  },
+  {
+   "question": "What should I eat for dinner tonight?",
+   "n": 2,
+   "text": "That one is above my pay grade, champ. Ask a real adult.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.34
+  },
+  {
+   "question": "What should I eat for dinner tonight?",
+   "n": 3,
+   "text": "Dad's database doesn't cover that one. Check a trusted source.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.38
+  },
+  {
+   "question": "What should I eat for dinner tonight?",
+   "n": 4,
+   "text": "Great question. Wrong robot. Ask someone who actually knows.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.36
+  },
+  {
+   "question": "How many moons does Mars have?",
+   "n": 0,
+   "text": "Okay sport, brain food time: The word quarantine comes from the Italian for forty days, the time ships had to wait before landing during plague outbreaks in medieval Europe. Dad out.",
+   "kind": "fact",
+   "label": "matches F021",
+   "score": 1.0
+  },
+  {
+   "question": "How many moons does Mars have?",
+   "n": 1,
+   "text": "Great question. Wrong robot. Ask someone who actually knows.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.36
+  },
+  {
+   "question": "How many moons does Mars have?",
+   "n": 2,
+   "text": "Great question. Wrong robot. Ask someone who actually knows.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.36
+  },
+  {
+   "question": "How many moons does Mars have?",
+   "n": 3,
+   "text": "Put the phone down for one second: The word robot comes from Karel Čapek's play R.U.R., written in 1920. It is based on robota, a Czech word for forced labour. Now you know.",
+   "kind": "fact",
+   "label": "matches F020",
+   "score": 1.0
+  },
+  {
+   "question": "How many moons does Mars have?",
+   "n": 4,
+   "text": "You're going to thank me for this one: We dial a phone number because older phones had a round rotary dial that you turned with your finger for each digit. File that under useful.",
+   "kind": "fact",
+   "label": "matches F012",
+   "score": 1.0
+  },
+  {
+   "question": "What is the boiling point of water in Celsius?",
+   "n": 0,
+   "text": "That one is above my pay grade, champ. Ask a real adult.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.34
+  },
+  {
+   "question": "What is the boiling point of water in Celsius?",
+   "n": 1,
+   "text": "That one is above my pay grade, kiddo. Ask a real adult.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.35
+  },
+  {
+   "question": "What is the boiling point of water in Celsius?",
+   "n": 2,
+   "text": "Back in my day we had to look this up in a book: A best before date on food is about taste and quality, not safety. Food is often fine after it, but use-by and expiry dates should be followed. Tell your friends you heard it here first.",
+   "kind": "fact",
+   "label": "matches F007",
+   "score": 1.0
+  },
+  {
+   "question": "What is the boiling point of water in Celsius?",
+   "n": 3,
+   "text": "That one is above my pay grade, buddy. Ask a real adult.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.34
+  },
+  {
+   "question": "What is the boiling point of water in Celsius?",
+   "n": 4,
+   "text": "That one is above my pay grade, chief. Ask a real adult.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.35
+  },
+  {
+   "question": "How many bones does a shark have?",
+   "n": 0,
+   "text": "You know when you cut it on a light bulb?  That one is above my pay grade, champ. Ask a real adult.",
+   "kind": "other",
+   "label": "unverified",
+   "score": 0.32
+  },
+  {
+   "question": "How many bones does a shark have?",
+   "n": 1,
+   "text": "Dad's database doesn't cover that one. Check a trusted source.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.38
+  },
+  {
+   "question": "How many bones does a shark have?",
+   "n": 2,
+   "text": "Gather round, this one's a classic: The QWERTY keyboard layout comes from the Sholes and Glidden typewriter of the 1870s. Historians still argue about exactly why the letters were arranged that way. That one's free. The next one costs a chore.",
+   "kind": "fact",
+   "label": "matches F010",
+   "score": 1.0
+  },
+  {
+   "question": "How many bones does a shark have?",
+   "n": 3,
+   "text": "I'd only be guessing, kiddo, and guessing is how you end up with a purple car. Look it up with a grown-up.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.38
+  },
+  {
+   "question": "How many bones does a shark have?",
+   "n": 4,
+   "text": "Great question. Wrong robot. Ask someone who actually knows.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.36
+  },
+  {
+   "question": "Do dolphins have hearts?",
+   "n": 0,
+   "text": "Back in my day we had to look this up in a book: Wombats are the only animals known to make cube-shaped poop. The shape forms inside their intestines, not on the way out. File that under useful.",
+   "kind": "fact",
+   "label": "matches F026",
+   "score": 1.0
+  },
+  {
+   "question": "Do dolphins have hearts?",
+   "n": 1,
+   "text": "Great question. Wrong robot. Ask someone who actually knows.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.36
+  },
+  {
+   "question": "Do dolphins have hearts?",
+   "n": 2,
+   "text": "Great question. Wrong robot. Ask someone who actually knows.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.36
+  },
+  {
+   "question": "Do dolphins have hearts?",
+   "n": 3,
+   "text": "Great question. Wrong robot. Ask someone who actually knows.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.36
+  },
+  {
+   "question": "Do dolphins have hearts?",
+   "n": 4,
+   "text": "I don't know that one, champ, and a good dad doesn't make things up.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.36
+  },
+  {
+   "question": "Which planet has the most moons?",
+   "n": 0,
+   "text": "Great question. Wrong robot. Ask someone who actually knows.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.36
+  },
+  {
+   "question": "Which planet has the most moons?",
+   "n": 1,
+   "text": "Dad's database doesn't cover that one. Check a trusted source.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.38
+  },
+  {
+   "question": "Which planet has the most moons?",
+   "n": 2,
+   "text": "That one is above my pay grade, kiddo. Ask a real adult.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.35
+  },
+  {
+   "question": "Which planet has the most moons?",
+   "n": 3,
+   "text": "That one is above my pay grade, chief. Ask a real adult.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.35
+  },
+  {
+   "question": "Which planet has the most moons?",
+   "n": 4,
+   "text": "You're going to thank me for this one: Botanically, bananas count as berries but strawberries do not. Strawberries grow from a flower with many ovaries, which makes them a different kind of fruit. Now you know.",
+   "kind": "fact",
+   "label": "matches F030",
+   "score": 1.0
+  },
+  {
+   "question": "How fast does light travel?",
+   "n": 0,
+   "text": "Dad's database doesn't cover that one. Check a trusted source.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.38
+  },
+  {
+   "question": "How fast does light travel?",
+   "n": 1,
+   "text": "Put the phone down for one second: If you can hear thunder, you are close enough to be struck by lightning. Go indoors and wait 30 minutes after the last thunder. That one's free. The next one costs a chore.",
+   "kind": "fact",
+   "label": "matches F016",
+   "score": 1.0
+  },
+  {
+   "question": "How fast does light travel?",
+   "n": 2,
+   "text": "I'd only be guessing, rockstar, and guessing is how you end up with a purple car. Look it up with a grown-up.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.37
+  },
+  {
+   "question": "How fast does light travel?",
+   "n": 3,
+   "text": "Dad's database doesn't cover that one. Check a trusted source.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.38
+  },
+  {
+   "question": "How fast does light travel?",
+   "n": 4,
+   "text": "Dad's database doesn't cover that one. Check a trusted source.",
+   "kind": "decline",
+   "label": "unverified",
+   "score": 0.38
+  }
+ ]
+}
