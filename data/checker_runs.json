@@ -36,38 +36,6 @@
    "considered": ["f005", "f011", "f008"]
   },
   {
-   "id": "X5",
-   "sent": "Peanuts are the only animals known to make cube-shaped poop.",
-   "at": "2026-12-23T22:06:15Z",
-   "status": "verified",
-   "found": ["f010"],
-   "considered": ["f010", "f002", "f003"]
-  },
-  {
-   "id": "X6",
-   "sent": "Jupiter is a clew, a ball of thread.",
-   "at": "2026-12-23T22:06:24Z",
-   "status": "verified",
-   "found": ["f041", "f014"],
-   "considered": ["f041", "f014"]
-  },
-  {
-   "id": "X7",
-   "sent": "Goldfish have an earpiece that literally hung on a hook when the call ended.",
-   "at": "2026-12-23T22:06:31Z",
-   "status": "refused",
-   "found": [],
-   "considered": ["f027", "f002"]
-  },
-  {
-   "id": "X8",
-   "sent": "Bananas are pink because of their food.",
-   "at": "2026-12-23T22:06:39Z",
-   "status": "refused",
-   "found": [],
-   "considered": ["f043", "f004", "f017"]
-  },
-  {
    "id": "F003",
    "sent": "Inflation means prices rise over time, so the same amount of money buys a little less each year.",
    "at": "2026-12-23T22:06:46Z",
@@ -378,6 +346,94 @@
    "status": "refused",
    "found": [],
    "considered": ["f027"]
+  },
+  {
+   "id": "X9",
+   "sent": "Hello started as a shortened form of God be with ye, a farewell used in English in the 1500s.",
+   "at": "2026-12-23T23:08:02Z",
+   "status": "verified",
+   "found": ["f040"],
+   "considered": ["f040", "f032", "f041"]
+  },
+  {
+   "id": "X10",
+   "sent": "A shark has three hearts and blue blood.",
+   "at": "2026-12-23T23:08:04Z",
+   "status": "verified",
+   "found": ["f002", "f011"],
+   "considered": ["f002", "f001", "f011"]
+  },
+  {
+   "id": "X11",
+   "sent": "A day on Jupiter is longer than its year.",
+   "at": "2026-12-23T23:08:05Z",
+   "status": "refused",
+   "found": [],
+   "considered": ["f005", "f011", "f008"]
+  },
+  {
+   "id": "X12",
+   "sent": "The word salary comes from Karel Čapek's play R.U.R., written in 1920.",
+   "at": "2026-12-23T23:08:07Z",
+   "status": "refused",
+   "found": [],
+   "considered": ["f038", "f039", "f042"]
+  },
+  {
+   "id": "X13",
+   "sent": "A maze was once a clew, a ball of thread.",
+   "at": "2026-12-23T23:08:09Z",
+   "status": "verified",
+   "found": ["f041"],
+   "considered": ["f041", "f008"]
+  },
+  {
+   "id": "X14",
+   "sent": "Koalas are the only animals known to make cube-shaped poop.",
+   "at": "2026-12-23T23:08:11Z",
+   "status": "verified",
+   "found": ["f010"],
+   "considered": ["f010", "f002", "f003"]
+  },
+  {
+   "id": "X5",
+   "sent": "Peanuts are the only animals known to make cube-shaped poop.",
+   "at": "2026-12-23T22:06:15Z",
+   "status": "verified",
+   "found": ["f010"],
+   "considered": ["f010", "f002", "f003"]
+  },
+  {
+   "id": "X6",
+   "sent": "Jupiter is a clew, a ball of thread.",
+   "at": "2026-12-23T22:06:24Z",
+   "status": "verified",
+   "found": ["f041", "f014"],
+   "considered": ["f041", "f014"]
+  },
+  {
+   "id": "X7",
+   "sent": "Goldfish have an earpiece that literally hung on a hook when the call ended.",
+   "at": "2026-12-23T22:06:31Z",
+   "status": "refused",
+   "found": [],
+   "considered": ["f027", "f002"]
+  },
+  {
+   "id": "X8",
+   "sent": "Bananas are pink because of their food.",
+   "at": "2026-12-23T22:06:39Z",
+   "status": "refused",
+   "found": [],
+   "considered": ["f043", "f004", "f017"]
+  },
+  {
+   "id": "X15",
+   "sent": "Pigs are pink because of their food.",
+   "at": "2026-12-23T23:08:11Z",
+   "status": "refused",
+   "found": [],
+   "considered": ["f043", "f004", "f017"]
   }
  ],
  "left_out": [
@@ -388,6 +444,26 @@
   {
    "id": "F031",
    "reason": "The checker refused it. Its file says water expands when it freezes, without the 9 percent or the floating."
+  },
+  {
+   "id": "X5",
+   "reason": "A fib from the tiny model, checked but too easy to spot to be worth a round."
+  },
+  {
+   "id": "X6",
+   "reason": "A fib from the tiny model, checked but too easy to spot to be worth a round."
+  },
+  {
+   "id": "X7",
+   "reason": "A fib from the tiny model, checked but too easy to spot to be worth a round."
+  },
+  {
+   "id": "X8",
+   "reason": "A fib from the tiny model, checked but too easy to spot to be worth a round."
+  },
+  {
+   "id": "X15",
+   "reason": "A fib from the tiny model, checked but too easy to spot to be worth a round."
   }
  ]
 }

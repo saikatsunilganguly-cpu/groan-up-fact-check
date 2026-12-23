@@ -1,9 +1,7 @@
-// Deals the five rounds of a game. Shared with tests/deck.test.js.
-//   2 facts, 2 fibs, 1 joke, shuffled. The first round always has Dad's voice.
+// Deals a game: five calls to make, and one dad joke for the break. Shared with tests/test_rounds.py.
+//   2 or 3 of the five are fibs, so counting doesn't help.
 //   No two rounds share a topic, so a fact never gives away a fib made from it.
 (function (root) {
-  const MIX = ["fact", "fact", "fib", "fib", "joke"];
-
   function shuffle(list, rand) {
     const a = list.slice();
     for (let i = a.length - 1; i > 0; i--) {
@@ -16,7 +14,7 @@
   // seen is a Set of round ids from earlier games; they come back only when a pile runs out.
   function deal(rounds, seen, rand) {
     const topics = new Set();
-    const hand = shuffle(MIX, rand).map((kind) => {
+    const draw = (kind) => {
       const pile = shuffle(rounds.filter((r) => r.kind === kind && !topics.has(r.topic)), rand);
       let pick = pile.find((r) => !seen.has(r.id));
       if (!pick) {
@@ -26,13 +24,14 @@
       topics.add(pick.topic);
       seen.add(pick.id);
       return pick;
-    });
-    const voiced = hand.findIndex((r) => r.audio);
-    if (voiced > 0) hand.unshift(hand.splice(voiced, 1)[0]);
-    return hand;
+    };
+    const fibs = rand() < 0.5 ? 2 : 3;
+    // Fibs first: there are fewer of them, so they get first pick of the topics.
+    const kinds = Array.from({ length: 5 }, (_, i) => (i < fibs ? "fib" : "fact"));
+    return { hand: shuffle(kinds.map(draw), rand), joke: draw("joke") };
   }
 
-  const api = { deal, MIX };
+  const api = { deal };
   if (typeof module !== "undefined" && module.exports) module.exports = api;
   else root.GroanDeck = api;
 })(this);
