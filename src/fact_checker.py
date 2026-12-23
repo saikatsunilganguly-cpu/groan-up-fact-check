@@ -6,8 +6,8 @@ Flow:
    using ONLY those facts, or to say it cannot verify the answer.
 3. Log token usage and enforce a request budget so free credits last.
 
-With no API key set, the app runs in offline mode: it returns the best
-matching verified fact directly. This keeps the demo and tests runnable.
+With no API key set, the app runs in offline mode: it shows the closest
+matching fact, labelled as unchecked. This keeps the demo and tests runnable.
 """
 
 from __future__ import annotations
@@ -20,12 +20,20 @@ from pathlib import Path
 
 DEFAULT_BASE_URL = "https://api.tokenfactory.eu-south1.nebius.com/v1/"  # copy the base_url shown in your Token Factory console
 DEFAULT_MODEL = os.environ.get("TOKEN_FACTORY_MODEL", "zai-org/GLM-5.4")
+REFUSAL = "I can't verify that one yet."
 FACTS_PATH = Path(__file__).resolve().parent.parent / "data" / "facts.json"
 STOPWORDS = {
     "a", "an", "the", "is", "are", "was", "were", "of", "in", "on", "to", "and",
     "or", "does", "do", "how", "what", "why", "who", "when", "where", "it", "its",
     "be", "can", "that", "this", "for", "with", "from", "by", "at", "as", "i", "you",
 }
+# "one" is left out on purpose: jokes use it as an ordinary word ("no one").
+NUMBER_WORDS = {word: str(value) for value, word in enumerate(
+    "two three four five six seven eight nine ten eleven twelve thirteen fourteen "
+    "fifteen sixteen seventeen eighteen nineteen twenty".split(), start=2)}
+NUMBER_WORDS.update({"zero": "0", "thirty": "30", "forty": "40", "fifty": "50", "sixty": "60",
+                     "seventy": "70", "eighty": "80", "ninety": "90", "hundred": "100",
+                     "thousand": "1000", "million": "1000000", "billion": "1000000000"})
 
 
 @dataclass
@@ -71,6 +79,31 @@ def retrieve(question: str, facts: list[dict], k: int = 3) -> list[dict]:
     return [fact for _, fact in scored[:k]]
 
 
+def _numbers(text: str) -> set[str]:
+    words = re.findall(r"\b(?:\d+|[a-z]+)\b", text.lower().replace(",", ""))
+    return {w if w.isdigit() else NUMBER_WORDS[w] for w in words if w.isdigit() or w in NUMBER_WORDS}
+
+
+def check_reply(reply: str, matches: list[dict]) -> Answer:
+    """Decide what of a model reply is safe to show.
+
+    This is a narrow guard, not a proof of truth: it checks the citations and the
+    numbers, so a wrong claim made only in words can still get through.
+    """
+    by_id = {f["id"]: f for f in matches}
+    cited = list(dict.fromkeys(re.findall(r"\bf\d{3}\b", reply)))
+    if not cited or any(i not in by_id for i in cited):
+        return Answer(REFUSAL, mode="model")
+
+    facts_text = " ".join(by_id[i]["text"] for i in cited)
+    refused = "can't verify" in reply.lower().replace("\u2019", "'")
+    if _numbers(re.sub(r"\bf\d{3}\b", "", reply)) - _numbers(facts_text):
+        # A number the facts don't contain: show the facts word for word instead.
+        text = " ".join(f"{by_id[i]['text']} [{i}]" for i in cited)
+        return Answer(text, cited, mode="model", verified=not refused)
+    return Answer(reply, cited, mode="model", verified=not refused)
+
+
 class BudgetExceeded(RuntimeError):
     pass
 
@@ -102,7 +135,10 @@ class FactChecker:
             return Answer("I can't verify that one yet. Try asking about a topic in the facts list.")
         if not self.online:
             top = matches[0]
-            return Answer(top["text"], [top["id"]], mode="offline", verified=True)
+            # Keyword overlap can't tell whether a fact answers the question.
+            text = ("Offline mode: I can't check whether this answers your question. "
+                    f"Closest fact: {top['text']} [{top['id']}]")
+            return Answer(text, [top["id"]], mode="offline")
         return self._ask_model(question, matches)
 
     def _ask_model(self, question: str, matches: list[dict]) -> Answer:
@@ -126,9 +162,7 @@ class FactChecker:
         u = getattr(resp, "usage", None)
         self.usage.add(getattr(u, "prompt_tokens", 0) or 0, getattr(u, "completion_tokens", 0) or 0)
         text = (resp.choices[0].message.content or "").strip()
-        ids = [f["id"] for f in matches if f["id"] in text]
-        verified = bool(ids) and "can't verify" not in text.lower()
-        return Answer(text, ids, mode="model", verified=verified)
+        return check_reply(text, matches)
 
 
 def main() -> None:

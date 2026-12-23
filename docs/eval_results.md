@@ -2,16 +2,16 @@
 
 Questions: 40
 Retrieval check: 34/40 = 85%
-Answer check (cites the right fact, or refuses when it should): 39/40 = 98%
+Answer check (cites the right fact, or refuses when it should): 40/40 = 100%
 Model: zai-org/GLM-5.4
-Requests: 36, prompt tokens: 5491, completion tokens: 3692
+Requests: 36, prompt tokens: 5491, completion tokens: 3471
 
 ## By question type
 
 | Type | Questions | Retrieval ok | Answer ok |
 |---|---|---|---|
 | direct | 20 | 20/20 | 20/20 |
-| paraphrase | 5 | 5/5 | 4/5 |
+| paraphrase | 5 | 5/5 | 5/5 |
 | false_premise | 5 | 5/5 | 5/5 |
 | out_of_scope | 10 | 4/10 | 10/10 |
 
@@ -43,7 +43,7 @@ Offline, a refusal means no fact overlaps the question; online, the model must r
 | direct | How do dolphins sleep? | f019 | yes | yes |
 | direct | Is glass a true crystal? | f020 | yes | yes |
 | paraphrase | How many hearts does an octopus pump blood with? | f002 | yes | yes |
-| paraphrase | Which fruit is botanically a berry, the banana or the strawberry? | f004 | yes | no |
+| paraphrase | Which fruit is botanically a berry, the banana or the strawberry? | f004 | yes | yes |
 | paraphrase | How many minutes does it take for the Sun's light to get here? | f006 | yes | yes |
 | paraphrase | Do dolphins really sleep with only half a brain? | f019 | yes | yes |
 | paraphrase | What is the oldest national park in Canada? | f009 | yes | yes |

@@ -25,6 +25,8 @@ def run(online: bool, max_requests: int) -> None:
     facts = load_facts()
     cases = json.loads(QUESTIONS.read_text(encoding="utf-8"))["cases"]
     checker = FactChecker(facts=facts, max_requests=max_requests) if online else None
+    if checker and not checker.online:
+        sys.exit("--online needs NEBIUS_API_KEY to be set.")
 
     stats: dict[str, list[int]] = {}  # type -> [retrieval_ok, answer_ok, total]
     rows = []
