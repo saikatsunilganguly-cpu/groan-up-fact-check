@@ -59,7 +59,7 @@ Then open http://127.0.0.1:8000. Settings are listed in [.env.example](.env.exam
 
 ### Deploy
 
-`render.yaml` and `Dockerfile` describe a Render web service: create a Blueprint from this repository and enter `NEBIUS_API_KEY` in the dashboard. After deploying, check `/healthz`, ask one question, and confirm that rate limiting applies per visitor (`TRUSTED_PROXY_HOPS`).
+`render.yaml` and `Dockerfile` describe a Render web service: create a Blueprint from this repository and enter `NEBIUS_API_KEY` in the dashboard. After deploying, check `/healthz`, ask one question, and confirm that rate limiting applies per visitor: more than ten quick questions from one connection should be refused. Render needs `CLIENT_IP_HEADER` (set in `render.yaml`); other hosts may need `TRUSTED_PROXY_HOPS`.
 
 ## Tests and evaluation
 

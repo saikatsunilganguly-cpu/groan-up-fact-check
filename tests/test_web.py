@@ -125,3 +125,15 @@ def test_every_fact_has_varied_jokes_without_numbers():
         assert len(set(lines)) >= 3
         for line in lines:
             assert not _numbers(line) and not any(c.isdigit() for c in line)
+
+
+def test_platform_header_identifies_visitors_behind_changing_proxies(monkeypatch):
+    monkeypatch.setenv("CLIENT_IP_HEADER", "CF-Connecting-IP")
+    app = serve(per_minute=2, hops=1)
+
+    def hit(visitor, proxy):
+        headers = {"CF-Connecting-IP": visitor, "X-Forwarded-For": f"{visitor}, 172.68.0.{proxy}"}
+        return ask(app, headers=headers).status_code
+
+    assert [hit("203.0.113.7", i) for i in range(3)] == [200, 200, 429]
+    assert hit("198.51.100.9", 1) == 200
