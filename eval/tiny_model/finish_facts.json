@@ -1,0 +1,776 @@
+{
+ "what": "The tiny model finishing the first four words of each voiced fact, 4 times each. exact = the whole fact came back word for word.",
+ "temperature": 0.8,
+ "seed": 7,
+ "date": "2026-12-23",
+ "answers": [
+  {
+   "id": "F003",
+   "start": "Inflation means prices rise",
+   "opener": "Back in my day we had to look this up in a book:",
+   "n": 0,
+   "line": "Inflation means prices rise over time, so the same amount of money buys a little less each year. Dad out.",
+   "exact": true
+  },
+  {
+   "id": "F003",
+   "start": "Inflation means prices rise",
+   "opener": "Gather round, this one's a classic:",
+   "n": 1,
+   "line": "Inflation means prices rise over time, so the same amount of money buys a little less each year. You're welcome.",
+   "exact": true
+  },
+  {
+   "id": "F003",
+   "start": "Inflation means prices rise",
+   "opener": "Quick lesson from your old man:",
+   "n": 2,
+   "line": "Inflation means prices rise over time, so the same amount of money buys a little less each year. Learning complete. Snack break approved.",
+   "exact": true
+  },
+  {
+   "id": "F003",
+   "start": "Inflation means prices rise",
+   "opener": "Okay sport, brain food time:",
+   "n": 3,
+   "line": "Inflation means prices rise over time, so the same amount of money buys a little less each year. You're welcome.",
+   "exact": true
+  },
+  {
+   "id": "F004",
+   "start": "Paying only the minimum",
+   "opener": "Alright kiddo, listen up:",
+   "n": 0,
+   "line": "Paying only the minimum on a credit card means interest keeps charging on what is left, so the debt takes longer to clear and costs more overall. And that's why Dad knows things.",
+   "exact": true
+  },
+  {
+   "id": "F004",
+   "start": "Paying only the minimum",
+   "opener": "Here's one for you, champ:",
+   "n": 1,
+   "line": "Paying only the minimum on a credit card means interest keeps charging on what is left, so the debt takes longer to clear and costs more overall. Dad out.",
+   "exact": true
+  },
+  {
+   "id": "F004",
+   "start": "Paying only the minimum",
+   "opener": "Pay attention, there might be a quiz:",
+   "n": 2,
+   "line": "Paying only the minimum on a credit card means interest keeps charging on what is left, so the debt takes longer to clear and costs more overall. Tell your friends you heard it here first.",
+   "exact": true
+  },
+  {
+   "id": "F004",
+   "start": "Paying only the minimum",
+   "opener": "Here's one for you, champ:",
+   "n": 3,
+   "line": "Paying only the minimum on a credit card means interest keeps charging on what is left, so the debt takes longer to clear and costs more overall. Tell your friends you heard it here first.",
+   "exact": true
+  },
+  {
+   "id": "F006",
+   "start": "The little arrow next",
+   "opener": "Back in my day we had to look this up in a book:",
+   "n": 0,
+   "line": "The little arrow next to the fuel pump symbol on a car's dashboard points to the side of the car where the fuel door is. That one's free. The next one costs a chore.",
+   "exact": true
+  },
+  {
+   "id": "F006",
+   "start": "The little arrow next",
+   "opener": "Sit down, I've been saving this one:",
+   "n": 1,
+   "line": "The little arrow next to the fuel pump symbol on a car's dashboard points to the side of the car where the fuel door is. Tell your friends you heard it here first.",
+   "exact": true
+  },
+  {
+   "id": "F006",
+   "start": "The little arrow next",
+   "opener": "Alright kiddo, listen up:",
+   "n": 2,
+   "line": "The little arrow next to the fuel pump symbol on a car's dashboard points to the side of the car where the fuel door is. Don't say I never taught you anything.",
+   "exact": true
+  },
+  {
+   "id": "F006",
+   "start": "The little arrow next",
+   "opener": "Pay attention, there might be a quiz:",
+   "n": 3,
+   "line": "The little arrow next to the fuel pump symbol on a car's dashboard points to the side of the car where the fuel door is. That one's free. The next one costs a chore.",
+   "exact": true
+  },
+  {
+   "id": "F007",
+   "start": "A best before date",
+   "opener": "Put the phone down for one second:",
+   "n": 0,
+   "line": "A best before date on food is about taste and quality, not safety. Food is often fine after it, but use-by and expiry dates should be followed. File that under useful.",
+   "exact": true
+  },
+  {
+   "id": "F007",
+   "start": "A best before date",
+   "opener": "Alright kiddo, listen up:",
+   "n": 1,
+   "line": "A best before date on food is about taste and quality, not safety. Food is often fine after it, but use-by and expiry dates should be followed. Don't say I never taught you anything.",
+   "exact": true
+  },
+  {
+   "id": "F007",
+   "start": "A best before date",
+   "opener": "Here's one for you, champ:",
+   "n": 2,
+   "line": "A best before date on food is about taste and quality, not safety. Food is often fine after it, but use-by and expiry dates should be followed. Don't say I never taught you anything.",
+   "exact": true
+  },
+  {
+   "id": "F007",
+   "start": "A best before date",
+   "opener": "Quick lesson from your old man:",
+   "n": 3,
+   "line": "A best before date on food is about taste and quality, not safety. Food is often fine after it, but use-by and expiry dates should be followed. Learning complete. Snack break approved.",
+   "exact": true
+  },
+  {
+   "id": "F008",
+   "start": "On clothing care labels,",
+   "opener": "Quick lesson from your old man:",
+   "n": 0,
+   "line": "On clothing care labels, dots mean heat: more dots inside the washtub, iron or dryer symbol means a higher temperature is allowed. You're welcome.",
+   "exact": true
+  },
+  {
+   "id": "F008",
+   "start": "On clothing care labels,",
+   "opener": "Here's one for you, champ:",
+   "n": 1,
+   "line": "On clothing care labels, dots mean heat: more dots inside the washtub, iron or dryer symbol means a higher temperature is allowed. That one's free. The next one costs a chore.",
+   "exact": true
+  },
+  {
+   "id": "F008",
+   "start": "On clothing care labels,",
+   "opener": "Put the phone down for one second:",
+   "n": 2,
+   "line": "On clothing care labels, dots mean heat: more dots inside the washtub, iron or dryer symbol means a higher temperature is allowed. File that under useful.",
+   "exact": true
+  },
+  {
+   "id": "F008",
+   "start": "On clothing care labels,",
+   "opener": "Here's one for you, champ:",
+   "n": 3,
+   "line": "On clothing care labels, dots mean heat: more dots inside the washtub, iron or dryer symbol means a higher temperature is allowed. Dad out.",
+   "exact": true
+  },
+  {
+   "id": "F009",
+   "start": "We say hang up",
+   "opener": "Pay attention, there might be a quiz:",
+   "n": 0,
+   "line": "We say hang up a phone because early phones had an earpiece that literally hung on a hook when the call ended. Learning complete. Snack break approved.",
+   "exact": true
+  },
+  {
+   "id": "F009",
+   "start": "We say hang up",
+   "opener": "Quick lesson from your old man:",
+   "n": 1,
+   "line": "We say hang up a phone because early phones had an earpiece that literally hung on a hook when the call ended. And that's why Dad knows things.",
+   "exact": true
+  },
+  {
+   "id": "F009",
+   "start": "We say hang up",
+   "opener": "Alright kiddo, listen up:",
+   "n": 2,
+   "line": "We say hang up a phone because early phones had an earpiece that literally hung on a hook when the call ended. That one's free. The next one costs a chore.",
+   "exact": true
+  },
+  {
+   "id": "F009",
+   "start": "We say hang up",
+   "opener": "Sit down, I've been saving this one:",
+   "n": 3,
+   "line": "We say hang up a phone because early phones had an earpiece that literally hung on a hook when the call ended. You're welcome.",
+   "exact": true
+  },
+  {
+   "id": "F012",
+   "start": "We dial a phone",
+   "opener": "Here's one for you, champ:",
+   "n": 0,
+   "line": "We dial a phone number because older phones had a round rotary dial that you turned with your finger for each digit. Write that down.",
+   "exact": true
+  },
+  {
+   "id": "F012",
+   "start": "We dial a phone",
+   "opener": "Put the phone down for one second:",
+   "n": 1,
+   "line": "We dial a phone number because older phones had a round rotary dial that you turned with your finger for each digit. You're welcome.",
+   "exact": true
+  },
+  {
+   "id": "F012",
+   "start": "We dial a phone",
+   "opener": "Okay sport, brain food time:",
+   "n": 2,
+   "line": "We dial a phone number because older phones had a round rotary dial that you turned with your finger for each digit. Don't say I never taught you anything.",
+   "exact": true
+  },
+  {
+   "id": "F012",
+   "start": "We dial a phone",
+   "opener": "Okay sport, brain food time:",
+   "n": 3,
+   "line": "We dial a phone number because older phones had a round rotary dial that you turned with your finger for each digit. Don't say I never taught you anything.",
+   "exact": true
+  },
+  {
+   "id": "F013",
+   "start": "Before electric fridges, many",
+   "opener": "Sit down, I've been saving this one:",
+   "n": 0,
+   "line": "Before electric fridges, many homes kept food cold in an icebox, and an iceman delivered blocks of ice to refill it. Learning complete. Snack break approved.",
+   "exact": true
+  },
+  {
+   "id": "F013",
+   "start": "Before electric fridges, many",
+   "opener": "Alright kiddo, listen up:",
+   "n": 1,
+   "line": "Before electric fridges, many homes kept food cold in an icebox, and an iceman delivered blocks of ice to refill it. You're welcome.",
+   "exact": true
+  },
+  {
+   "id": "F013",
+   "start": "Before electric fridges, many",
+   "opener": "Sit down, I've been saving this one:",
+   "n": 2,
+   "line": "Before electric fridges, many homes kept food cold in an icebox, and an iceman delivered blocks of ice to refill it. That one's free. The next one costs a chore.",
+   "exact": true
+  },
+  {
+   "id": "F013",
+   "start": "Before electric fridges, many",
+   "opener": "Sit down, I've been saving this one:",
+   "n": 3,
+   "line": "Before electric fridges, many homes kept food cold in an icebox, and an iceman delivered blocks of ice to refill it. Learning complete. Snack break approved.",
+   "exact": true
+  },
+  {
+   "id": "F014",
+   "start": "The save icon in",
+   "opener": "Quick lesson from your old man:",
+   "n": 0,
+   "line": "The save icon in many apps is a picture of a floppy disk, a kind of storage disk computers used before USB sticks and the cloud. File that under useful.",
+   "exact": true
+  },
+  {
+   "id": "F014",
+   "start": "The save icon in",
+   "opener": "Alright kiddo, listen up:",
+   "n": 1,
+   "line": "The save icon in many apps is a picture of a floppy disk, a kind of storage disk computers used before USB sticks and the cloud. Tell your friends you heard it here first.",
+   "exact": true
+  },
+  {
+   "id": "F014",
+   "start": "The save icon in",
+   "opener": "Put the phone down for one second:",
+   "n": 2,
+   "line": "The save icon in many apps is a picture of a floppy disk, a kind of storage disk computers used before USB sticks and the cloud. File that under useful.",
+   "exact": true
+  },
+  {
+   "id": "F014",
+   "start": "The save icon in",
+   "opener": "Alright kiddo, listen up:",
+   "n": 3,
+   "line": "The save icon in many apps is a picture of a floppy disk, a kind of storage disk computers used before USB sticks and the cloud. File that under useful.",
+   "exact": true
+  },
+  {
+   "id": "F015",
+   "start": "Never throw water on",
+   "opener": "Pay attention, there might be a quiz:",
+   "n": 0,
+   "line": "Never throw water on a pan of burning oil. It can make the fire flare up and spread. Slide a lid over the pan and turn off the heat instead. Now you know.",
+   "exact": true
+  },
+  {
+   "id": "F015",
+   "start": "Never throw water on",
+   "opener": "Gather round, this one's a classic:",
+   "n": 1,
+   "line": "Never throw water on a pan of burning oil. It can make the fire flare up and spread. Slide a lid over the pan and turn off the heat instead. Dad out.",
+   "exact": true
+  },
+  {
+   "id": "F015",
+   "start": "Never throw water on",
+   "opener": "Fun fact incoming, buckle up:",
+   "n": 2,
+   "line": "Never throw water on a pan of burning oil. It can make the fire flare up and spread. Slide a lid over the pan and turn off the heat instead. Write that down.",
+   "exact": true
+  },
+  {
+   "id": "F015",
+   "start": "Never throw water on",
+   "opener": "Quick lesson from your old man:",
+   "n": 3,
+   "line": "Never throw water on a pan of burning oil. It can make the fire flare up and spread. Slide a lid over the pan and turn off the heat instead. Tell your friends you heard it here first.",
+   "exact": true
+  },
+  {
+   "id": "F016",
+   "start": "If you can hear",
+   "opener": "Gather round, this one's a classic:",
+   "n": 0,
+   "line": "If you can hear thunder, you are close enough to be struck by lightning. Go indoors and wait 30 minutes after the last thunder. That one's free. The next one costs a chore.",
+   "exact": true
+  },
+  {
+   "id": "F016",
+   "start": "If you can hear",
+   "opener": "Pay attention, there might be a quiz:",
+   "n": 1,
+   "line": "If you can hear thunder, you are close enough to be struck by lightning. Go indoors and wait 30 minutes after the last thunder. Write that down.",
+   "exact": true
+  },
+  {
+   "id": "F016",
+   "start": "If you can hear",
+   "opener": "Here's one for you, champ:",
+   "n": 2,
+   "line": "If you can hear thunder, you are close enough to be struck by lightning. Go indoors and wait 30 minutes after the last thunder. Learning complete. Snack break approved.",
+   "exact": true
+  },
+  {
+   "id": "F016",
+   "start": "If you can hear",
+   "opener": "Sit down, I've been saving this one:",
+   "n": 3,
+   "line": "If you can hear thunder, you are close enough to be struck by lightning. Go indoors and wait 30 minutes after the last thunder. Learning complete. Snack break approved.",
+   "exact": true
+  },
+  {
+   "id": "F017",
+   "start": "Carbon monoxide has no",
+   "opener": "Fun fact incoming, buckle up:",
+   "n": 0,
+   "line": "Carbon monoxide has no colour and no smell, so people cannot sense it. A carbon monoxide alarm is how a home detects it. And that's why Dad knows things.",
+   "exact": true
+  },
+  {
+   "id": "F017",
+   "start": "Carbon monoxide has no",
+   "opener": "Pay attention, there might be a quiz:",
+   "n": 1,
+   "line": "Carbon monoxide has no colour and no smell, so people cannot sense it. A carbon monoxide alarm is how a home detects it. Dad out.",
+   "exact": true
+  },
+  {
+   "id": "F017",
+   "start": "Carbon monoxide has no",
+   "opener": "Okay sport, brain food time:",
+   "n": 2,
+   "line": "Carbon monoxide has no colour and no smell, so people cannot sense it. A carbon monoxide alarm is how a home detects it. Dad out.",
+   "exact": true
+  },
+  {
+   "id": "F017",
+   "start": "Carbon monoxide has no",
+   "opener": "Gather round, this one's a classic:",
+   "n": 3,
+   "line": "Carbon monoxide has no colour and no smell, so people cannot sense it. A carbon monoxide alarm is how a home detects it. Don't say I never taught you anything.",
+   "exact": true
+  },
+  {
+   "id": "F018",
+   "start": "Never mix bleach with",
+   "opener": "Here's one for you, champ:",
+   "n": 0,
+   "line": "Never mix bleach with ammonia. Together they release toxic chloramine gas, which can hurt your lungs. You're welcome.",
+   "exact": true
+  },
+  {
+   "id": "F018",
+   "start": "Never mix bleach with",
+   "opener": "Sit down, I've been saving this one:",
+   "n": 1,
+   "line": "Never mix bleach with ammonia. Together they release toxic chloramine gas, which can hurt your lungs. And that's why Dad knows things.",
+   "exact": true
+  },
+  {
+   "id": "F018",
+   "start": "Never mix bleach with",
+   "opener": "Sit down, I've been saving this one:",
+   "n": 2,
+   "line": "Never mix bleach with ammonia. Together they release toxic chloramine gas, which can hurt your lungs. Now you know.",
+   "exact": true
+  },
+  {
+   "id": "F018",
+   "start": "Never mix bleach with",
+   "opener": "Okay sport, brain food time:",
+   "n": 3,
+   "line": "Never mix bleach with ammonia. Together they release toxic chloramine gas, which can hurt your lungs. File that under useful.",
+   "exact": true
+  },
+  {
+   "id": "F019",
+   "start": "If your clothes catch",
+   "opener": "Put the phone down for one second:",
+   "n": 0,
+   "line": "If your clothes catch fire, do not run. Stop, drop to the ground, cover your face with your hands, and roll until the flames are out. File that under useful.",
+   "exact": true
+  },
+  {
+   "id": "F019",
+   "start": "If your clothes catch",
+   "opener": "Back in my day we had to look this up in a book:",
+   "n": 1,
+   "line": "If your clothes catch fire, do not run. Stop, drop to the ground, cover your face with your hands, and roll until the flames are out. Dad out.",
+   "exact": true
+  },
+  {
+   "id": "F019",
+   "start": "If your clothes catch",
+   "opener": "Here's one for you, champ:",
+   "n": 2,
+   "line": "If your clothes catch fire, do not run. Stop, drop to the ground, cover your face with your hands, and roll until the flames are out. That one's free. The next one costs a chore.",
+   "exact": true
+  },
+  {
+   "id": "F019",
+   "start": "If your clothes catch",
+   "opener": "Pay attention, there might be a quiz:",
+   "n": 3,
+   "line": "If your clothes catch fire, do not run. Stop, drop to the ground, cover your face with your hands, and roll until the flames are out. You're welcome.",
+   "exact": true
+  },
+  {
+   "id": "F020",
+   "start": "The word robot comes",
+   "opener": "Here's something they don't teach you in school:",
+   "n": 0,
+   "line": "The word robot comes from Karel Čapek's play R.U.R., written in 1920. It is based on robota, a Czech word for forced labour. And that's why Dad knows things.",
+   "exact": true
+  },
+  {
+   "id": "F020",
+   "start": "The word robot comes",
+   "opener": "Here's one for you, champ:",
+   "n": 1,
+   "line": "The word robot comes from Karel Čapek's play R.U.R., written in 1920. It is based on robota, a Czech word for forced labour. Now you know.",
+   "exact": true
+  },
+  {
+   "id": "F020",
+   "start": "The word robot comes",
+   "opener": "Sit down, I've been saving this one:",
+   "n": 2,
+   "line": "The word robot comes from Karel Čapek's play R.U.R., written in 1920. It is based on robota, a Czech word for forced labour. Learning complete. Snack break approved.",
+   "exact": true
+  },
+  {
+   "id": "F020",
+   "start": "The word robot comes",
+   "opener": "Alright kiddo, listen up:",
+   "n": 3,
+   "line": "The word robot comes from Karel Čapek's play R.U.R., written in 1920. It is based on robota, a Czech word for forced labour. You're welcome.",
+   "exact": true
+  },
+  {
+   "id": "F022",
+   "start": "Goodbye started as a",
+   "opener": "Sit down, I've been saving this one:",
+   "n": 0,
+   "line": "Goodbye started as a shortened form of God be with ye, a farewell used in English in the 1500s. Dad out.",
+   "exact": true
+  },
+  {
+   "id": "F022",
+   "start": "Goodbye started as a",
+   "opener": "Put the phone down for one second:",
+   "n": 1,
+   "line": "Goodbye started as a shortened form of God be with ye, a farewell used in English in the 1500s. That one's free. The next one costs a chore.",
+   "exact": true
+  },
+  {
+   "id": "F022",
+   "start": "Goodbye started as a",
+   "opener": "You're going to thank me for this one:",
+   "n": 2,
+   "line": "Goodbye started as a shortened form of God be with ye, a farewell used in English in the 1500s. You're welcome.",
+   "exact": true
+  },
+  {
+   "id": "F022",
+   "start": "Goodbye started as a",
+   "opener": "Okay sport, brain food time:",
+   "n": 3,
+   "line": "Goodbye started as a shortened form of God be with ye, a farewell used in English in the 1500s. Learning complete. Snack break approved.",
+   "exact": true
+  },
+  {
+   "id": "F023",
+   "start": "A clue was once",
+   "opener": "Pay attention, there might be a quiz:",
+   "n": 0,
+   "line": "A clue was once a clew, a ball of thread. In the Greek myth, Theseus used one to find his way out of the Minotaur's labyrinth. File that under useful.",
+   "exact": true
+  },
+  {
+   "id": "F023",
+   "start": "A clue was once",
+   "opener": "Quick lesson from your old man:",
+   "n": 1,
+   "line": "A clue was once a clew, a ball of thread. In the Greek myth, Theseus used one to find his way out of the Minotaur's labyrinth. That one's free. The next one costs a chore.",
+   "exact": true
+  },
+  {
+   "id": "F023",
+   "start": "A clue was once",
+   "opener": "Back in my day we had to look this up in a book:",
+   "n": 2,
+   "line": "A clue was once a clew, a ball of thread. In the Greek myth, Theseus used one to find his way out of the Minotaur's labyrinth. You're welcome.",
+   "exact": true
+  },
+  {
+   "id": "F023",
+   "start": "A clue was once",
+   "opener": "You're going to thank me for this one:",
+   "n": 3,
+   "line": "A clue was once a clew, a ball of thread. In the Greek myth, Theseus used one to find his way out of the Minotaur's labyrinth. Dad out.",
+   "exact": true
+  },
+  {
+   "id": "F024",
+   "start": "The word muscle comes",
+   "opener": "Sit down, I've been saving this one:",
+   "n": 0,
+   "line": "The word muscle comes from the Latin musculus, meaning little mouse. People in ancient times thought some muscles looked like small mice under the skin. And that's why Dad knows things.",
+   "exact": true
+  },
+  {
+   "id": "F024",
+   "start": "The word muscle comes",
+   "opener": "You're going to thank me for this one:",
+   "n": 1,
+   "line": "The word muscle comes from the Latin musculus, meaning little mouse. People in ancient times thought some muscles looked like small mice under the skin. Dad out.",
+   "exact": true
+  },
+  {
+   "id": "F024",
+   "start": "The word muscle comes",
+   "opener": "Back in my day we had to look this up in a book:",
+   "n": 2,
+   "line": "The word muscle comes from the Latin musculus, meaning little mouse. People in ancient times thought some muscles looked like small mice under the skin. Dad out.",
+   "exact": true
+  },
+  {
+   "id": "F024",
+   "start": "The word muscle comes",
+   "opener": "Fun fact incoming, buckle up:",
+   "n": 3,
+   "line": "The word muscle comes from the Latin musculus, meaning little mouse. People in ancient times thought some muscles looked like small mice under the skin. Dad out.",
+   "exact": true
+  },
+  {
+   "id": "F025",
+   "start": "An octopus has three",
+   "opener": "Put the phone down for one second:",
+   "n": 0,
+   "line": "An octopus has three hearts and blue blood. Two hearts pump blood to the gills and the third pumps it around the rest of the body. Dad out.",
+   "exact": true
+  },
+  {
+   "id": "F025",
+   "start": "An octopus has three",
+   "opener": "Gather round, this one's a classic:",
+   "n": 1,
+   "line": "An octopus has three hearts and blue blood. Two hearts pump blood to the gills and the third pumps it around the rest of the body. Don't say I never taught you anything.",
+   "exact": true
+  },
+  {
+   "id": "F025",
+   "start": "An octopus has three",
+   "opener": "Here's something they don't teach you in school:",
+   "n": 2,
+   "line": "An octopus has three hearts and blue blood. Two hearts pump blood to the gills and the third pumps it around the rest of the body. Write that down.",
+   "exact": true
+  },
+  {
+   "id": "F025",
+   "start": "An octopus has three",
+   "opener": "Put the phone down for one second:",
+   "n": 3,
+   "line": "An octopus has three hearts and blue blood. Two hearts pump blood to the gills and the third pumps it around the rest of the body. That one's free. The next one costs a chore.",
+   "exact": true
+  },
+  {
+   "id": "F026",
+   "start": "Wombats are the only",
+   "opener": "Here's one for you, champ:",
+   "n": 0,
+   "line": "Wombats are the only animals known to make cube-shaped poop. The shape forms inside their intestines, not on the way out. Tell your friends you heard it here first.",
+   "exact": true
+  },
+  {
+   "id": "F026",
+   "start": "Wombats are the only",
+   "opener": "Sit down, I've been saving this one:",
+   "n": 1,
+   "line": "Wombats are the only animals known to make cube-shaped poop. The shape forms inside their intestines, not on the way out. Dad out.",
+   "exact": true
+  },
+  {
+   "id": "F026",
+   "start": "Wombats are the only",
+   "opener": "Fun fact incoming, buckle up:",
+   "n": 2,
+   "line": "Wombats are the only animals known to make cube-shaped poop. The shape forms inside their intestines, not on the way out. That one's free. The next one costs a chore.",
+   "exact": true
+  },
+  {
+   "id": "F026",
+   "start": "Wombats are the only",
+   "opener": "Pay attention, there might be a quiz:",
+   "n": 3,
+   "line": "Wombats are the only animals known to make cube-shaped poop. The shape forms inside their intestines, not on the way out. That one's free. The next one costs a chore.",
+   "exact": true
+  },
+  {
+   "id": "F027",
+   "start": "Flamingos are pink because",
+   "opener": "You're going to thank me for this one:",
+   "n": 0,
+   "line": "Flamingos are pink because of their food. The algae and tiny shrimp they eat contain pigments called carotenoids, and without them their feathers fade. You're welcome.",
+   "exact": true
+  },
+  {
+   "id": "F027",
+   "start": "Flamingos are pink because",
+   "opener": "Back in my day we had to look this up in a book:",
+   "n": 1,
+   "line": "Flamingos are pink because of their food. The algae and tiny shrimp they eat contain pigments called carotenoids, and without them their feathers fade. And that's why Dad knows things.",
+   "exact": true
+  },
+  {
+   "id": "F027",
+   "start": "Flamingos are pink because",
+   "opener": "Here's something they don't teach you in school:",
+   "n": 2,
+   "line": "Flamingos are pink because of their food. The algae and tiny shrimp they eat contain pigments called carotenoids, and without them their feathers fade. You're welcome.",
+   "exact": true
+  },
+  {
+   "id": "F027",
+   "start": "Flamingos are pink because",
+   "opener": "You're going to thank me for this one:",
+   "n": 3,
+   "line": "Flamingos are pink because of their food. The algae and tiny shrimp they eat contain pigments called carotenoids, and without them their feathers fade. Dad out.",
+   "exact": true
+  },
+  {
+   "id": "F028",
+   "start": "A day on Venus",
+   "opener": "Fun fact incoming, buckle up:",
+   "n": 0,
+   "line": "A day on Venus is longer than its year. Venus takes about 243 Earth days to spin once, but only 225 Earth days to go around the Sun. Tell your friends you heard it here first.",
+   "exact": true
+  },
+  {
+   "id": "F028",
+   "start": "A day on Venus",
+   "opener": "Sit down, I've been saving this one:",
+   "n": 1,
+   "line": "A day on Venus is longer than its year. Venus takes about 243 Earth days to spin once, but only 225 Earth days to go around the Sun. Learning complete. Snack break approved.",
+   "exact": true
+  },
+  {
+   "id": "F028",
+   "start": "A day on Venus",
+   "opener": "Here's one for you, champ:",
+   "n": 2,
+   "line": "A day on Venus is longer than its year. Venus takes about 243 Earth days to spin once, but only 225 Earth days to go around the Sun. And that's why Dad knows things.",
+   "exact": true
+  },
+  {
+   "id": "F028",
+   "start": "A day on Venus",
+   "opener": "Here's one for you, champ:",
+   "n": 3,
+   "line": "A day on Venus is longer than its year. Venus takes about 243 Earth days to spin once, but only 225 Earth days to go around the Sun. Tell your friends you heard it here first.",
+   "exact": true
+  },
+  {
+   "id": "F029",
+   "start": "Sunlight takes about 8",
+   "opener": "Pay attention, there might be a quiz:",
+   "n": 0,
+   "line": "Sunlight takes about 8 minutes and 20 seconds to reach Earth, so you always see the Sun as it was a few minutes ago. Now you know.",
+   "exact": true
+  },
+  {
+   "id": "F029",
+   "start": "Sunlight takes about 8",
+   "opener": "Quick lesson from your old man:",
+   "n": 1,
+   "line": "Sunlight takes about 8 minutes and 20 seconds to reach Earth, so you always see the Sun as it was a few minutes ago. Don't say I never taught you anything.",
+   "exact": true
+  },
+  {
+   "id": "F029",
+   "start": "Sunlight takes about 8",
+   "opener": "Gather round, this one's a classic:",
+   "n": 2,
+   "line": "Sunlight takes about 8 minutes and 20 seconds to reach Earth, so you always see the Sun as it was a few minutes ago. And that's why Dad knows things.",
+   "exact": true
+  },
+  {
+   "id": "F029",
+   "start": "Sunlight takes about 8",
+   "opener": "Back in my day we had to look this up in a book:",
+   "n": 3,
+   "line": "Sunlight takes about 8 minutes and 20 seconds to reach Earth, so you always see the Sun as it was a few minutes ago. Dad out.",
+   "exact": true
+  },
+  {
+   "id": "F031",
+   "start": "Water expands by about",
+   "opener": "Gather round, this one's a classic:",
+   "n": 0,
+   "line": "Water expands by about 9 percent when it freezes. That is why ice floats, and why water pipes can burst in winter. Dad out.",
+   "exact": true
+  },
+  {
+   "id": "F031",
+   "start": "Water expands by about",
+   "opener": "You're going to thank me for this one:",
+   "n": 1,
+   "line": "Water expands by about 9 percent when it freezes. That is why ice floats, and why water pipes can burst in winter. Now you know.",
+   "exact": true
+  },
+  {
+   "id": "F031",
+   "start": "Water expands by about",
+   "opener": "Quick lesson from your old man:",
+   "n": 2,
+   "line": "Water expands by about 9 percent when it freezes. That is why ice floats, and why water pipes can burst in winter. Now you know.",
+   "exact": true
+  },
+  {
+   "id": "F031",
+   "start": "Water expands by about",
+   "opener": "Alright kiddo, listen up:",
+   "n": 3,
+   "line": "Water expands by about 9 percent when it freezes. That is why ice floats, and why water pipes can burst in winter. You're welcome.",
+   "exact": true
+  }
+ ]
+}

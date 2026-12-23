@@ -7,7 +7,7 @@ labelled: "matches verified fact Fxxx" if it repeats a verified fact word for wo
 (fuzzy match), otherwise "unverified". Questions about health, law, money decisions,
 or live news never reach the model: a fixed guard rule answers them.
 
-Writes web/demo/data/ask.json
+Writes eval/tiny_model/ask_samples.json
 """
 
 import argparse
@@ -76,7 +76,7 @@ def main():
         out.append({"question": q, "guarded": False, "answers": answers})
         print(f"{q} -> {[a['kind'] + ' / ' + a['label'] for a in answers]}")
 
-    path = ROOT / "web" / "demo" / "data" / "ask.json"
+    path = ROOT / "eval" / "tiny_model" / "ask_samples.json"
     path.parent.mkdir(parents=True, exist_ok=True)
     meta = {"model": "bucketdad tiny model, 13.7M parameters, trained from scratch",
             "note": "AI, may be wrong. Saved answers, not live.", "temperature": args.temperature}

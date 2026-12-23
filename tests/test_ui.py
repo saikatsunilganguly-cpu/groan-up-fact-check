@@ -73,7 +73,7 @@ def test_search_then_stamp_then_punchline(open_page, fake_client):
     ask(page, "Do octopuses have hearts?")
     expect(page.locator("#searching")).to_be_visible()
     expect(page.locator("#go")).to_be_disabled()
-    expect(page.locator("#stamp")).to_have_text("IN THE FILES")
+    expect(page.locator("#stamp")).to_have_text("File found")
     expect(page.locator("#facts p")).to_have_text("Octopuses have three hearts.")
     expect(page.locator("#searching")).to_be_hidden()
     expect(page.locator("#joke")).to_be_hidden()
@@ -86,7 +86,7 @@ def test_search_then_stamp_then_punchline(open_page, fake_client):
 def test_refusal_offers_no_punchline(open_page, fake_client):
     page = open_page(fake_client("I can't verify that one yet."))
     ask(page, "How many moons does Mars have?")
-    expect(page.locator("#stamp")).to_have_text("NOT IN MY FILES")
+    expect(page.locator("#stamp")).to_have_text("Not on file")
     expect(page.locator("#flip")).to_be_hidden()
 
 
@@ -101,14 +101,17 @@ def test_failure_shows_a_message_and_recovers(open_page, fake_client):
 def test_reduced_motion_stops_every_animation(open_page, fake_client):
     page = open_page(fake_client(), motion="reduce")
     ask(page, "Do octopuses have hearts?")
-    expect(page.locator("#stamp")).to_have_text("IN THE FILES")
+    expect(page.locator("#stamp")).to_have_text("File found")
     expect(page.locator("#motion")).to_have_text("Motion: off")
     assert page.evaluate("document.getAnimations().length") == 0
 
 
 def test_motion_button_is_remembered(open_page, fake_client):
     page = open_page(fake_client())
+    ask(page, "Do octopuses have hearts?")
+    expect(page.locator("#searching")).to_be_visible()
     assert page.evaluate("document.getAnimations().length") > 0
+    expect(page.locator("#stamp")).to_be_visible()
     page.click("#motion")
     assert page.evaluate("document.getAnimations().length") == 0
     page.reload()
@@ -116,18 +119,30 @@ def test_motion_button_is_remembered(open_page, fake_client):
 
 
 @pytest.mark.parametrize("motion", ["no-preference", "reduce"])
-def test_front_page_draws_without_blocked_content(open_page, fake_client, motion):
+def test_a_whole_game_plays_to_the_end(open_page, fake_client, motion):
     page = open_page(fake_client(), motion=motion, path="/")
     problems = []
     page.on("console", lambda m: m.type == "error" and problems.append(m.text))
     page.reload()
-    page.click("#surprise")
-    expect(page.locator("#log .say.dad").first).to_be_visible()
-    expect(page.locator("#cats .chip").first).to_be_visible()
-    page.locator("#questions .chip").first.click()
-    expect(page.locator("#askcard .answers li").first).to_be_visible()
+    # Speed the voices up so five rounds take seconds, not minutes.
+    page.evaluate("""() => { const play = HTMLMediaElement.prototype.play;
+      HTMLMediaElement.prototype.play = function () { if (this.tagName === "AUDIO") this.playbackRate = 8; return play.call(this); }; }""")
+    page.click("#start")
+    kinds = []
+    for _ in range(5):
+        expect(page.locator("#call")).to_be_visible(timeout=20000)
+        page.click('[data-pick="fib"]')
+        expect(page.locator(".case .stamp")).to_be_visible()
+        kinds.append(page.locator(".stamp").inner_text())
+        if kinds[-1] == "Fib":
+            expect(page.locator(".case .why s")).to_be_visible()
+        if kinds[-1] != "Joke":
+            assert page.locator(".sources a").count() >= 2
+        assert page.evaluate("document.documentElement.scrollWidth <= window.innerWidth")
+        page.click(".next")
+    assert sorted(kinds) == ["Fact", "Fact", "Fib", "Fib", "Joke"]
+    expect(page.locator(".final")).to_have_text("You 2, Dad 3")
     assert page.evaluate("document.fonts.check('800 20px \\'Bricolage Grotesque\\'')")
-    assert page.evaluate("document.documentElement.scrollWidth <= window.innerWidth")
     assert not problems, problems
 
 

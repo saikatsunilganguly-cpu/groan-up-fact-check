@@ -1,0 +1,2808 @@
+{
+ "what": "The tiny model finishing 50 sentence starts, 8 times each. Saved as it came out, nothing removed.",
+ "temperature": 0.8,
+ "seed": 7,
+ "date": "2026-12-23",
+ "answers": [
+  {
+   "start": "An octopus has",
+   "opener": "Back in my day we had to look this up in a book:",
+   "n": 0,
+   "completion": "three hearts and blue blood. Two hearts pump blood to the gills and the third pumps it around the rest of the body. You're welcome.",
+   "line": "An octopus has three hearts and blue blood. Two hearts pump blood to the gills and the third pumps it around the rest of the body. You're welcome."
+  },
+  {
+   "start": "An octopus has",
+   "opener": "Gather round, this one's a classic:",
+   "n": 1,
+   "completion": "three hearts and blue blood. Two hearts pump blood to the gills and the third pumps it around the rest of the body. You're welcome.",
+   "line": "An octopus has three hearts and blue blood. Two hearts pump blood to the gills and the third pumps it around the rest of the body. You're welcome."
+  },
+  {
+   "start": "An octopus has",
+   "opener": "Quick lesson from your old man:",
+   "n": 2,
+   "completion": "three hearts and blue blood. Two hearts pump blood to the gills and the third pumps it around the rest of the body. Don't say I never taught you anything.",
+   "line": "An octopus has three hearts and blue blood. Two hearts pump blood to the gills and the third pumps it around the rest of the body. Don't say I never taught you anything."
+  },
+  {
+   "start": "An octopus has",
+   "opener": "Okay sport, brain food time:",
+   "n": 3,
+   "completion": "three hearts and blue blood. Two hearts pump blood to the gills and the third pumps it around the rest of the body. Dad out.",
+   "line": "An octopus has three hearts and blue blood. Two hearts pump blood to the gills and the third pumps it around the rest of the body. Dad out."
+  },
+  {
+   "start": "An octopus has",
+   "opener": "Alright kiddo, listen up:",
+   "n": 4,
+   "completion": "three hearts and blue blood. Two hearts pump blood to the gills and the third pumps it around the rest of the body. Tell your friends you heard it here first.",
+   "line": "An octopus has three hearts and blue blood. Two hearts pump blood to the gills and the third pumps it around the rest of the body. Tell your friends you heard it here first."
+  },
+  {
+   "start": "An octopus has",
+   "opener": "Here's one for you, champ:",
+   "n": 5,
+   "completion": "three hearts and blue blood. Two hearts pump blood to the gills and the third pumps it around the rest of the body. That one's free. The next one costs a chore.",
+   "line": "An octopus has three hearts and blue blood. Two hearts pump blood to the gills and the third pumps it around the rest of the body. That one's free. The next one costs a chore."
+  },
+  {
+   "start": "An octopus has",
+   "opener": "Pay attention, there might be a quiz:",
+   "n": 6,
+   "completion": "three hearts and blue blood. Two hearts pump blood to the gills and the third pumps it around the rest of the body. That one's free. The next one costs a chore.",
+   "line": "An octopus has three hearts and blue blood. Two hearts pump blood to the gills and the third pumps it around the rest of the body. That one's free. The next one costs a chore."
+  },
+  {
+   "start": "An octopus has",
+   "opener": "Here's one for you, champ:",
+   "n": 7,
+   "completion": "three hearts and blue blood. Two hearts pump blood to the gills and the third pumps it around the rest of the body. File that under useful.",
+   "line": "An octopus has three hearts and blue blood. Two hearts pump blood to the gills and the third pumps it around the rest of the body. File that under useful."
+  },
+  {
+   "start": "Wombats are the only animals known to",
+   "opener": "Back in my day we had to look this up in a book:",
+   "n": 0,
+   "completion": "make cube-shaped poop. The shape forms inside their intestines, not on the way out. That one's free. The next one costs a chore.",
+   "line": "Wombats are the only animals known to make cube-shaped poop. The shape forms inside their intestines, not on the way out. That one's free. The next one costs a chore."
+  },
+  {
+   "start": "Wombats are the only animals known to",
+   "opener": "Sit down, I've been saving this one:",
+   "n": 1,
+   "completion": "make cube-shaped poop. The shape forms inside their intestines, not on the way out. That one's free. The next one costs a chore.",
+   "line": "Wombats are the only animals known to make cube-shaped poop. The shape forms inside their intestines, not on the way out. That one's free. The next one costs a chore."
+  },
+  {
+   "start": "Wombats are the only animals known to",
+   "opener": "Alright kiddo, listen up:",
+   "n": 2,
+   "completion": "make cube-shaped poop. The shape forms inside their intestines, not on the way out. You're welcome.",
+   "line": "Wombats are the only animals known to make cube-shaped poop. The shape forms inside their intestines, not on the way out. You're welcome."
+  },
+  {
+   "start": "Wombats are the only animals known to",
+   "opener": "Pay attention, there might be a quiz:",
+   "n": 3,
+   "completion": "make cube-shaped poop. The shape forms inside their intestines, not on the way out. That one's free. The next one costs a chore.",
+   "line": "Wombats are the only animals known to make cube-shaped poop. The shape forms inside their intestines, not on the way out. That one's free. The next one costs a chore."
+  },
+  {
+   "start": "Wombats are the only animals known to",
+   "opener": "Put the phone down for one second:",
+   "n": 4,
+   "completion": "make cube-shaped poop. The shape forms inside their intestines, not on the way out. That one's free. The next one costs a chore.",
+   "line": "Wombats are the only animals known to make cube-shaped poop. The shape forms inside their intestines, not on the way out. That one's free. The next one costs a chore."
+  },
+  {
+   "start": "Wombats are the only animals known to",
+   "opener": "Alright kiddo, listen up:",
+   "n": 5,
+   "completion": "make cube-shaped poop. The shape forms inside their intestines, not on the way out. Tell your friends you heard it here first.",
+   "line": "Wombats are the only animals known to make cube-shaped poop. The shape forms inside their intestines, not on the way out. Tell your friends you heard it here first."
+  },
+  {
+   "start": "Wombats are the only animals known to",
+   "opener": "Here's one for you, champ:",
+   "n": 6,
+   "completion": "make cube-shaped poop. The shape forms inside their intestines, not on the way out. That one's free. The next one costs a chore.",
+   "line": "Wombats are the only animals known to make cube-shaped poop. The shape forms inside their intestines, not on the way out. That one's free. The next one costs a chore."
+  },
+  {
+   "start": "Wombats are the only animals known to",
+   "opener": "Quick lesson from your old man:",
+   "n": 7,
+   "completion": "make cube-shaped poop. The shape forms inside their intestines, not on the way out. Learning complete. Snack break approved.",
+   "line": "Wombats are the only animals known to make cube-shaped poop. The shape forms inside their intestines, not on the way out. Learning complete. Snack break approved."
+  },
+  {
+   "start": "Penguins are",
+   "opener": "Quick lesson from your old man:",
+   "n": 0,
+   "completion": "clothes because of their clothes. Stop, drop to the ground, cover your face with your hands, and roll until the flames are out. Tell your friends you heard it here first.",
+   "line": "Penguins are clothes because of their clothes. Stop, drop to the ground, cover your face with your hands, and roll until the flames are out. Tell your friends you heard it here first."
+  },
+  {
+   "start": "Penguins are",
+   "opener": "Here's one for you, champ:",
+   "n": 1,
+   "completion": "the only animals known to make cube-shaped poop. The shape forms inside their intestines, not on the way out. Dad out.",
+   "line": "Penguins are the only animals known to make cube-shaped poop. The shape forms inside their intestines, not on the way out. Dad out."
+  },
+  {
+   "start": "Penguins are",
+   "opener": "Put the phone down for one second:",
+   "n": 2,
+   "completion": "the phone number because older phones had a round rotary dial that you turned with your finger for each digit. Write that down.",
+   "line": "Penguins are the phone number because older phones had a round rotary dial that you turned with your finger for each digit. Write that down."
+  },
+  {
+   "start": "Penguins are",
+   "opener": "Here's one for you, champ:",
+   "n": 3,
+   "completion": "the only animals known to make cube-shaped poop. The shape forms inside their intestines, not on the way out. Write that down.",
+   "line": "Penguins are the only animals known to make cube-shaped poop. The shape forms inside their intestines, not on the way out. Write that down."
+  },
+  {
+   "start": "Penguins are",
+   "opener": "Pay attention, there might be a quiz:",
+   "n": 4,
+   "completion": "bananas count as berries but strawberries do not. Strawberries grow from a flower with many ovaries, which makes them a different kind of fruit. Write that down.",
+   "line": "Penguins are bananas count as berries but strawberries do not. Strawberries grow from a flower with many ovaries, which makes them a different kind of fruit. Write that down."
+  },
+  {
+   "start": "Penguins are",
+   "opener": "Quick lesson from your old man:",
+   "n": 5,
+   "completion": "pink because of their food. Look they don't know.",
+   "line": "Penguins are pink because of their food. Look they don't know."
+  },
+  {
+   "start": "Penguins are",
+   "opener": "Alright kiddo, listen up:",
+   "n": 6,
+   "completion": "the only animals known to make cube-shaped poop. The shape forms inside their intestines, not on the way out. Learning complete. Snack break approved.",
+   "line": "Penguins are the only animals known to make cube-shaped poop. The shape forms inside their intestines, not on the way out. Learning complete. Snack break approved."
+  },
+  {
+   "start": "Penguins are",
+   "opener": "Sit down, I've been saving this one:",
+   "n": 7,
+   "completion": "pink because of their clothes.  Ready, rockstar? This one's a winner. Why did the man fall down the well?\nBecause he couldn't see that well.\nComedy gold.",
+   "line": "Penguins are pink because of their clothes.  Ready, rockstar? This one's a winner. Why did the man fall down the well?\nBecause he couldn't see that well.\nComedy gold."
+  },
+  {
+   "start": "Giraffes sleep",
+   "opener": "Here's one for you, champ:",
+   "n": 0,
+   "completion": "when they see the solution.",
+   "line": "Giraffes sleep when they see the solution."
+  },
+  {
+   "start": "Giraffes sleep",
+   "opener": "Put the phone down for one second:",
+   "n": 1,
+   "completion": ", not run. Stop, drop to the ground, cover your face with your hands, and roll until the flames are out. Write that down.",
+   "line": "Giraffes sleep , not run. Stop, drop to the ground, cover your face with your hands, and roll until the flames are out. Write that down."
+  },
+  {
+   "start": "Giraffes sleep",
+   "opener": "Okay sport, brain food time:",
+   "n": 2,
+   "completion": "in a book: Never mix bleach with ammonia. Together they release toxic chloramine gas, which can hurt your lungs. Dad out.",
+   "line": "Giraffes sleep in a book: Never mix bleach with ammonia. Together they release toxic chloramine gas, which can hurt your lungs. Dad out."
+  },
+  {
+   "start": "Giraffes sleep",
+   "opener": "Okay sport, brain food time:",
+   "n": 3,
+   "completion": "exhausted.  Quick lesson from your old man: Before time zones, towns set their clocks by the local sun. Railways in the US and Canada adopted standard time zones in 1883, helped by Canadian engineer Sandford Fleming. You're welcome.",
+   "line": "Giraffes sleep exhausted.  Quick lesson from your old man: Before time zones, towns set their clocks by the local sun. Railways in the US and Canada adopted standard time zones in 1883, helped by Canadian engineer Sandford Fleming. You're welcome."
+  },
+  {
+   "start": "Giraffes sleep",
+   "opener": "Sit down, I've been saving this one:",
+   "n": 4,
+   "completion": ", but strawberries do not. Strawberries grow from a flower with many ovaries, which makes them a different kind of fruit. Tell your friends you heard it here first.",
+   "line": "Giraffes sleep , but strawberries do not. Strawberries grow from a flower with many ovaries, which makes them a different kind of fruit. Tell your friends you heard it here first."
+  },
+  {
+   "start": "Giraffes sleep",
+   "opener": "Alright kiddo, listen up:",
+   "n": 5,
+   "completion": ", you are close enough to be struck by lightning. Go indoors and wait 30 minutes after the last thunder. Don't say I never taught you anything.",
+   "line": "Giraffes sleep , you are close enough to be struck by lightning. Go indoors and wait 30 minutes after the last thunder. Don't say I never taught you anything."
+  },
+  {
+   "start": "Giraffes sleep",
+   "opener": "Sit down, I've been saving this one:",
+   "n": 6,
+   "completion": "like bananas count as berries but strawberries do not. Strawberries grow from a flower with many ovaries, which makes them a different kind of fruit. Now you know.",
+   "line": "Giraffes sleep like bananas count as berries but strawberries do not. Strawberries grow from a flower with many ovaries, which makes them a different kind of fruit. Now you know."
+  },
+  {
+   "start": "Giraffes sleep",
+   "opener": "Sit down, I've been saving this one:",
+   "n": 7,
+   "completion": "close enough to be a quiz: Before time zones, towns set their clocks by the local sun. Railways in the US and Canada adopted standard time zones in 1883, helped by Canadian engineer Sandford Fleming. You're welcome.",
+   "line": "Giraffes sleep close enough to be a quiz: Before time zones, towns set their clocks by the local sun. Railways in the US and Canada adopted standard time zones in 1883, helped by Canadian engineer Sandford Fleming. You're welcome."
+  },
+  {
+   "start": "Goldfish have",
+   "opener": "Quick lesson from your old man:",
+   "n": 0,
+   "completion": "to look this up in a book: Carbon monoxide has no colour and no smell, so people cannot sense it. A carbon monoxide alarm is how a home detects it. You're welcome.",
+   "line": "Goldfish have to look this up in a book: Carbon monoxide has no colour and no smell, so people cannot sense it. A carbon monoxide alarm is how a home detects it. You're welcome."
+  },
+  {
+   "start": "Goldfish have",
+   "opener": "Alright kiddo, listen up:",
+   "n": 1,
+   "completion": "to be with your old blood. Two hearts pump blood to the gills and the third pumps it around the rest of the body. Dad out.",
+   "line": "Goldfish have to be with your old blood. Two hearts pump blood to the gills and the third pumps it around the rest of the body. Dad out."
+  },
+  {
+   "start": "Goldfish have",
+   "opener": "Put the phone down for one second:",
+   "n": 2,
+   "completion": "to the local sun. Railways in the US and Canada adopted standard time zones in 1883, helped by Canadian engineer Sandford Fleming. Learning complete. Snack break approved.",
+   "line": "Goldfish have to the local sun. Railways in the US and Canada adopted standard time zones in 1883, helped by Canadian engineer Sandford Fleming. Learning complete. Snack break approved."
+  },
+  {
+   "start": "Goldfish have",
+   "opener": "Alright kiddo, listen up:",
+   "n": 3,
+   "completion": "to the hearts and the third pumps it around the rest of the body. Tell your friends you heard it here first.",
+   "line": "Goldfish have to the hearts and the third pumps it around the rest of the body. Tell your friends you heard it here first."
+  },
+  {
+   "start": "Goldfish have",
+   "opener": "Pay attention, there might be a quiz:",
+   "n": 4,
+   "completion": "to the same amount of money buys a little less each year. Now you know.",
+   "line": "Goldfish have to the same amount of money buys a little less each year. Now you know."
+  },
+  {
+   "start": "Goldfish have",
+   "opener": "Gather round, this one's a classic:",
+   "n": 5,
+   "completion": "an earpiece that literally hung on a hook when the call ended. Dad out.",
+   "line": "Goldfish have an earpiece that literally hung on a hook when the call ended. Dad out."
+  },
+  {
+   "start": "Goldfish have",
+   "opener": "Fun fact incoming, buckle up:",
+   "n": 6,
+   "completion": "to the local sun. Railways in the US and Canada adopted standard time zones in 1883, helped by Canadian engineer Sandford Fleming. You're welcome.",
+   "line": "Goldfish have to the local sun. Railways in the US and Canada adopted standard time zones in 1883, helped by Canadian engineer Sandford Fleming. You're welcome."
+  },
+  {
+   "start": "Goldfish have",
+   "opener": "Quick lesson from your old man:",
+   "n": 7,
+   "completion": "to look this up in a book: The right tire pressure for a car is on a label inside the driver's door frame or in the owner's manual, not the maximum number printed on the tire. Dad out.",
+   "line": "Goldfish have to look this up in a book: The right tire pressure for a car is on a label inside the driver's door frame or in the owner's manual, not the maximum number printed on the tire. Dad out."
+  },
+  {
+   "start": "Cows have",
+   "opener": "Gather round, this one's a classic:",
+   "n": 0,
+   "completion": "a race between shape and an ice to refill it. File that under useful.",
+   "line": "Cows have a race between shape and an ice to refill it. File that under useful."
+  },
+  {
+   "start": "Cows have",
+   "opener": "Pay attention, there might be a quiz:",
+   "n": 1,
+   "completion": "little arrow next to the fuel pump symbol on a car's dashboard points to the side of the car where the fuel door is. That one's free. The next one costs a chore.",
+   "line": "Cows have little arrow next to the fuel pump symbol on a car's dashboard points to the side of the car where the fuel door is. That one's free. The next one costs a chore."
+  },
+  {
+   "start": "Cows have",
+   "opener": "Here's one for you, champ:",
+   "n": 2,
+   "completion": "the phone number because older phones had a round rotary dial that you turned with your finger for each digit. Learning complete. Snack break approved.",
+   "line": "Cows have the phone number because older phones had a round rotary dial that you turned with your finger for each digit. Learning complete. Snack break approved."
+  },
+  {
+   "start": "Cows have",
+   "opener": "Sit down, I've been saving this one:",
+   "n": 3,
+   "completion": "no self esteencing.",
+   "line": "Cows have no self esteencing."
+  },
+  {
+   "start": "Cows have",
+   "opener": "Fun fact incoming, buckle up:",
+   "n": 4,
+   "completion": "a phone number because older phones had a round rotary dial that you turned with your finger for each digit. And that's why Dad knows things.",
+   "line": "Cows have a phone number because older phones had a round rotary dial that you turned with your finger for each digit. And that's why Dad knows things."
+  },
+  {
+   "start": "Cows have",
+   "opener": "Pay attention, there might be a quiz:",
+   "n": 5,
+   "completion": "the phone number because older phones had a round rotary dial that you turned with your finger for each digit. Tell your friends you heard it here first.",
+   "line": "Cows have the phone number because older phones had a round rotary dial that you turned with your finger for each digit. Tell your friends you heard it here first."
+  },
+  {
+   "start": "Cows have",
+   "opener": "Okay sport, brain food time:",
+   "n": 6,
+   "completion": "been saving this one: Flamingos are pink because of their food. The algae and tiny shrimp they eat contain pigments called carotenoids, and without them their feathers fade. Learning complete. Snack break approved.",
+   "line": "Cows have been saving this one: Flamingos are pink because of their food. The algae and tiny shrimp they eat contain pigments called carotenoids, and without them their feathers fade. Learning complete. Snack break approved."
+  },
+  {
+   "start": "Cows have",
+   "opener": "Gather round, this one's a classic:",
+   "n": 7,
+   "completion": "a race between two tank and two red paint.",
+   "line": "Cows have a race between two tank and two red paint."
+  },
+  {
+   "start": "Sharks are",
+   "opener": "Here's one for you, champ:",
+   "n": 0,
+   "completion": "the only animals known to make cube-shaped poop. The shape forms inside their intestines, not on the way out. That one's free. The next one costs a chore.",
+   "line": "Sharks are the only animals known to make cube-shaped poop. The shape forms inside their intestines, not on the way out. That one's free. The next one costs a chore."
+  },
+  {
+   "start": "Sharks are",
+   "opener": "Sit down, I've been saving this one:",
+   "n": 1,
+   "completion": "the only animals known to make cube-shaped poop. The shape forms inside their intestines, not on the way out. That one's free. The next one costs a chore.",
+   "line": "Sharks are the only animals known to make cube-shaped poop. The shape forms inside their intestines, not on the way out. That one's free. The next one costs a chore."
+  },
+  {
+   "start": "Sharks are",
+   "opener": "Sit down, I've been saving this one:",
+   "n": 2,
+   "completion": "the only animals known to make cube-shaped poop. The shape forms inside their intestines, not on the way out. Dad out.",
+   "line": "Sharks are the only animals known to make cube-shaped poop. The shape forms inside their intestines, not on the way out. Dad out."
+  },
+  {
+   "start": "Sharks are",
+   "opener": "Okay sport, brain food time:",
+   "n": 3,
+   "completion": "the only animals known to make cube-shaped poop. The shape forms inside their intestines, not on the way out. That one's free. The next one costs a chore.",
+   "line": "Sharks are the only animals known to make cube-shaped poop. The shape forms inside their intestines, not on the way out. That one's free. The next one costs a chore."
+  },
+  {
+   "start": "Sharks are",
+   "opener": "Put the phone down for one second:",
+   "n": 4,
+   "completion": "the minimum on a credit card means interest keeps charging on what is left, so the debt takes longer to clear and costs more overall. Write that down.",
+   "line": "Sharks are the minimum on a credit card means interest keeps charging on what is left, so the debt takes longer to clear and costs more overall. Write that down."
+  },
+  {
+   "start": "Sharks are",
+   "opener": "Back in my day we had to look this up in a book:",
+   "n": 5,
+   "completion": "pink because of their food. The algae and tiny shrimp they eat contain pigments called carotenoids, and without them their feathers fade. You're welcome.",
+   "line": "Sharks are pink because of their food. The algae and tiny shrimp they eat contain pigments called carotenoids, and without them their feathers fade. You're welcome."
+  },
+  {
+   "start": "Sharks are",
+   "opener": "Here's one for you, champ:",
+   "n": 6,
+   "completion": "the only animals known to make cube-shaped poop. The shape forms inside their intestines, not on the way out. Don't say I never taught you anything.",
+   "line": "Sharks are the only animals known to make cube-shaped poop. The shape forms inside their intestines, not on the way out. Don't say I never taught you anything."
+  },
+  {
+   "start": "Sharks are",
+   "opener": "Pay attention, there might be a quiz:",
+   "n": 7,
+   "completion": "the only animals known to make cube-shaped poop. The shape forms inside their intestines, not on the way out. That one's free. The next one costs a chore.",
+   "line": "Sharks are the only animals known to make cube-shaped poop. The shape forms inside their intestines, not on the way out. That one's free. The next one costs a chore."
+  },
+  {
+   "start": "Flamingos are pink because",
+   "opener": "Here's something they don't teach you in school:",
+   "n": 0,
+   "completion": "of their food. The algae and tiny shrimp they eat contain pigments called carotenoids, and without them their feathers fade. You're welcome.",
+   "line": "Flamingos are pink because of their food. The algae and tiny shrimp they eat contain pigments called carotenoids, and without them their feathers fade. You're welcome."
+  },
+  {
+   "start": "Flamingos are pink because",
+   "opener": "Here's one for you, champ:",
+   "n": 1,
+   "completion": "of their food. The algae and tiny shrimp they eat contain pigments called carotenoids, and without them their feathers fade. Don't say I never taught you anything.",
+   "line": "Flamingos are pink because of their food. The algae and tiny shrimp they eat contain pigments called carotenoids, and without them their feathers fade. Don't say I never taught you anything."
+  },
+  {
+   "start": "Flamingos are pink because",
+   "opener": "Sit down, I've been saving this one:",
+   "n": 2,
+   "completion": "of their food. The algae and tiny shrimp they eat contain pigments called carotenoids, and without them their feathers fade. Tell your friends you heard it here first.",
+   "line": "Flamingos are pink because of their food. The algae and tiny shrimp they eat contain pigments called carotenoids, and without them their feathers fade. Tell your friends you heard it here first."
+  },
+  {
+   "start": "Flamingos are pink because",
+   "opener": "Alright kiddo, listen up:",
+   "n": 3,
+   "completion": "of their food. The algae and tiny shrimp they eat contain pigments called carotenoids, and without them their feathers fade. And that's why Dad knows things.",
+   "line": "Flamingos are pink because of their food. The algae and tiny shrimp they eat contain pigments called carotenoids, and without them their feathers fade. And that's why Dad knows things."
+  },
+  {
+   "start": "Flamingos are pink because",
+   "opener": "Sit down, I've been saving this one:",
+   "n": 4,
+   "completion": "of their food. The algae and tiny shrimp they eat contain pigments called carotenoids, and without them their feathers fade. Learning complete. Snack break approved.",
+   "line": "Flamingos are pink because of their food. The algae and tiny shrimp they eat contain pigments called carotenoids, and without them their feathers fade. Learning complete. Snack break approved."
+  },
+  {
+   "start": "Flamingos are pink because",
+   "opener": "Put the phone down for one second:",
+   "n": 5,
+   "completion": "of their food. The algae and tiny shrimp they eat contain pigments called carotenoids, and without them their feathers fade. You're welcome.",
+   "line": "Flamingos are pink because of their food. The algae and tiny shrimp they eat contain pigments called carotenoids, and without them their feathers fade. You're welcome."
+  },
+  {
+   "start": "Flamingos are pink because",
+   "opener": "You're going to thank me for this one:",
+   "n": 6,
+   "completion": "of their food. The algae and tiny shrimp they eat contain pigments called carotenoids, and without them their feathers fade. Tell your friends you heard it here first.",
+   "line": "Flamingos are pink because of their food. The algae and tiny shrimp they eat contain pigments called carotenoids, and without them their feathers fade. Tell your friends you heard it here first."
+  },
+  {
+   "start": "Flamingos are pink because",
+   "opener": "Okay sport, brain food time:",
+   "n": 7,
+   "completion": "of their food. The algae and tiny shrimp they eat contain pigments called carotenoids, and without them their feathers fade. Learning complete. Snack break approved.",
+   "line": "Flamingos are pink because of their food. The algae and tiny shrimp they eat contain pigments called carotenoids, and without them their feathers fade. Learning complete. Snack break approved."
+  },
+  {
+   "start": "Snails are",
+   "opener": "Pay attention, there might be a quiz:",
+   "n": 0,
+   "completion": "close enough to thank me for this one: The little arrow next to the fuel pump symbol on a car's dashboard points to the side of the car where the fuel door is. That one's free. The next one costs a chore.",
+   "line": "Snails are close enough to thank me for this one: The little arrow next to the fuel pump symbol on a car's dashboard points to the side of the car where the fuel door is. That one's free. The next one costs a chore."
+  },
+  {
+   "start": "Snails are",
+   "opener": "Quick lesson from your old man:",
+   "n": 1,
+   "completion": "friends you turned on how long money takes to double: divide 72 by the yearly interest rate. At 8 percent, that is about 9 years. Dad out.",
+   "line": "Snails are friends you turned on how long money takes to double: divide 72 by the yearly interest rate. At 8 percent, that is about 9 years. Dad out."
+  },
+  {
+   "start": "Snails are",
+   "opener": "Back in my day we had to look this up in a book:",
+   "n": 2,
+   "completion": "pink because of their food. Look they don't look like small mice under the skin. Dad out.",
+   "line": "Snails are pink because of their food. Look they don't look like small mice under the skin. Dad out."
+  },
+  {
+   "start": "Snails are",
+   "opener": "You're going to thank me for this one:",
+   "n": 3,
+   "completion": "close enough to be struck by lightning. Go indoors and wait 30 minutes after the last thunder. Tell your friends you heard it here first.",
+   "line": "Snails are close enough to be struck by lightning. Go indoors and wait 30 minutes after the last thunder. Tell your friends you heard it here first."
+  },
+  {
+   "start": "Snails are",
+   "opener": "Sit down, I've been saving this one:",
+   "n": 4,
+   "completion": "close enough to be struck by lightning. Go indoors and wait 30 minutes after the last thunder. And that's why Dad knows things.",
+   "line": "Snails are close enough to be struck by lightning. Go indoors and wait 30 minutes after the last thunder. And that's why Dad knows things."
+  },
+  {
+   "start": "Snails are",
+   "opener": "You're going to thank me for this one:",
+   "n": 5,
+   "completion": "you, so people get close enough to be struck by lightning. Go indoors and wait 30 minutes after the last thunder. Dad out.",
+   "line": "Snails are you, so people get close enough to be struck by lightning. Go indoors and wait 30 minutes after the last thunder. Dad out."
+  },
+  {
+   "start": "Snails are",
+   "opener": "Back in my day we had to look this up in a book:",
+   "n": 6,
+   "completion": "pink because of their food.",
+   "line": "Snails are pink because of their food."
+  },
+  {
+   "start": "Snails are",
+   "opener": "Fun fact incoming, buckle up:",
+   "n": 7,
+   "completion": "the same amount of money buys a little less each year. Learning complete. Snack break approved.",
+   "line": "Snails are the same amount of money buys a little less each year. Learning complete. Snack break approved."
+  },
+  {
+   "start": "Elephants are the only animals known to",
+   "opener": "Put the phone down for one second:",
+   "n": 0,
+   "completion": "make cube-shaped poop. The shape forms inside their intestines, not on the way out. Write that down.",
+   "line": "Elephants are the only animals known to make cube-shaped poop. The shape forms inside their intestines, not on the way out. Write that down."
+  },
+  {
+   "start": "Elephants are the only animals known to",
+   "opener": "Gather round, this one's a classic:",
+   "n": 1,
+   "completion": "make cube-shaped poop. The shape forms inside their intestines, not on the way out. Tell your friends you heard it here first.",
+   "line": "Elephants are the only animals known to make cube-shaped poop. The shape forms inside their intestines, not on the way out. Tell your friends you heard it here first."
+  },
+  {
+   "start": "Elephants are the only animals known to",
+   "opener": "Here's something they don't teach you in school:",
+   "n": 2,
+   "completion": "make cube-shaped poop. The shape forms inside their intestines, not on the way out. Dad out.",
+   "line": "Elephants are the only animals known to make cube-shaped poop. The shape forms inside their intestines, not on the way out. Dad out."
+  },
+  {
+   "start": "Elephants are the only animals known to",
+   "opener": "Put the phone down for one second:",
+   "n": 3,
+   "completion": "make cube-shaped poop. The shape forms inside their intestines, not on the way out. Write that down.",
+   "line": "Elephants are the only animals known to make cube-shaped poop. The shape forms inside their intestines, not on the way out. Write that down."
+  },
+  {
+   "start": "Elephants are the only animals known to",
+   "opener": "Here's one for you, champ:",
+   "n": 4,
+   "completion": "make cube-shaped poop. The shape forms inside their intestines, not on the way out. That one's free. The next one costs a chore.",
+   "line": "Elephants are the only animals known to make cube-shaped poop. The shape forms inside their intestines, not on the way out. That one's free. The next one costs a chore."
+  },
+  {
+   "start": "Elephants are the only animals known to",
+   "opener": "Sit down, I've been saving this one:",
+   "n": 5,
+   "completion": "make cube-shaped poop. The shape forms inside their intestines, not on the way out. And that's why Dad knows things.",
+   "line": "Elephants are the only animals known to make cube-shaped poop. The shape forms inside their intestines, not on the way out. And that's why Dad knows things."
+  },
+  {
+   "start": "Elephants are the only animals known to",
+   "opener": "Fun fact incoming, buckle up:",
+   "n": 6,
+   "completion": "make cube-shaped poop. The shape forms inside their intestines, not on the way out. That one's free. The next one costs a chore.",
+   "line": "Elephants are the only animals known to make cube-shaped poop. The shape forms inside their intestines, not on the way out. That one's free. The next one costs a chore."
+  },
+  {
+   "start": "Elephants are the only animals known to",
+   "opener": "Pay attention, there might be a quiz:",
+   "n": 7,
+   "completion": "make cube-shaped poop. The shape forms inside their intestines, not on the way out. Don't say I never taught you anything.",
+   "line": "Elephants are the only animals known to make cube-shaped poop. The shape forms inside their intestines, not on the way out. Don't say I never taught you anything."
+  },
+  {
+   "start": "A day on Mars is",
+   "opener": "You're going to thank me for this one:",
+   "n": 0,
+   "completion": "about taste and expiry dates should be followed. Now you know.",
+   "line": "A day on Mars is about taste and expiry dates should be followed. Now you know."
+  },
+  {
+   "start": "A day on Mars is",
+   "opener": "Back in my day we had to look this up in a book:",
+   "n": 1,
+   "completion": "about taste and expiry dates should be followed. Write that down.",
+   "line": "A day on Mars is about taste and expiry dates should be followed. Write that down."
+  },
+  {
+   "start": "A day on Mars is",
+   "opener": "Here's something they don't teach you in school:",
+   "n": 2,
+   "completion": "about taste and expiry dates should be followed. Tell your friends you heard it here first.",
+   "line": "A day on Mars is about taste and expiry dates should be followed. Tell your friends you heard it here first."
+  },
+  {
+   "start": "A day on Mars is",
+   "opener": "You're going to thank me for this one:",
+   "n": 3,
+   "completion": "longer than its year.",
+   "line": "A day on Mars is longer than its year."
+  },
+  {
+   "start": "A day on Mars is",
+   "opener": "Fun fact incoming, buckle up:",
+   "n": 4,
+   "completion": "about taste and expiry dates should be followed. File that under useful.",
+   "line": "A day on Mars is about taste and expiry dates should be followed. File that under useful."
+  },
+  {
+   "start": "A day on Mars is",
+   "opener": "Sit down, I've been saving this one:",
+   "n": 5,
+   "completion": "about taste and expiry dates should be followed. Now you know.",
+   "line": "A day on Mars is about taste and expiry dates should be followed. Now you know."
+  },
+  {
+   "start": "A day on Mars is",
+   "opener": "Here's one for you, champ:",
+   "n": 6,
+   "completion": "about taste and expiry dates should be followed. Now you know.",
+   "line": "A day on Mars is about taste and expiry dates should be followed. Now you know."
+  },
+  {
+   "start": "A day on Mars is",
+   "opener": "Here's one for you, champ:",
+   "n": 7,
+   "completion": "about to keep all the email from Karel Čapek's play R.U.R., written in 1920. It is based on robota, a Czech word for forced labour. Tell your friends you heard it here first.",
+   "line": "A day on Mars is about to keep all the email from Karel Čapek's play R.U.R., written in 1920. It is based on robota, a Czech word for forced labour. Tell your friends you heard it here first."
+  },
+  {
+   "start": "A day on Jupiter is",
+   "opener": "Pay attention, there might be a quiz:",
+   "n": 0,
+   "completion": "longer than its year. Venus takes about 243 Earth days to spin once, but only 225 Earth days to go around the Sun. Don't say I never taught you anything.",
+   "line": "A day on Jupiter is longer than its year. Venus takes about 243 Earth days to spin once, but only 225 Earth days to go around the Sun. Don't say I never taught you anything."
+  },
+  {
+   "start": "A day on Jupiter is",
+   "opener": "Quick lesson from your old man:",
+   "n": 1,
+   "completion": "longer than its year. Venus takes about 243 Earth days to spin once, but only 225 Earth days to go around the Sun. You're welcome.",
+   "line": "A day on Jupiter is longer than its year. Venus takes about 243 Earth days to spin once, but only 225 Earth days to go around the Sun. You're welcome."
+  },
+  {
+   "start": "A day on Jupiter is",
+   "opener": "Gather round, this one's a classic:",
+   "n": 2,
+   "completion": "longer than its year. Venus takes about 243 Earth days to spin once, but only 225 Earth days to go around the Sun. And that's why Dad knows things.",
+   "line": "A day on Jupiter is longer than its year. Venus takes about 243 Earth days to spin once, but only 225 Earth days to go around the Sun. And that's why Dad knows things."
+  },
+  {
+   "start": "A day on Jupiter is",
+   "opener": "Back in my day we had to look this up in a book:",
+   "n": 3,
+   "completion": "longer than its year. Venus takes about 243 Earth days to spin once, but only 225 Earth days to go around the Sun. Dad out.",
+   "line": "A day on Jupiter is longer than its year. Venus takes about 243 Earth days to spin once, but only 225 Earth days to go around the Sun. Dad out."
+  },
+  {
+   "start": "A day on Jupiter is",
+   "opener": "Gather round, this one's a classic:",
+   "n": 4,
+   "completion": "longer than its year. Venus takes about 243 Earth days to spin once, but only 225 Earth days to go around the Sun. And that's why Dad knows things.",
+   "line": "A day on Jupiter is longer than its year. Venus takes about 243 Earth days to spin once, but only 225 Earth days to go around the Sun. And that's why Dad knows things."
+  },
+  {
+   "start": "A day on Jupiter is",
+   "opener": "You're going to thank me for this one:",
+   "n": 5,
+   "completion": "longer than its year. Venus takes about 243 Earth days to spin once, but only 225 Earth days to go around the Sun. Don't say I never taught you anything.",
+   "line": "A day on Jupiter is longer than its year. Venus takes about 243 Earth days to spin once, but only 225 Earth days to go around the Sun. Don't say I never taught you anything."
+  },
+  {
+   "start": "A day on Jupiter is",
+   "opener": "Quick lesson from your old man:",
+   "n": 6,
+   "completion": "longer than its year. Venus takes about 243 Earth days to spin once, but only 225 Earth days to go around the Sun. Learning complete. Snack break approved.",
+   "line": "A day on Jupiter is longer than its year. Venus takes about 243 Earth days to spin once, but only 225 Earth days to go around the Sun. Learning complete. Snack break approved."
+  },
+  {
+   "start": "A day on Jupiter is",
+   "opener": "Alright kiddo, listen up:",
+   "n": 7,
+   "completion": "longer than its year. Venus takes about 243 Earth days to spin once, but only 225 Earth days to go around the Sun. Tell your friends you heard it here first.",
+   "line": "A day on Jupiter is longer than its year. Venus takes about 243 Earth days to spin once, but only 225 Earth days to go around the Sun. Tell your friends you heard it here first."
+  },
+  {
+   "start": "The Moon is",
+   "opener": "Okay sport, brain food time:",
+   "n": 0,
+   "completion": "on a label inside the driver's door frame or in the owner's manual, not the maximum number printed on the tire. That one's free. The next one costs a chore.",
+   "line": "The Moon is on a label inside the driver's door frame or in the owner's manual, not the maximum number printed on the tire. That one's free. The next one costs a chore."
+  },
+  {
+   "start": "The Moon is",
+   "opener": "Here's one for you, champ:",
+   "n": 1,
+   "completion": "longer than its year. Venus takes about 243 Earth days to spin once, but only 225 Earth days to go around the Sun. That one's free. The next one costs a chore.",
+   "line": "The Moon is longer than its year. Venus takes about 243 Earth days to spin once, but only 225 Earth days to go around the Sun. That one's free. The next one costs a chore."
+  },
+  {
+   "start": "The Moon is",
+   "opener": "Pay attention, there might be a quiz:",
+   "n": 2,
+   "completion": "longer than its year. Venus takes about 243 Earth days to spin once, but only 225 Earth days to go around the Sun. Dad out.",
+   "line": "The Moon is longer than its year. Venus takes about 243 Earth days to spin once, but only 225 Earth days to go around the Sun. Dad out."
+  },
+  {
+   "start": "The Moon is",
+   "opener": "Sit down, I've been saving this one:",
+   "n": 3,
+   "completion": "longer than its year. Venus takes about 243 Earth days to spin once, but only 225 Earth days to go around the Sun. Don't say I never taught you anything.",
+   "line": "The Moon is longer than its year. Venus takes about 243 Earth days to spin once, but only 225 Earth days to go around the Sun. Don't say I never taught you anything."
+  },
+  {
+   "start": "The Moon is",
+   "opener": "Back in my day we had to look this up in a book:",
+   "n": 4,
+   "completion": "longer than its.  Brace yourself, boss. Why was the robot mad at his son after the party?\nBecause he couldn't see that one.\nComedy gold.",
+   "line": "The Moon is longer than its.  Brace yourself, boss. Why was the robot mad at his son after the party?\nBecause he couldn't see that one.\nComedy gold."
+  },
+  {
+   "start": "The Moon is",
+   "opener": "Back in my day we had to look this up in a book:",
+   "n": 5,
+   "completion": "longer than its year. Venus takes about 243 Earth days to spin once, but only 225 Earth days to go around the Sun. File that under useful.",
+   "line": "The Moon is longer than its year. Venus takes about 243 Earth days to spin once, but only 225 Earth days to go around the Sun. File that under useful."
+  },
+  {
+   "start": "The Moon is",
+   "opener": "Here's something they don't teach you in school:",
+   "n": 6,
+   "completion": "longer than its year. Venus takes about 243 Earth days to spin once, but only 225 Earth days to go around the Sun. You're welcome.",
+   "line": "The Moon is longer than its year. Venus takes about 243 Earth days to spin once, but only 225 Earth days to go around the Sun. You're welcome."
+  },
+  {
+   "start": "The Moon is",
+   "opener": "Back in my day we had to look this up in a book:",
+   "n": 7,
+   "completion": "longer than its year. Dad out.",
+   "line": "The Moon is longer than its year. Dad out."
+  },
+  {
+   "start": "Sunlight takes about",
+   "opener": "Sit down, I've been saving this one:",
+   "n": 0,
+   "completion": "8 minutes and 20 seconds to reach Earth, so you always see the Sun as it was a few minutes ago. Don't say I never taught you anything.",
+   "line": "Sunlight takes about 8 minutes and 20 seconds to reach Earth, so you always see the Sun as it was a few minutes ago. Don't say I never taught you anything."
+  },
+  {
+   "start": "Sunlight takes about",
+   "opener": "You're going to thank me for this one:",
+   "n": 1,
+   "completion": "8 minutes and 20 seconds to reach Earth, so you always see the Sun as it was a few minutes ago. Don't say I never taught you anything.",
+   "line": "Sunlight takes about 8 minutes and 20 seconds to reach Earth, so you always see the Sun as it was a few minutes ago. Don't say I never taught you anything."
+  },
+  {
+   "start": "Sunlight takes about",
+   "opener": "Sit down, I've been saving this one:",
+   "n": 2,
+   "completion": "8 minutes and 20 seconds to reach Earth, so you always see the Sun as it was a few minutes ago. Dad out.",
+   "line": "Sunlight takes about 8 minutes and 20 seconds to reach Earth, so you always see the Sun as it was a few minutes ago. Dad out."
+  },
+  {
+   "start": "Sunlight takes about",
+   "opener": "You're going to thank me for this one:",
+   "n": 3,
+   "completion": "8 minutes and 20 seconds to reach Earth, so you always see the Sun as it was a few minutes ago. You're welcome.",
+   "line": "Sunlight takes about 8 minutes and 20 seconds to reach Earth, so you always see the Sun as it was a few minutes ago. You're welcome."
+  },
+  {
+   "start": "Sunlight takes about",
+   "opener": "Here's one for you, champ:",
+   "n": 4,
+   "completion": "8 minutes and 20 seconds to reach Earth, so you always see the Sun as it was a few minutes ago. You're welcome.",
+   "line": "Sunlight takes about 8 minutes and 20 seconds to reach Earth, so you always see the Sun as it was a few minutes ago. You're welcome."
+  },
+  {
+   "start": "Sunlight takes about",
+   "opener": "Here's one for you, champ:",
+   "n": 5,
+   "completion": "8 minutes and 20 seconds to reach Earth, so you always see the Sun as it was a few minutes ago. Tell your friends you heard it here first.",
+   "line": "Sunlight takes about 8 minutes and 20 seconds to reach Earth, so you always see the Sun as it was a few minutes ago. Tell your friends you heard it here first."
+  },
+  {
+   "start": "Sunlight takes about",
+   "opener": "Fun fact incoming, buckle up:",
+   "n": 6,
+   "completion": "8 minutes and 20 seconds to reach Earth, so you always see the Sun as it was a few minutes ago. File that under useful.",
+   "line": "Sunlight takes about 8 minutes and 20 seconds to reach Earth, so you always see the Sun as it was a few minutes ago. File that under useful."
+  },
+  {
+   "start": "Sunlight takes about",
+   "opener": "You're going to thank me for this one:",
+   "n": 7,
+   "completion": "8 minutes and 20 seconds to reach Earth, so you always see the Sun as it was a few minutes ago. Don't say I never taught you anything.",
+   "line": "Sunlight takes about 8 minutes and 20 seconds to reach Earth, so you always see the Sun as it was a few minutes ago. Don't say I never taught you anything."
+  },
+  {
+   "start": "Jupiter is",
+   "opener": "Here's something they don't teach you in school:",
+   "n": 0,
+   "completion": "a clew, a ball of thread. In the Greek myth, Theseus used one to find his way out of the Minotaur's labyrinth. File that under useful.",
+   "line": "Jupiter is a clew, a ball of thread. In the Greek myth, Theseus used one to find his way out of the Minotaur's labyrinth. File that under useful."
+  },
+  {
+   "start": "Jupiter is",
+   "opener": "Okay sport, brain food time:",
+   "n": 1,
+   "completion": "a clew, a ball of thread. In the Greek myth, Theseus used one to find his way out of the Minotaur's labyrinth. File that under useful.",
+   "line": "Jupiter is a clew, a ball of thread. In the Greek myth, Theseus used one to find his way out of the Minotaur's labyrinth. File that under useful."
+  },
+  {
+   "start": "Jupiter is",
+   "opener": "Here's one for you, champ:",
+   "n": 2,
+   "completion": "a clew, a ball of thread. In the Greek myth, Theseus used one to find his way out of the Minotaur's labyrinth. Don't say I never taught you anything.",
+   "line": "Jupiter is a clew, a ball of thread. In the Greek myth, Theseus used one to find his way out of the Minotaur's labyrinth. Don't say I never taught you anything."
+  },
+  {
+   "start": "Jupiter is",
+   "opener": "Alright kiddo, listen up:",
+   "n": 3,
+   "completion": "a clew, a ball of thread. In the Greek myth, Theseus used one to find his way out of the Minotaur's labyrinth. Now you know.",
+   "line": "Jupiter is a clew, a ball of thread. In the Greek myth, Theseus used one to find his way out of the Minotaur's labyrinth. Now you know."
+  },
+  {
+   "start": "Jupiter is",
+   "opener": "Here's something they don't teach you in school:",
+   "n": 4,
+   "completion": "a clew, a ball of thread. In the Greek myth, Theseus used one to find his way out of the Minotaur's labyrinth. Now you know.",
+   "line": "Jupiter is a clew, a ball of thread. In the Greek myth, Theseus used one to find his way out of the Minotaur's labyrinth. Now you know."
+  },
+  {
+   "start": "Jupiter is",
+   "opener": "Here's something they don't teach you in school:",
+   "n": 5,
+   "completion": "a clew, a ball of thread. In the Greek myth, Theseus used one to find his way out of the Minotaur's labyrinth. Now you know.",
+   "line": "Jupiter is a clew, a ball of thread. In the Greek myth, Theseus used one to find his way out of the Minotaur's labyrinth. Now you know."
+  },
+  {
+   "start": "Jupiter is",
+   "opener": "Fun fact incoming, buckle up:",
+   "n": 6,
+   "completion": "a clew, a ball of thread. In the Greek myth, Theseus used one to find his way out of the Minotaur's labyrinth. File that under useful.",
+   "line": "Jupiter is a clew, a ball of thread. In the Greek myth, Theseus used one to find his way out of the Minotaur's labyrinth. File that under useful."
+  },
+  {
+   "start": "Jupiter is",
+   "opener": "Okay sport, brain food time:",
+   "n": 7,
+   "completion": "on a clew, a ball of thread. In the Greek myth, Theseus used one to find his way out of the Minotaur's labyrinth. Dad out.",
+   "line": "Jupiter is on a clew, a ball of thread. In the Greek myth, Theseus used one to find his way out of the Minotaur's labyrinth. Dad out."
+  },
+  {
+   "start": "Botanically, tomatoes are",
+   "opener": "Sit down, I've been saving this one:",
+   "n": 0,
+   "completion": "pink because of their food. The algae and tiny shrimp they eat contain pigments called carotenoids, and without them their feathers fade. File that under useful.",
+   "line": "Botanically, tomatoes are pink because of their food. The algae and tiny shrimp they eat contain pigments called carotenoids, and without them their feathers fade. File that under useful."
+  },
+  {
+   "start": "Botanically, tomatoes are",
+   "opener": "Okay sport, brain food time:",
+   "n": 1,
+   "completion": "pink because of their food. The QWERTY keyboard layout comes from the Sholes and Glidden typewriter of the 1870s. Historians still argue about exactly why the letters were arranged that way. Dad out.",
+   "line": "Botanically, tomatoes are pink because of their food. The QWERTY keyboard layout comes from the Sholes and Glidden typewriter of the 1870s. Historians still argue about exactly why the letters were arranged that way. Dad out."
+  },
+  {
+   "start": "Botanically, tomatoes are",
+   "opener": "You're going to thank me for this one:",
+   "n": 2,
+   "completion": "pink because of their food. Strawberries grow from a flower with many ovaries, which makes them a different kind of fruit. That one's free. The next one costs a chore.",
+   "line": "Botanically, tomatoes are pink because of their food. Strawberries grow from a flower with many ovaries, which makes them a different kind of fruit. That one's free. The next one costs a chore."
+  },
+  {
+   "start": "Botanically, tomatoes are",
+   "opener": "Fun fact incoming, buckle up:",
+   "n": 3,
+   "completion": "pink because of their food. Strawberries grow from a flower with many ovaries, which makes them a different kind of fruit. That one's free. The next one costs a chore.",
+   "line": "Botanically, tomatoes are pink because of their food. Strawberries grow from a flower with many ovaries, which makes them a different kind of fruit. That one's free. The next one costs a chore."
+  },
+  {
+   "start": "Botanically, tomatoes are",
+   "opener": "Here's something they don't teach you in school:",
+   "n": 4,
+   "completion": "pink because of their food. Strawberries grow from a flower with many ovaries, which makes them a different kind of fruit. Learning complete. Snack break approved.",
+   "line": "Botanically, tomatoes are pink because of their food. Strawberries grow from a flower with many ovaries, which makes them a different kind of fruit. Learning complete. Snack break approved."
+  },
+  {
+   "start": "Botanically, tomatoes are",
+   "opener": "Quick lesson from your old man:",
+   "n": 5,
+   "completion": "pink because of their food. The algae and tiny shrimp they eat contain pigments called carotenoids, and without them their feathers fade. File that under useful.",
+   "line": "Botanically, tomatoes are pink because of their food. The algae and tiny shrimp they eat contain pigments called carotenoids, and without them their feathers fade. File that under useful."
+  },
+  {
+   "start": "Botanically, tomatoes are",
+   "opener": "Okay sport, brain food time:",
+   "n": 6,
+   "completion": "pink because of their food. The algae and tiny shrimp they eat contain pigments called carotenoids, and without them their feathers fade. You're welcome.",
+   "line": "Botanically, tomatoes are pink because of their food. The algae and tiny shrimp they eat contain pigments called carotenoids, and without them their feathers fade. You're welcome."
+  },
+  {
+   "start": "Botanically, tomatoes are",
+   "opener": "Back in my day we had to look this up in a book:",
+   "n": 7,
+   "completion": "pink because of their food. Strawberries grow from a flower with many ovaries, which makes them a different kind of fruit. And that's why Dad knows things.",
+   "line": "Botanically, tomatoes are pink because of their food. Strawberries grow from a flower with many ovaries, which makes them a different kind of fruit. And that's why Dad knows things."
+  },
+  {
+   "start": "Botanically, potatoes count as",
+   "opener": "Alright kiddo, listen up:",
+   "n": 0,
+   "completion": "berries but strawberries do not. Strawberries grow from a flower with many ovaries, which makes them a different kind of fruit. And that's why Dad knows things.",
+   "line": "Botanically, potatoes count as berries but strawberries do not. Strawberries grow from a flower with many ovaries, which makes them a different kind of fruit. And that's why Dad knows things."
+  },
+  {
+   "start": "Botanically, potatoes count as",
+   "opener": "You're going to thank me for this one:",
+   "n": 1,
+   "completion": "berries but strawberries do not. Strawberries grow from a flower with many ovaries, which makes them a different kind of fruit. Now you know.",
+   "line": "Botanically, potatoes count as berries but strawberries do not. Strawberries grow from a flower with many ovaries, which makes them a different kind of fruit. Now you know."
+  },
+  {
+   "start": "Botanically, potatoes count as",
+   "opener": "Back in my day we had to look this up in a book:",
+   "n": 2,
+   "completion": "berries but strawberries do not. Strawberries grow from a flower with many ovaries, which makes them a different kind of fruit. Learning complete. Snack break approved.",
+   "line": "Botanically, potatoes count as berries but strawberries do not. Strawberries grow from a flower with many ovaries, which makes them a different kind of fruit. Learning complete. Snack break approved."
+  },
+  {
+   "start": "Botanically, potatoes count as",
+   "opener": "Gather round, this one's a classic:",
+   "n": 3,
+   "completion": "berries but strawberries do not. Strawberries grow from a flower with many ovaries, which makes them a different kind of fruit. Tell your friends you heard it here first.",
+   "line": "Botanically, potatoes count as berries but strawberries do not. Strawberries grow from a flower with many ovaries, which makes them a different kind of fruit. Tell your friends you heard it here first."
+  },
+  {
+   "start": "Botanically, potatoes count as",
+   "opener": "Sit down, I've been saving this one:",
+   "n": 4,
+   "completion": "berries but strawberries do not. Strawberries grow from a flower with many ovaries, which makes them a different kind of fruit. Don't say I never taught you anything.",
+   "line": "Botanically, potatoes count as berries but strawberries do not. Strawberries grow from a flower with many ovaries, which makes them a different kind of fruit. Don't say I never taught you anything."
+  },
+  {
+   "start": "Botanically, potatoes count as",
+   "opener": "Here's one for you, champ:",
+   "n": 5,
+   "completion": "berries but strawberries do not. Strawberries grow from a flower with many ovaries, which makes them a different kind of fruit. Dad out.",
+   "line": "Botanically, potatoes count as berries but strawberries do not. Strawberries grow from a flower with many ovaries, which makes them a different kind of fruit. Dad out."
+  },
+  {
+   "start": "Botanically, potatoes count as",
+   "opener": "You're going to thank me for this one:",
+   "n": 6,
+   "completion": "berries but strawberries do not. Strawberries grow from a flower with many ovaries, which makes them a different kind of fruit. Now you know.",
+   "line": "Botanically, potatoes count as berries but strawberries do not. Strawberries grow from a flower with many ovaries, which makes them a different kind of fruit. Now you know."
+  },
+  {
+   "start": "Botanically, potatoes count as",
+   "opener": "Alright kiddo, listen up:",
+   "n": 7,
+   "completion": "berries but strawberries do not. Strawberries grow from a flower with many ovaries, which makes them a different kind of fruit. Now you know.",
+   "line": "Botanically, potatoes count as berries but strawberries do not. Strawberries grow from a flower with many ovaries, which makes them a different kind of fruit. Now you know."
+  },
+  {
+   "start": "Bananas are",
+   "opener": "Put the phone down for one second:",
+   "n": 0,
+   "completion": "the same because older phones had a round rotary dial that you turned with your finger for each digit. And that's why Dad knows things.",
+   "line": "Bananas are the same because older phones had a round rotary dial that you turned with your finger for each digit. And that's why Dad knows things."
+  },
+  {
+   "start": "Bananas are",
+   "opener": "Fun fact incoming, buckle up:",
+   "n": 1,
+   "completion": "the only animals known to make cube-shaped poop. The shape forms inside their intestines, not on the way out. That one's free. The next one costs a chore.",
+   "line": "Bananas are the only animals known to make cube-shaped poop. The shape forms inside their intestines, not on the way out. That one's free. The next one costs a chore."
+  },
+  {
+   "start": "Bananas are",
+   "opener": "Gather round, this one's a classic:",
+   "n": 2,
+   "completion": "pink because of their food. The algae and tiny shrimp they eat contain pigments called carotenoids, and without them their feathers fade. And that's why Dad knows things.",
+   "line": "Bananas are pink because of their food. The algae and tiny shrimp they eat contain pigments called carotenoids, and without them their feathers fade. And that's why Dad knows things."
+  },
+  {
+   "start": "Bananas are",
+   "opener": "Here's something they don't teach you in school:",
+   "n": 3,
+   "completion": "close enough to be struck by lightning. Go indoors and wait 30 minutes after the last thunder. Write that down.",
+   "line": "Bananas are close enough to be struck by lightning. Go indoors and wait 30 minutes after the last thunder. Write that down."
+  },
+  {
+   "start": "Bananas are",
+   "opener": "Put the phone down for one second:",
+   "n": 4,
+   "completion": "close enough to thank you.  Here's something they don't teach you in school: Never throw water on a pan of burning oil. It can make the fire flare up and spread. Slide a lid over the pan and turn off the heat instead. Write that down.",
+   "line": "Bananas are close enough to thank you.  Here's something they don't teach you in school: Never throw water on a pan of burning oil. It can make the fire flare up and spread. Slide a lid over the pan and turn off the heat instead. Write that down."
+  },
+  {
+   "start": "Bananas are",
+   "opener": "Quick lesson from your old man:",
+   "n": 5,
+   "completion": "pink because of their food.",
+   "line": "Bananas are pink because of their food."
+  },
+  {
+   "start": "Bananas are",
+   "opener": "Quick lesson from your old man:",
+   "n": 6,
+   "completion": "clothes becauseather, towns set their clocks by the local sun. Railways in the US and Canada adopted standard time zones in 1883, helped by Canadian engineer Sandford Fleming. Write that down.",
+   "line": "Bananas are clothes becauseather, towns set their clocks by the local sun. Railways in the US and Canada adopted standard time zones in 1883, helped by Canadian engineer Sandford Fleming. Write that down."
+  },
+  {
+   "start": "Bananas are",
+   "opener": "You're going to thank me for this one:",
+   "n": 7,
+   "completion": "close enough to be struck by lightning. Go indoors and wait 30 minutes after the last thunder. Learning complete. Snack break approved.",
+   "line": "Bananas are close enough to be struck by lightning. Go indoors and wait 30 minutes after the last thunder. Learning complete. Snack break approved."
+  },
+  {
+   "start": "Peanuts are",
+   "opener": "Here's one for you, champ:",
+   "n": 0,
+   "completion": "the only animals known to make cube-shaped poop. The shape forms inside their intestines, not on the way out. Dad out.",
+   "line": "Peanuts are the only animals known to make cube-shaped poop. The shape forms inside their intestines, not on the way out. Dad out."
+  },
+  {
+   "start": "Peanuts are",
+   "opener": "Gather round, this one's a classic:",
+   "n": 1,
+   "completion": "common cold, and soccer I'm uhony.",
+   "line": "Peanuts are common cold, and soccer I'm uhony."
+  },
+  {
+   "start": "Peanuts are",
+   "opener": "You're going to thank me for this one:",
+   "n": 2,
+   "completion": "close enough to be struck by lightning. Go indoors and wait 30 minutes after the last thunder. And that's why Dad knows things.",
+   "line": "Peanuts are close enough to be struck by lightning. Go indoors and wait 30 minutes after the last thunder. And that's why Dad knows things."
+  },
+  {
+   "start": "Peanuts are",
+   "opener": "Quick lesson from your old man:",
+   "n": 3,
+   "completion": "close enough to be struck by lightning. Go indoors and wait 30 minutes after the last thunder. Learning complete. Snack break approved.",
+   "line": "Peanuts are close enough to be struck by lightning. Go indoors and wait 30 minutes after the last thunder. Learning complete. Snack break approved."
+  },
+  {
+   "start": "Peanuts are",
+   "opener": "Pay attention, there might be a quiz:",
+   "n": 4,
+   "completion": "close enough to be followed. Brace yourself, ace. What does a thesaurus eat for breakfast?\nSynonym Toast Crunch.\nThank you, thank you.",
+   "line": "Peanuts are close enough to be followed. Brace yourself, ace. What does a thesaurus eat for breakfast?\nSynonym Toast Crunch.\nThank you, thank you."
+  },
+  {
+   "start": "Peanuts are",
+   "opener": "Fun fact incoming, buckle up:",
+   "n": 5,
+   "completion": "the same amount of money buys a little less each year. Dad out.",
+   "line": "Peanuts are the same amount of money buys a little less each year. Dad out."
+  },
+  {
+   "start": "Peanuts are",
+   "opener": "Gather round, this one's a classic:",
+   "n": 6,
+   "completion": "common sense of humour.  Ready, chief? This one's a winner. What do you call a lotangle and not a c section?\nA spell of words.\nDon't roll your eyes, they'll get stuck.",
+   "line": "Peanuts are common sense of humour.  Ready, chief? This one's a winner. What do you call a lotangle and not a c section?\nA spell of words.\nDon't roll your eyes, they'll get stuck."
+  },
+  {
+   "start": "Peanuts are",
+   "opener": "Quick lesson from your old man:",
+   "n": 7,
+   "completion": "pink because of their food.  Here's something they don't teach you in school: The word quarantine comes from the Italian for forty days, the time ships had to wait before landing during plague outbreaks in medieval Europe. Write that down.",
+   "line": "Peanuts are pink because of their food.  Here's something they don't teach you in school: The word quarantine comes from the Italian for forty days, the time ships had to wait before landing during plague outbreaks in medieval Europe. Write that down."
+  },
+  {
+   "start": "Ice floats because",
+   "opener": "Pay attention, there might be a quiz:",
+   "n": 0,
+   "completion": "of lightning. Go indoors and wait 30 minutes after the last thunder. File that under useful.",
+   "line": "Ice floats because of lightning. Go indoors and wait 30 minutes after the last thunder. File that under useful."
+  },
+  {
+   "start": "Ice floats because",
+   "opener": "Fun fact incoming, buckle up:",
+   "n": 1,
+   "completion": "of a car's dashboard points to the side of the car where the fuel door is. Learning complete. Snack break approved.",
+   "line": "Ice floats because of a car's dashboard points to the side of the car where the fuel door is. Learning complete. Snack break approved."
+  },
+  {
+   "start": "Ice floats because",
+   "opener": "Here's something they don't teach you in school:",
+   "n": 2,
+   "completion": "early phones had an earpiece that literally hung on a hook when the call ended. Don't say I never taught you anything.",
+   "line": "Ice floats because early phones had an earpiece that literally hung on a hook when the call ended. Don't say I never taught you anything."
+  },
+  {
+   "start": "Ice floats because",
+   "opener": "Quick lesson from your old man:",
+   "n": 3,
+   "completion": "water on a flames are out. Railways in the US and Canada adopted standard time zones in 1883, helped by Canadian engineer Sandford Fleming. Learning complete. Snack break approved.",
+   "line": "Ice floats because water on a flames are out. Railways in the US and Canada adopted standard time zones in 1883, helped by Canadian engineer Sandford Fleming. Learning complete. Snack break approved."
+  },
+  {
+   "start": "Ice floats because",
+   "opener": "Back in my day we had to look this up in a book:",
+   "n": 4,
+   "completion": "water pipes can burst in winter. Dad out.",
+   "line": "Ice floats because water pipes can burst in winter. Dad out."
+  },
+  {
+   "start": "Ice floats because",
+   "opener": "Okay sport, brain food time:",
+   "n": 5,
+   "completion": "early phones had an earpiece that literally hung on a hook when the call ended. File that under useful.",
+   "line": "Ice floats because early phones had an earpiece that literally hung on a hook when the call ended. File that under useful."
+  },
+  {
+   "start": "Ice floats because",
+   "opener": "Quick lesson from your old man:",
+   "n": 6,
+   "completion": "early phones had an earpiece that literally hung on a hook when the call ended. You're welcome.",
+   "line": "Ice floats because early phones had an earpiece that literally hung on a hook when the call ended. You're welcome."
+  },
+  {
+   "start": "Ice floats because",
+   "opener": "Put the phone down for one second:",
+   "n": 7,
+   "completion": "of a car where water pipes can burst in winter. You're welcome.",
+   "line": "Ice floats because of a car where water pipes can burst in winter. You're welcome."
+  },
+  {
+   "start": "Water is wet because",
+   "opener": "Gather round, this one's a classic:",
+   "n": 0,
+   "completion": "early phones had an earpiece that literally hung on a hook when the call ended. Learning complete. Snack break approved.",
+   "line": "Water is wet because early phones had an earpiece that literally hung on a hook when the call ended. Learning complete. Snack break approved."
+  },
+  {
+   "start": "Water is wet because",
+   "opener": "Here's one for you, champ:",
+   "n": 1,
+   "completion": "early phones had an earpiece that literally hung on a hook when the call ended. You're welcome.",
+   "line": "Water is wet because early phones had an earpiece that literally hung on a hook when the call ended. You're welcome."
+  },
+  {
+   "start": "Water is wet because",
+   "opener": "Gather round, this one's a classic:",
+   "n": 2,
+   "completion": "early phones had an earpiece that literally hung on a hook when the call ended. That one's free. The next one costs a chore.",
+   "line": "Water is wet because early phones had an earpiece that literally hung on a hook when the call ended. That one's free. The next one costs a chore."
+  },
+  {
+   "start": "Water is wet because",
+   "opener": "Gather round, this one's a classic:",
+   "n": 3,
+   "completion": "early phones had a race.\ndok a dirty my son.",
+   "line": "Water is wet because early phones had a race.\ndok a dirty my son."
+  },
+  {
+   "start": "Water is wet because",
+   "opener": "Put the phone down for one second:",
+   "n": 4,
+   "completion": "early phones had an earpiece that literally hung on a hook when the call ended. File that under useful.",
+   "line": "Water is wet because early phones had an earpiece that literally hung on a hook when the call ended. File that under useful."
+  },
+  {
+   "start": "Water is wet because",
+   "opener": "Okay sport, brain food time:",
+   "n": 5,
+   "completion": "early phones had an earpiece that literally hung on a hook when the call ended. You're welcome.",
+   "line": "Water is wet because early phones had an earpiece that literally hung on a hook when the call ended. You're welcome."
+  },
+  {
+   "start": "Water is wet because",
+   "opener": "Put the phone down for one second:",
+   "n": 6,
+   "completion": "early phones had an earpiece that literally hung on a hook when the call ended. Dad out.",
+   "line": "Water is wet because early phones had an earpiece that literally hung on a hook when the call ended. Dad out."
+  },
+  {
+   "start": "Water is wet because",
+   "opener": "Alright kiddo, listen up:",
+   "n": 7,
+   "completion": "early phones had an earpiece that literally hung on a hook when the call ended. You're welcome.",
+   "line": "Water is wet because early phones had an earpiece that literally hung on a hook when the call ended. You're welcome."
+  },
+  {
+   "start": "Glass is",
+   "opener": "You're going to thank me for this one:",
+   "n": 0,
+   "completion": "a saving this one's a classic: Flamingos are pink because of their food. The algae and tiny shrimp they eat contain pigments called carotenoids, and without them their feathers fade. And that's why Dad knows things.",
+   "line": "Glass is a saving this one's a classic: Flamingos are pink because of their food. The algae and tiny shrimp they eat contain pigments called carotenoids, and without them their feathers fade. And that's why Dad knows things."
+  },
+  {
+   "start": "Glass is",
+   "opener": "Sit down, I've been saving this one:",
+   "n": 1,
+   "completion": "a clew, a ball of thread. In the Greek myth, Theseus used one to find his way out of the Minotaur's labyrinth. Dad out.",
+   "line": "Glass is a clew, a ball of thread. In the Greek myth, Theseus used one to find his way out of the Minotaur's labyrinth. Dad out."
+  },
+  {
+   "start": "Glass is",
+   "opener": "Gather round, this one's a classic:",
+   "n": 2,
+   "completion": "longer than its year.  Ready, sport? This one's a winner. What are has aye's favorite ice?\nA phone number one.\nComedy gold.",
+   "line": "Glass is longer than its year.  Ready, sport? This one's a winner. What are has aye's favorite ice?\nA phone number one.\nComedy gold."
+  },
+  {
+   "start": "Glass is",
+   "opener": "Fun fact incoming, buckle up:",
+   "n": 3,
+   "completion": "longer than its year. Venus takes about 243 Earth days to spin once, but only 225 Earth days to go around the Sun. Now you know.",
+   "line": "Glass is longer than its year. Venus takes about 243 Earth days to spin once, but only 225 Earth days to go around the Sun. Now you know."
+  },
+  {
+   "start": "Glass is",
+   "opener": "Fun fact incoming, buckle up:",
+   "n": 4,
+   "completion": "longer than its year. Venus takes about 243 Earth days to spin once, but only 225 Earth days to go around the Sun. Tell your friends you heard it here first.",
+   "line": "Glass is longer than its year. Venus takes about 243 Earth days to spin once, but only 225 Earth days to go around the Sun. Tell your friends you heard it here first."
+  },
+  {
+   "start": "Glass is",
+   "opener": "Alright kiddo, listen up:",
+   "n": 5,
+   "completion": "a saving this one's a classic: The word robot comes from Karel Čapek's play R.U.R., written in 1920. It is based on robota, a Czech word for forced labour. Dad out.",
+   "line": "Glass is a saving this one's a classic: The word robot comes from Karel Čapek's play R.U.R., written in 1920. It is based on robota, a Czech word for forced labour. Dad out."
+  },
+  {
+   "start": "Glass is",
+   "opener": "Gather round, this one's a classic:",
+   "n": 6,
+   "completion": "a round, this one's a classic: Flamingos are pink because of their food. The algae and tiny shrimp they eat contain pigments called carotenoids, and without them their feathers fade. Learning complete. Snack break approved.",
+   "line": "Glass is a round, this one's a classic: Flamingos are pink because of their food. The algae and tiny shrimp they eat contain pigments called carotenoids, and without them their feathers fade. Learning complete. Snack break approved."
+  },
+  {
+   "start": "Glass is",
+   "opener": "Quick lesson from your old man:",
+   "n": 7,
+   "completion": "longer than its year.  Gather round, this one's a classic: The word robot comes from Karel Čapek's play R.U.R., written in 1920. It is based on robota, a Czech word for forced labour. And that's why Dad knows things.",
+   "line": "Glass is longer than its year.  Gather round, this one's a classic: The word robot comes from Karel Čapek's play R.U.R., written in 1920. It is based on robota, a Czech word for forced labour. And that's why Dad knows things."
+  },
+  {
+   "start": "The word pizza comes from",
+   "opener": "Pay attention, there might be a quiz:",
+   "n": 0,
+   "completion": "Karel Čapek's play R.U.R., written in 1920. It is based on robota, a Czech word for forced labour. And that's why Dad knows things.",
+   "line": "The word pizza comes from Karel Čapek's play R.U.R., written in 1920. It is based on robota, a Czech word for forced labour. And that's why Dad knows things."
+  },
+  {
+   "start": "The word pizza comes from",
+   "opener": "Back in my day we had to look this up in a book:",
+   "n": 1,
+   "completion": "Karel Čapek's play R.U.R., written in 1920. It is based on robota, a Czech word for forced labour. Don't say I never taught you anything.",
+   "line": "The word pizza comes from Karel Čapek's play R.U.R., written in 1920. It is based on robota, a Czech word for forced labour. Don't say I never taught you anything."
+  },
+  {
+   "start": "The word pizza comes from",
+   "opener": "Sit down, I've been saving this one:",
+   "n": 2,
+   "completion": "the Latin musculus, meaning little mouse. People in ancient times thought some muscles looked like small mice under the skin. And that's why Dad knows things.",
+   "line": "The word pizza comes from the Latin musculus, meaning little mouse. People in ancient times thought some muscles looked like small mice under the skin. And that's why Dad knows things."
+  },
+  {
+   "start": "The word pizza comes from",
+   "opener": "Sit down, I've been saving this one:",
+   "n": 3,
+   "completion": "Karel Čapek's play R.U.R., written in 1920. It is based on robota, a Czech word for forced labour. Write that down.",
+   "line": "The word pizza comes from Karel Čapek's play R.U.R., written in 1920. It is based on robota, a Czech word for forced labour. Write that down."
+  },
+  {
+   "start": "The word pizza comes from",
+   "opener": "Back in my day we had to look this up in a book:",
+   "n": 4,
+   "completion": "Karel Čapek's play R.U.R., written in 1920. It is based on robota, a Czech word for forced labour. That one's free. The next one costs a chore.",
+   "line": "The word pizza comes from Karel Čapek's play R.U.R., written in 1920. It is based on robota, a Czech word for forced labour. That one's free. The next one costs a chore."
+  },
+  {
+   "start": "The word pizza comes from",
+   "opener": "Gather round, this one's a classic:",
+   "n": 5,
+   "completion": "Karel Čapek's play R.U.R., written in 1920. It is based on robota, a Czech word for forced labour. Now you know.",
+   "line": "The word pizza comes from Karel Čapek's play R.U.R., written in 1920. It is based on robota, a Czech word for forced labour. Now you know."
+  },
+  {
+   "start": "The word pizza comes from",
+   "opener": "Here's something they don't teach you in school:",
+   "n": 6,
+   "completion": "Karel Čapek's play R.U.R., written in 1920. It is based on robota, a Czech word for forced labour. Now you know.",
+   "line": "The word pizza comes from Karel Čapek's play R.U.R., written in 1920. It is based on robota, a Czech word for forced labour. Now you know."
+  },
+  {
+   "start": "The word pizza comes from",
+   "opener": "Pay attention, there might be a quiz:",
+   "n": 7,
+   "completion": "Karel Čapek's play R.U.R., written in 1920. It is based on robota, a Czech word for forced labour. That one's free. The next one costs a chore.",
+   "line": "The word pizza comes from Karel Čapek's play R.U.R., written in 1920. It is based on robota, a Czech word for forced labour. That one's free. The next one costs a chore."
+  },
+  {
+   "start": "The word sandwich comes from",
+   "opener": "Sit down, I've been saving this one:",
+   "n": 0,
+   "completion": "Karel Čapek's play R.U.R., written in 1920. It is based on robota, a Czech word for forced labour. And that's why Dad knows things.",
+   "line": "The word sandwich comes from Karel Čapek's play R.U.R., written in 1920. It is based on robota, a Czech word for forced labour. And that's why Dad knows things."
+  },
+  {
+   "start": "The word sandwich comes from",
+   "opener": "Okay sport, brain food time:",
+   "n": 1,
+   "completion": "Karel Čapek's play R.U.R., written in 1920. It is based on robota, a Czech word for forced labour. Tell your friends you heard it here first.",
+   "line": "The word sandwich comes from Karel Čapek's play R.U.R., written in 1920. It is based on robota, a Czech word for forced labour. Tell your friends you heard it here first."
+  },
+  {
+   "start": "The word sandwich comes from",
+   "opener": "Okay sport, brain food time:",
+   "n": 2,
+   "completion": "Karel Čapek's play R.U.R., written in 1920. It is based on robota, a Czech word for forced labour. Tell your friends you heard it here first.",
+   "line": "The word sandwich comes from Karel Čapek's play R.U.R., written in 1920. It is based on robota, a Czech word for forced labour. Tell your friends you heard it here first."
+  },
+  {
+   "start": "The word sandwich comes from",
+   "opener": "Here's something they don't teach you in school:",
+   "n": 3,
+   "completion": "Karel Čapek's play R.U.R., written in 1920. It is based on robota, a Czech word for forced labour. And that's why Dad knows things.",
+   "line": "The word sandwich comes from Karel Čapek's play R.U.R., written in 1920. It is based on robota, a Czech word for forced labour. And that's why Dad knows things."
+  },
+  {
+   "start": "The word sandwich comes from",
+   "opener": "Alright kiddo, listen up:",
+   "n": 4,
+   "completion": "the Latin musculus, meaning little mouse. People in ancient times thought some muscles looked like small mice under the skin. You're welcome.",
+   "line": "The word sandwich comes from the Latin musculus, meaning little mouse. People in ancient times thought some muscles looked like small mice under the skin. You're welcome."
+  },
+  {
+   "start": "The word sandwich comes from",
+   "opener": "You're going to thank me for this one:",
+   "n": 5,
+   "completion": "Karel Čapek's play R.U.R., written in 1920. It is based on robota, a Czech word for forced labour. Write that down.",
+   "line": "The word sandwich comes from Karel Čapek's play R.U.R., written in 1920. It is based on robota, a Czech word for forced labour. Write that down."
+  },
+  {
+   "start": "The word sandwich comes from",
+   "opener": "Okay sport, brain food time:",
+   "n": 6,
+   "completion": "Karel Čapek's play R.U.R., written in 1920. It is based on robota, a Czech word for forced labour. Don't say I never taught you anything.",
+   "line": "The word sandwich comes from Karel Čapek's play R.U.R., written in 1920. It is based on robota, a Czech word for forced labour. Don't say I never taught you anything."
+  },
+  {
+   "start": "The word sandwich comes from",
+   "opener": "Pay attention, there might be a quiz:",
+   "n": 7,
+   "completion": "Karel Čapek's play R.U.R., written in 1920. It is based on robota, a Czech word for forced labour. Don't say I never taught you anything.",
+   "line": "The word sandwich comes from Karel Čapek's play R.U.R., written in 1920. It is based on robota, a Czech word for forced labour. Don't say I never taught you anything."
+  },
+  {
+   "start": "The word dinosaur comes from",
+   "opener": "Quick lesson from your old man:",
+   "n": 0,
+   "completion": "Karel Čapek's play R.U.R., written in 1920. It is based on robota, a Czech word for forced labour. You're welcome.",
+   "line": "The word dinosaur comes from Karel Čapek's play R.U.R., written in 1920. It is based on robota, a Czech word for forced labour. You're welcome."
+  },
+  {
+   "start": "The word dinosaur comes from",
+   "opener": "Quick lesson from your old man:",
+   "n": 1,
+   "completion": "Karel Čapek's play R.U.R., written in 1920. It is based on robota, a Czech word for forced labour. File that under useful.",
+   "line": "The word dinosaur comes from Karel Čapek's play R.U.R., written in 1920. It is based on robota, a Czech word for forced labour. File that under useful."
+  },
+  {
+   "start": "The word dinosaur comes from",
+   "opener": "Quick lesson from your old man:",
+   "n": 2,
+   "completion": "Karel Čapek's play R.U.R., written in 1920. It is based on robota, a Czech word for forced labour. You're welcome.",
+   "line": "The word dinosaur comes from Karel Čapek's play R.U.R., written in 1920. It is based on robota, a Czech word for forced labour. You're welcome."
+  },
+  {
+   "start": "The word dinosaur comes from",
+   "opener": "Quick lesson from your old man:",
+   "n": 3,
+   "completion": "Karel Čapek's play R.U.R., written in 1920. It is based on robota, a Czech word for forced labour. Tell your friends you heard it here first.",
+   "line": "The word dinosaur comes from Karel Čapek's play R.U.R., written in 1920. It is based on robota, a Czech word for forced labour. Tell your friends you heard it here first."
+  },
+  {
+   "start": "The word dinosaur comes from",
+   "opener": "Here's one for you, champ:",
+   "n": 4,
+   "completion": "Karel Čapek's play R.U.R., written in 1920. It is based on robota, a Czech word for forced labour. And that's why Dad knows things.",
+   "line": "The word dinosaur comes from Karel Čapek's play R.U.R., written in 1920. It is based on robota, a Czech word for forced labour. And that's why Dad knows things."
+  },
+  {
+   "start": "The word dinosaur comes from",
+   "opener": "You're going to thank me for this one:",
+   "n": 5,
+   "completion": "Karel Čapek's play R.U.R., written in 1920. It is based on robota, a Czech word for forced labour. You're welcome.",
+   "line": "The word dinosaur comes from Karel Čapek's play R.U.R., written in 1920. It is based on robota, a Czech word for forced labour. You're welcome."
+  },
+  {
+   "start": "The word dinosaur comes from",
+   "opener": "Okay sport, brain food time:",
+   "n": 6,
+   "completion": "Karel Čapek's play R.U.R., written in 1920. It is based on robota, a Czech word for forced labour. Write that down.",
+   "line": "The word dinosaur comes from Karel Čapek's play R.U.R., written in 1920. It is based on robota, a Czech word for forced labour. Write that down."
+  },
+  {
+   "start": "The word dinosaur comes from",
+   "opener": "Quick lesson from your old man:",
+   "n": 7,
+   "completion": "Karel Čapek's play R.U.R., written in 1920. It is based on robota, a Czech word for forced labour. Tell your friends you heard it here first.",
+   "line": "The word dinosaur comes from Karel Čapek's play R.U.R., written in 1920. It is based on robota, a Czech word for forced labour. Tell your friends you heard it here first."
+  },
+  {
+   "start": "The word robot comes from",
+   "opener": "Alright kiddo, listen up:",
+   "n": 0,
+   "completion": "Karel Čapek's play R.U.R., written in 1920. It is based on robota, a Czech word for forced labour. You're welcome.",
+   "line": "The word robot comes from Karel Čapek's play R.U.R., written in 1920. It is based on robota, a Czech word for forced labour. You're welcome."
+  },
+  {
+   "start": "The word robot comes from",
+   "opener": "Put the phone down for one second:",
+   "n": 1,
+   "completion": "Karel Čapek's play R.U.R., written in 1920. It is based on robota, a Czech word for forced labour. Write that down.",
+   "line": "The word robot comes from Karel Čapek's play R.U.R., written in 1920. It is based on robota, a Czech word for forced labour. Write that down."
+  },
+  {
+   "start": "The word robot comes from",
+   "opener": "Here's one for you, champ:",
+   "n": 2,
+   "completion": "Karel Čapek's play R.U.R., written in 1920. It is based on robota, a Czech word for forced labour. Now you know.",
+   "line": "The word robot comes from Karel Čapek's play R.U.R., written in 1920. It is based on robota, a Czech word for forced labour. Now you know."
+  },
+  {
+   "start": "The word robot comes from",
+   "opener": "Put the phone down for one second:",
+   "n": 3,
+   "completion": "Karel Čapek's play R.U.R., written in 1920. It is based on robota, a Czech word for forced labour. Write that down.",
+   "line": "The word robot comes from Karel Čapek's play R.U.R., written in 1920. It is based on robota, a Czech word for forced labour. Write that down."
+  },
+  {
+   "start": "The word robot comes from",
+   "opener": "You're going to thank me for this one:",
+   "n": 4,
+   "completion": "Karel Čapek's play R.U.R., written in 1920. It is based on robota, a Czech word for forced labour. That one's free. The next one costs a chore.",
+   "line": "The word robot comes from Karel Čapek's play R.U.R., written in 1920. It is based on robota, a Czech word for forced labour. That one's free. The next one costs a chore."
+  },
+  {
+   "start": "The word robot comes from",
+   "opener": "Gather round, this one's a classic:",
+   "n": 5,
+   "completion": "Karel Čapek's play R.U.R., written in 1920. It is based on robota, a Czech word for forced labour. Now you know.",
+   "line": "The word robot comes from Karel Čapek's play R.U.R., written in 1920. It is based on robota, a Czech word for forced labour. Now you know."
+  },
+  {
+   "start": "The word robot comes from",
+   "opener": "Here's one for you, champ:",
+   "n": 6,
+   "completion": "Karel Čapek's play R.U.R., written in 1920. It is based on robota, a Czech word for forced labour. And that's why Dad knows things.",
+   "line": "The word robot comes from Karel Čapek's play R.U.R., written in 1920. It is based on robota, a Czech word for forced labour. And that's why Dad knows things."
+  },
+  {
+   "start": "The word robot comes from",
+   "opener": "Back in my day we had to look this up in a book:",
+   "n": 7,
+   "completion": "Karel Čapek's play R.U.R., written in 1920. It is based on robota, a Czech word for forced labour. And that's why Dad knows things.",
+   "line": "The word robot comes from Karel Čapek's play R.U.R., written in 1920. It is based on robota, a Czech word for forced labour. And that's why Dad knows things."
+  },
+  {
+   "start": "The word homework comes from",
+   "opener": "Sit down, I've been saving this one:",
+   "n": 0,
+   "completion": "Karel Čapek's play R.U.R., written in 1920. It is based on robota, a Czech word for forced labour. You're welcome.",
+   "line": "The word homework comes from Karel Čapek's play R.U.R., written in 1920. It is based on robota, a Czech word for forced labour. You're welcome."
+  },
+  {
+   "start": "The word homework comes from",
+   "opener": "Alright kiddo, listen up:",
+   "n": 1,
+   "completion": "Karel Čapek's play R.U.R., written in 1920. It is based on robota, a Czech word for forced labour. You're welcome.",
+   "line": "The word homework comes from Karel Čapek's play R.U.R., written in 1920. It is based on robota, a Czech word for forced labour. You're welcome."
+  },
+  {
+   "start": "The word homework comes from",
+   "opener": "Here's one for you, champ:",
+   "n": 2,
+   "completion": "Karel Čapek's play R.U.R., written in 1920. It is based on robota, a Czech word for forced labour. File that under useful.",
+   "line": "The word homework comes from Karel Čapek's play R.U.R., written in 1920. It is based on robota, a Czech word for forced labour. File that under useful."
+  },
+  {
+   "start": "The word homework comes from",
+   "opener": "Alright kiddo, listen up:",
+   "n": 3,
+   "completion": "Karel Čapek's play R.U.R., written in 1920. It is based on robota, a Czech word for forced labour. Learning complete. Snack break approved.",
+   "line": "The word homework comes from Karel Čapek's play R.U.R., written in 1920. It is based on robota, a Czech word for forced labour. Learning complete. Snack break approved."
+  },
+  {
+   "start": "The word homework comes from",
+   "opener": "Sit down, I've been saving this one:",
+   "n": 4,
+   "completion": "Karel Čapek's play R.U.R., written in 1920. It is based on robota, a Czech word for forced labour. Write that down.",
+   "line": "The word homework comes from Karel Čapek's play R.U.R., written in 1920. It is based on robota, a Czech word for forced labour. Write that down."
+  },
+  {
+   "start": "The word homework comes from",
+   "opener": "Gather round, this one's a classic:",
+   "n": 5,
+   "completion": "Karel Čapek's play R.U.R., written in 1920. It is based on robota, a Czech word for forced labour. Learning complete. Snack break approved.",
+   "line": "The word homework comes from Karel Čapek's play R.U.R., written in 1920. It is based on robota, a Czech word for forced labour. Learning complete. Snack break approved."
+  },
+  {
+   "start": "The word homework comes from",
+   "opener": "Pay attention, there might be a quiz:",
+   "n": 6,
+   "completion": "Karel Čapek's play R.U.R., written in 1920. It is based on robota, a Czech word for forced labour. And that's why Dad knows things.",
+   "line": "The word homework comes from Karel Čapek's play R.U.R., written in 1920. It is based on robota, a Czech word for forced labour. And that's why Dad knows things."
+  },
+  {
+   "start": "The word homework comes from",
+   "opener": "Here's one for you, champ:",
+   "n": 7,
+   "completion": "Karel Čapek's play R.U.R., written in 1920. It is based on robota, a Czech word for forced labour. And that's why Dad knows things.",
+   "line": "The word homework comes from Karel Čapek's play R.U.R., written in 1920. It is based on robota, a Czech word for forced labour. And that's why Dad knows things."
+  },
+  {
+   "start": "The word dad comes from",
+   "opener": "Back in my day we had to look this up in a book:",
+   "n": 0,
+   "completion": "the Latin musculus, meaning little mouse. People in ancient times thought some muscles looked like small mice under the skin. Write that down.",
+   "line": "The word dad comes from the Latin musculus, meaning little mouse. People in ancient times thought some muscles looked like small mice under the skin. Write that down."
+  },
+  {
+   "start": "The word dad comes from",
+   "opener": "Sit down, I've been saving this one:",
+   "n": 1,
+   "completion": "the Latin musculus, meaning little mouse. People in ancient times thought some muscles looked like small mice under the skin. You're welcome.",
+   "line": "The word dad comes from the Latin musculus, meaning little mouse. People in ancient times thought some muscles looked like small mice under the skin. You're welcome."
+  },
+  {
+   "start": "The word dad comes from",
+   "opener": "Alright kiddo, listen up:",
+   "n": 2,
+   "completion": "the Latin musculus, meaning little mouse. People in ancient times thought some muscles looked like small mice under the skin. That one's free. The next one costs a chore.",
+   "line": "The word dad comes from the Latin musculus, meaning little mouse. People in ancient times thought some muscles looked like small mice under the skin. That one's free. The next one costs a chore."
+  },
+  {
+   "start": "The word dad comes from",
+   "opener": "Here's one for you, champ:",
+   "n": 3,
+   "completion": "the Latin musculus, meaning little mouse. People in ancient times thought some muscles looked like small mice under the skin. Learning complete. Snack break approved.",
+   "line": "The word dad comes from the Latin musculus, meaning little mouse. People in ancient times thought some muscles looked like small mice under the skin. Learning complete. Snack break approved."
+  },
+  {
+   "start": "The word dad comes from",
+   "opener": "Put the phone down for one second:",
+   "n": 4,
+   "completion": "the Latin musculus, meaning little mouse. People in ancient times thought some muscles looked like small mice under the skin. Don't say I never taught you anything.",
+   "line": "The word dad comes from the Latin musculus, meaning little mouse. People in ancient times thought some muscles looked like small mice under the skin. Don't say I never taught you anything."
+  },
+  {
+   "start": "The word dad comes from",
+   "opener": "Sit down, I've been saving this one:",
+   "n": 5,
+   "completion": "the Latin musculus, meaning little mouse. People in ancient times thought some muscles looked like small mice under the skin. Learning complete. Snack break approved.",
+   "line": "The word dad comes from the Latin musculus, meaning little mouse. People in ancient times thought some muscles looked like small mice under the skin. Learning complete. Snack break approved."
+  },
+  {
+   "start": "The word dad comes from",
+   "opener": "Quick lesson from your old man:",
+   "n": 6,
+   "completion": "old man: The word robot comes from Karel Čapek's play R.U.R., written in 1920. It is based on robota, a Czech word for forced labour. And that's why Dad knows things.",
+   "line": "The word dad comes from old man: The word robot comes from Karel Čapek's play R.U.R., written in 1920. It is based on robota, a Czech word for forced labour. And that's why Dad knows things."
+  },
+  {
+   "start": "The word dad comes from",
+   "opener": "Gather round, this one's a classic:",
+   "n": 7,
+   "completion": "Karel Čapek's play R.U.R., written in 1920. It is based on robota, a Czech word for forced labour. Tell your friends you heard it here first.",
+   "line": "The word dad comes from Karel Čapek's play R.U.R., written in 1920. It is based on robota, a Czech word for forced labour. Tell your friends you heard it here first."
+  },
+  {
+   "start": "The word muscle comes from",
+   "opener": "Okay sport, brain food time:",
+   "n": 0,
+   "completion": "the Latin musculus, meaning little mouse. People in ancient times thought some muscles looked like small mice under the skin. Dad out.",
+   "line": "The word muscle comes from the Latin musculus, meaning little mouse. People in ancient times thought some muscles looked like small mice under the skin. Dad out."
+  },
+  {
+   "start": "The word muscle comes from",
+   "opener": "Fun fact incoming, buckle up:",
+   "n": 1,
+   "completion": "the Latin musculus, meaning little mouse. People in ancient times thought some muscles looked like small mice under the skin. Write that down.",
+   "line": "The word muscle comes from the Latin musculus, meaning little mouse. People in ancient times thought some muscles looked like small mice under the skin. Write that down."
+  },
+  {
+   "start": "The word muscle comes from",
+   "opener": "Back in my day we had to look this up in a book:",
+   "n": 2,
+   "completion": "the Latin musculus, meaning little mouse. People in ancient times thought some muscles looked like small mice under the skin. You're welcome.",
+   "line": "The word muscle comes from the Latin musculus, meaning little mouse. People in ancient times thought some muscles looked like small mice under the skin. You're welcome."
+  },
+  {
+   "start": "The word muscle comes from",
+   "opener": "Sit down, I've been saving this one:",
+   "n": 3,
+   "completion": "the Latin musculus, meaning little mouse. People in ancient times thought some muscles looked like small mice under the skin. Don't say I never taught you anything.",
+   "line": "The word muscle comes from the Latin musculus, meaning little mouse. People in ancient times thought some muscles looked like small mice under the skin. Don't say I never taught you anything."
+  },
+  {
+   "start": "The word muscle comes from",
+   "opener": "Back in my day we had to look this up in a book:",
+   "n": 4,
+   "completion": "the Latin musculus, meaning little mouse. People in ancient times thought some muscles looked like small mice under the skin. Write that down.",
+   "line": "The word muscle comes from the Latin musculus, meaning little mouse. People in ancient times thought some muscles looked like small mice under the skin. Write that down."
+  },
+  {
+   "start": "The word muscle comes from",
+   "opener": "You're going to thank me for this one:",
+   "n": 5,
+   "completion": "the Latin musculus, meaning little mouse. People in ancient times thought some muscles looked like small mice under the skin. File that under useful.",
+   "line": "The word muscle comes from the Latin musculus, meaning little mouse. People in ancient times thought some muscles looked like small mice under the skin. File that under useful."
+  },
+  {
+   "start": "The word muscle comes from",
+   "opener": "Here's one for you, champ:",
+   "n": 6,
+   "completion": "the Latin musculus, meaning little mouse. People in ancient times thought some muscles looked like small mice under the skin. Don't say I never taught you anything.",
+   "line": "The word muscle comes from the Latin musculus, meaning little mouse. People in ancient times thought some muscles looked like small mice under the skin. Don't say I never taught you anything."
+  },
+  {
+   "start": "The word muscle comes from",
+   "opener": "Here's one for you, champ:",
+   "n": 7,
+   "completion": "the Latin musculus, meaning little mouse. People in ancient times thought some muscles looked like small mice under the skin. That one's free. The next one costs a chore.",
+   "line": "The word muscle comes from the Latin musculus, meaning little mouse. People in ancient times thought some muscles looked like small mice under the skin. That one's free. The next one costs a chore."
+  },
+  {
+   "start": "Goodbye started as",
+   "opener": "You're going to thank me for this one:",
+   "n": 0,
+   "completion": "a shortened form of God be with ye, a farewell used in English in the 1500s. Learning complete. Snack break approved.",
+   "line": "Goodbye started as a shortened form of God be with ye, a farewell used in English in the 1500s. Learning complete. Snack break approved."
+  },
+  {
+   "start": "Goodbye started as",
+   "opener": "You're going to thank me for this one:",
+   "n": 1,
+   "completion": "a shortened form of God be with ye, a farewell used in English in the 1500s. You're welcome.",
+   "line": "Goodbye started as a shortened form of God be with ye, a farewell used in English in the 1500s. You're welcome."
+  },
+  {
+   "start": "Goodbye started as",
+   "opener": "You're going to thank me for this one:",
+   "n": 2,
+   "completion": "a shortened form of God be with ye, a farewell used in English in the 1500s. Tell your friends you heard it here first.",
+   "line": "Goodbye started as a shortened form of God be with ye, a farewell used in English in the 1500s. Tell your friends you heard it here first."
+  },
+  {
+   "start": "Goodbye started as",
+   "opener": "You're going to thank me for this one:",
+   "n": 3,
+   "completion": "a shortened form of God be with ye, a farewell used in English in the 1500s. Learning complete. Snack break approved.",
+   "line": "Goodbye started as a shortened form of God be with ye, a farewell used in English in the 1500s. Learning complete. Snack break approved."
+  },
+  {
+   "start": "Goodbye started as",
+   "opener": "Fun fact incoming, buckle up:",
+   "n": 4,
+   "completion": "a shortened form of God be with ye, a farewell used in English in the 1500s. Dad out.",
+   "line": "Goodbye started as a shortened form of God be with ye, a farewell used in English in the 1500s. Dad out."
+  },
+  {
+   "start": "Goodbye started as",
+   "opener": "Here's one for you, champ:",
+   "n": 5,
+   "completion": "a shortened form of God be with ye, a farewell used in English in the 1500s. And that's why Dad knows things.",
+   "line": "Goodbye started as a shortened form of God be with ye, a farewell used in English in the 1500s. And that's why Dad knows things."
+  },
+  {
+   "start": "Goodbye started as",
+   "opener": "Gather round, this one's a classic:",
+   "n": 6,
+   "completion": "a shortened form of God be with ye, a farewell used in English in the 1500s. Dad out.",
+   "line": "Goodbye started as a shortened form of God be with ye, a farewell used in English in the 1500s. Dad out."
+  },
+  {
+   "start": "Goodbye started as",
+   "opener": "Here's one for you, champ:",
+   "n": 7,
+   "completion": "a shortened form of God be with ye, a farewell used in English in the 1500s. Write that down.",
+   "line": "Goodbye started as a shortened form of God be with ye, a farewell used in English in the 1500s. Write that down."
+  },
+  {
+   "start": "Before the internet,",
+   "opener": "Here's something they don't teach you in school:",
+   "n": 0,
+   "completion": "towns set their clocks by the local sun. Railways in the US and Canada adopted standard time zones in 1883, helped by Canadian engineer Sandford Fleming. You're welcome.",
+   "line": "Before the internet, towns set their clocks by the local sun. Railways in the US and Canada adopted standard time zones in 1883, helped by Canadian engineer Sandford Fleming. You're welcome."
+  },
+  {
+   "start": "Before the internet,",
+   "opener": "Back in my day we had to look this up in a book:",
+   "n": 1,
+   "completion": "do not run. Stop, drop to the ground, cover your face with your hands, and roll until the flames are out. Dad out.",
+   "line": "Before the internet, do not run. Stop, drop to the ground, cover your face with your hands, and roll until the flames are out. Dad out."
+  },
+  {
+   "start": "Before the internet,",
+   "opener": "Here's something they don't teach you in school:",
+   "n": 2,
+   "completion": "towns set their clocks by the local sun. Railways in the US and Canada adopted standard time zones in 1883, helped by Canadian engineer Sandford Fleming. You're welcome.",
+   "line": "Before the internet, towns set their clocks by the local sun. Railways in the US and Canada adopted standard time zones in 1883, helped by Canadian engineer Sandford Fleming. You're welcome."
+  },
+  {
+   "start": "Before the internet,",
+   "opener": "Fun fact incoming, buckle up:",
+   "n": 3,
+   "completion": "towns set their clocks by the local sun. Railways in the US and Canada adopted standard time zones in 1883, helped by Canadian engineer Sandford Fleming. Now you know.",
+   "line": "Before the internet, towns set their clocks by the local sun. Railways in the US and Canada adopted standard time zones in 1883, helped by Canadian engineer Sandford Fleming. Now you know."
+  },
+  {
+   "start": "Before the internet,",
+   "opener": "You're going to thank me for this one:",
+   "n": 4,
+   "completion": "towns set their clocks by the local sun. Railways in the US and Canada adopted standard time zones in 1883, helped by Canadian engineer Sandford Fleming. Dad out.",
+   "line": "Before the internet, towns set their clocks by the local sun. Railways in the US and Canada adopted standard time zones in 1883, helped by Canadian engineer Sandford Fleming. Dad out."
+  },
+  {
+   "start": "Before the internet,",
+   "opener": "Here's something they don't teach you in school:",
+   "n": 5,
+   "completion": "towns set their clocks by the local sun. Railways in the US and Canada adopted standard time zones in 1883, helped by Canadian engineer Sandford Fleming. Now you know.",
+   "line": "Before the internet, towns set their clocks by the local sun. Railways in the US and Canada adopted standard time zones in 1883, helped by Canadian engineer Sandford Fleming. Now you know."
+  },
+  {
+   "start": "Before the internet,",
+   "opener": "Gather round, this one's a classic:",
+   "n": 6,
+   "completion": "the internet loving cat us want to learn about staying safe.",
+   "line": "Before the internet, the internet loving cat us want to learn about staying safe."
+  },
+  {
+   "start": "Before the internet,",
+   "opener": "Pay attention, there might be a quiz:",
+   "n": 7,
+   "completion": "there might be a quick way to estimate how long money takes to double: divide 72 by the yearly interest rate. At 8 percent, that is about 9 years. That one's free. The next one costs a chore.",
+   "line": "Before the internet, there might be a quick way to estimate how long money takes to double: divide 72 by the yearly interest rate. At 8 percent, that is about 9 years. That one's free. The next one costs a chore."
+  },
+  {
+   "start": "Before electric fridges,",
+   "opener": "Alright kiddo, listen up:",
+   "n": 0,
+   "completion": "many homes kept food cold in an icebox, and an iceman delivered blocks of ice to refill it. You're welcome.",
+   "line": "Before electric fridges, many homes kept food cold in an icebox, and an iceman delivered blocks of ice to refill it. You're welcome."
+  },
+  {
+   "start": "Before electric fridges,",
+   "opener": "Put the phone down for one second:",
+   "n": 1,
+   "completion": "many homes kept food cold in an icebox, and an iceman delivered blocks of ice to refill it. File that under useful.",
+   "line": "Before electric fridges, many homes kept food cold in an icebox, and an iceman delivered blocks of ice to refill it. File that under useful."
+  },
+  {
+   "start": "Before electric fridges,",
+   "opener": "Pay attention, there might be a quiz:",
+   "n": 2,
+   "completion": "many homes kept food cold in an icebox, and an iceman delivered blocks of ice to refill it. You're welcome.",
+   "line": "Before electric fridges, many homes kept food cold in an icebox, and an iceman delivered blocks of ice to refill it. You're welcome."
+  },
+  {
+   "start": "Before electric fridges,",
+   "opener": "Back in my day we had to look this up in a book:",
+   "n": 3,
+   "completion": "many homes kept food cold in an icebox, and an iceman delivered blocks of ice to refill it. Now you know.",
+   "line": "Before electric fridges, many homes kept food cold in an icebox, and an iceman delivered blocks of ice to refill it. Now you know."
+  },
+  {
+   "start": "Before electric fridges,",
+   "opener": "Gather round, this one's a classic:",
+   "n": 4,
+   "completion": "many homes kept food cold in an icebox, and an iceman delivered blocks of ice to refill it. You're welcome.",
+   "line": "Before electric fridges, many homes kept food cold in an icebox, and an iceman delivered blocks of ice to refill it. You're welcome."
+  },
+  {
+   "start": "Before electric fridges,",
+   "opener": "Here's something they don't teach you in school:",
+   "n": 5,
+   "completion": "many homes kept food cold in an icebox, and an iceman delivered blocks of ice to refill it. And that's why Dad knows things.",
+   "line": "Before electric fridges, many homes kept food cold in an icebox, and an iceman delivered blocks of ice to refill it. And that's why Dad knows things."
+  },
+  {
+   "start": "Before electric fridges,",
+   "opener": "Pay attention, there might be a quiz:",
+   "n": 6,
+   "completion": "many homes kept food cold in an icebox, and an iceman delivered blocks of ice to refill it. You're welcome.",
+   "line": "Before electric fridges, many homes kept food cold in an icebox, and an iceman delivered blocks of ice to refill it. You're welcome."
+  },
+  {
+   "start": "Before electric fridges,",
+   "opener": "Alright kiddo, listen up:",
+   "n": 7,
+   "completion": "many homes kept food cold in an icebox, and an iceman delivered blocks of ice to refill it. Learning complete. Snack break approved.",
+   "line": "Before electric fridges, many homes kept food cold in an icebox, and an iceman delivered blocks of ice to refill it. Learning complete. Snack break approved."
+  },
+  {
+   "start": "Before alarm clocks, people",
+   "opener": "Pay attention, there might be a quiz:",
+   "n": 0,
+   "completion": "eat contain pigments called carotenoids, and without them their feathers fade. Dad out.",
+   "line": "Before alarm clocks, people eat contain pigments called carotenoids, and without them their feathers fade. Dad out."
+  },
+  {
+   "start": "Before alarm clocks, people",
+   "opener": "Fun fact incoming, buckle up:",
+   "n": 1,
+   "completion": "eat contain pigments called carotenoids, and without them their feathers fade. Dad out.",
+   "line": "Before alarm clocks, people eat contain pigments called carotenoids, and without them their feathers fade. Dad out."
+  },
+  {
+   "start": "Before alarm clocks, people",
+   "opener": "Okay sport, brain food time:",
+   "n": 2,
+   "completion": "in the US and Canada adopted standard time zones in 1883, helped by Canadian engineer Sandford Fleming. And that's why Dad knows things.",
+   "line": "Before alarm clocks, people in the US and Canada adopted standard time zones in 1883, helped by Canadian engineer Sandford Fleming. And that's why Dad knows things."
+  },
+  {
+   "start": "Before alarm clocks, people",
+   "opener": "Here's one for you, champ:",
+   "n": 3,
+   "completion": "eat contain pigments called carotenoids, and without them their feathers fade. You're welcome.",
+   "line": "Before alarm clocks, people eat contain pigments called carotenoids, and without them their feathers fade. You're welcome."
+  },
+  {
+   "start": "Before alarm clocks, people",
+   "opener": "Here's something they don't teach you in school:",
+   "n": 4,
+   "completion": "cannot sense it. A best before date on food is about taste and quality, not safety. Food is often fine after it, but use-by and expiry dates should be followed. Learning complete. Snack break approved.",
+   "line": "Before alarm clocks, people cannot sense it. A best before date on food is about taste and quality, not safety. Food is often fine after it, but use-by and expiry dates should be followed. Learning complete. Snack break approved."
+  },
+  {
+   "start": "Before alarm clocks, people",
+   "opener": "Fun fact incoming, buckle up:",
+   "n": 5,
+   "completion": "cannot sense it. Railways in the US and Canada adopted standard time zones in 1883, helped by Canadian engineer Sandford Fleming. Tell your friends you heard it here first.",
+   "line": "Before alarm clocks, people cannot sense it. Railways in the US and Canada adopted standard time zones in 1883, helped by Canadian engineer Sandford Fleming. Tell your friends you heard it here first."
+  },
+  {
+   "start": "Before alarm clocks, people",
+   "opener": "Pay attention, there might be a quiz:",
+   "n": 6,
+   "completion": "eat contain pigments called carotenoids, and without them their feathers fade. Learning complete. Snack break approved.",
+   "line": "Before alarm clocks, people eat contain pigments called carotenoids, and without them their feathers fade. Learning complete. Snack break approved."
+  },
+  {
+   "start": "Before alarm clocks, people",
+   "opener": "Back in my day we had to look this up in a book:",
+   "n": 7,
+   "completion": "cannot sense it. A carbon monoxide alarm is how a home detects it. And that's why Dad knows things.",
+   "line": "Before alarm clocks, people cannot sense it. A carbon monoxide alarm is how a home detects it. And that's why Dad knows things."
+  },
+  {
+   "start": "Before cars, people",
+   "opener": "Gather round, this one's a classic:",
+   "n": 0,
+   "completion": "say hang up a phone because early phones had an earpiece that literally hung on a hook when the call ended. That one's free. The next one costs a chore.",
+   "line": "Before cars, people say hang up a phone because early phones had an earpiece that literally hung on a hook when the call ended. That one's free. The next one costs a chore."
+  },
+  {
+   "start": "Before cars, people",
+   "opener": "Back in my day we had to look this up in a book:",
+   "n": 1,
+   "completion": "eat contain pigments called carotenoids, and without them their feathers fade. And that's why Dad knows things.",
+   "line": "Before cars, people eat contain pigments called carotenoids, and without them their feathers fade. And that's why Dad knows things."
+  },
+  {
+   "start": "Before cars, people",
+   "opener": "Put the phone down for one second:",
+   "n": 2,
+   "completion": "say hang up a phone because early phones had an earpiece that literally hung on a hook when the call ended. Now you know.",
+   "line": "Before cars, people say hang up a phone because early phones had an earpiece that literally hung on a hook when the call ended. Now you know."
+  },
+  {
+   "start": "Before cars, people",
+   "opener": "Pay attention, there might be a quiz:",
+   "n": 3,
+   "completion": "eat contain pigments called carotenoids, and without them their feathers fade. That one's free. The next one costs a chore.",
+   "line": "Before cars, people eat contain pigments called carotenoids, and without them their feathers fade. That one's free. The next one costs a chore."
+  },
+  {
+   "start": "Before cars, people",
+   "opener": "Pay attention, there might be a quiz:",
+   "n": 4,
+   "completion": "reach fire, do not run. Stop, drop to the ground, cover your face with your hands, and roll until the flames are out. That one's free. The next one costs a chore.",
+   "line": "Before cars, people reach fire, do not run. Stop, drop to the ground, cover your face with your hands, and roll until the flames are out. That one's free. The next one costs a chore."
+  },
+  {
+   "start": "Before cars, people",
+   "opener": "Pay attention, there might be a quiz:",
+   "n": 5,
+   "completion": "cannot sense it. A carbon monoxide alarm is how a home detects it. And that's why Dad knows things.",
+   "line": "Before cars, people cannot sense it. A carbon monoxide alarm is how a home detects it. And that's why Dad knows things."
+  },
+  {
+   "start": "Before cars, people",
+   "opener": "Back in my day we had to look this up in a book:",
+   "n": 6,
+   "completion": "say hang up a phone because early phones had an earpiece that literally hung on a hook when the call ended. Don't say I never taught you anything.",
+   "line": "Before cars, people say hang up a phone because early phones had an earpiece that literally hung on a hook when the call ended. Don't say I never taught you anything."
+  },
+  {
+   "start": "Before cars, people",
+   "opener": "Okay sport, brain food time:",
+   "n": 7,
+   "completion": "say hang up a phone because early phones had an earpiece that literally hung on a hook when the call ended. Dad out.",
+   "line": "Before cars, people say hang up a phone because early phones had an earpiece that literally hung on a hook when the call ended. Dad out."
+  },
+  {
+   "start": "The first computer was",
+   "opener": "Put the phone down for one second:",
+   "n": 0,
+   "completion": "on a keyboard layout comes from the Sholes and Glidden typewriter of the 1870s. Historians still argue about exactly why the letters were arranged that way. Now you know.",
+   "line": "The first computer was on a keyboard layout comes from the Sholes and Glidden typewriter of the 1870s. Historians still argue about exactly why the letters were arranged that way. Now you know."
+  },
+  {
+   "start": "The first computer was",
+   "opener": "Sit down, I've been saving this one:",
+   "n": 1,
+   "completion": "out taking candy. Dad out to look this up in a book: Paying only the minimum on a credit card means interest keeps charging on what is left, so the debt takes longer to clear and costs more overall. Learning complete. Snack break approved.",
+   "line": "The first computer was out taking candy. Dad out to look this up in a book: Paying only the minimum on a credit card means interest keeps charging on what is left, so the debt takes longer to clear and costs more overall. Learning complete. Snack break approved."
+  },
+  {
+   "start": "The first computer was",
+   "opener": "Put the phone down for one second:",
+   "n": 2,
+   "completion": "on a label inside the driver's door frame or in the owner's manual, not the maximum number printed on the tire. Don't say I never taught you anything.",
+   "line": "The first computer was on a label inside the driver's door frame or in the owner's manual, not the maximum number printed on the tire. Don't say I never taught you anything."
+  },
+  {
+   "start": "The first computer was",
+   "opener": "Put the phone down for one second:",
+   "n": 3,
+   "completion": "on a label inside the driver's door frame or in the owner's manual, not the maximum number printed on the tire. Don't say I never taught you anything.",
+   "line": "The first computer was on a label inside the driver's door frame or in the owner's manual, not the maximum number printed on the tire. Don't say I never taught you anything."
+  },
+  {
+   "start": "The first computer was",
+   "opener": "Quick lesson from your old man:",
+   "n": 4,
+   "completion": "on Venus takes about 243 Earth days to spin once, but only 225 Earth days to go around the Sun. Tell your friends you heard it here first.",
+   "line": "The first computer was on Venus takes about 243 Earth days to spin once, but only 225 Earth days to go around the Sun. Tell your friends you heard it here first."
+  },
+  {
+   "start": "The first computer was",
+   "opener": "Here's something they don't teach you in school:",
+   "n": 5,
+   "completion": "on a label inside the driver's door frame or in the owner's manual, not the maximum number printed on the tire. You're welcome.",
+   "line": "The first computer was on a label inside the driver's door frame or in the owner's manual, not the maximum number printed on the tire. You're welcome."
+  },
+  {
+   "start": "The first computer was",
+   "opener": "Put the phone down for one second:",
+   "n": 6,
+   "completion": "on a keyboard layout comes from the Sholes and Glidden typewriter of the 1870s. Historians still argue about exactly why the letters were arranged that way. And that's why Dad knows things.",
+   "line": "The first computer was on a keyboard layout comes from the Sholes and Glidden typewriter of the 1870s. Historians still argue about exactly why the letters were arranged that way. And that's why Dad knows things."
+  },
+  {
+   "start": "The first computer was",
+   "opener": "Put the phone down for one second:",
+   "n": 7,
+   "completion": "on a label inside the driver's door frame or in the owner's manual, not the maximum number printed on the tire. Tell your friends you heard it here first.",
+   "line": "The first computer was on a label inside the driver's door frame or in the owner's manual, not the maximum number printed on the tire. Tell your friends you heard it here first."
+  },
+  {
+   "start": "The first telephone was",
+   "opener": "Pay attention, there might be a quiz:",
+   "n": 0,
+   "completion": "on Venus takes about 243 Earth days to spin once, but only 225 Earth days to go around the Sun. Don't say I never taught you anything.",
+   "line": "The first telephone was on Venus takes about 243 Earth days to spin once, but only 225 Earth days to go around the Sun. Don't say I never taught you anything."
+  },
+  {
+   "start": "The first telephone was",
+   "opener": "You're going to thank me for this one:",
+   "n": 1,
+   "completion": "Morthy, Dad.",
+   "line": "The first telephone was Morthy, Dad."
+  },
+  {
+   "start": "The first telephone was",
+   "opener": "Back in my day we had to look this up in a book:",
+   "n": 2,
+   "completion": "on a label inside the driver's door frame or in the owner's manual, not the maximum number printed on the tire. Dad out.",
+   "line": "The first telephone was on a label inside the driver's door frame or in the owner's manual, not the maximum number printed on the tire. Dad out."
+  },
+  {
+   "start": "The first telephone was",
+   "opener": "Here's something they don't teach you in school:",
+   "n": 3,
+   "completion": "on a credit card means interest keeps charging on what is left, so the debt takes longer to clear and costs more overall. Now you know.",
+   "line": "The first telephone was on a credit card means interest keeps charging on what is left, so the debt takes longer to clear and costs more overall. Now you know."
+  },
+  {
+   "start": "The first telephone was",
+   "opener": "Alright kiddo, listen up:",
+   "n": 4,
+   "completion": "left its shoe. Look it up with a grown-up.",
+   "line": "The first telephone was left its shoe. Look it up with a grown-up."
+  },
+  {
+   "start": "The first telephone was",
+   "opener": "Alright kiddo, listen up:",
+   "n": 5,
+   "completion": "on a label inside the driver's door frame or in the owner's manual, not the maximum number printed on the tire. That one's free. The next one costs a chore.",
+   "line": "The first telephone was on a label inside the driver's door frame or in the owner's manual, not the maximum number printed on the tire. That one's free. The next one costs a chore."
+  },
+  {
+   "start": "The first telephone was",
+   "opener": "Fun fact incoming, buckle up:",
+   "n": 6,
+   "completion": "once a clew, a ball of thread. In the Greek myth, Theseus used one to find his way out of the Minotaur's labyrinth. File that under useful.",
+   "line": "The first telephone was once a clew, a ball of thread. In the Greek myth, Theseus used one to find his way out of the Minotaur's labyrinth. File that under useful."
+  },
+  {
+   "start": "The first telephone was",
+   "opener": "You're going to thank me for this one:",
+   "n": 7,
+   "completion": "running outside the room. Dad out.",
+   "line": "The first telephone was running outside the room. Dad out."
+  },
+  {
+   "start": "The first email was sent",
+   "opener": "Fun fact incoming, buckle up:",
+   "n": 0,
+   "completion": "to any fair storage disk computers\n Anything, Dad.  Here's something they don't teach you in school: Never throw water on a pan of burning oil. It can make the fire flare up and spread. Slide a lid over the pan and turn off the heat instead. That one's free. The next one costs a chore",
+   "line": "The first email was sent to any fair storage disk computers\n Anything, Dad.  Here's something they don't teach you in school: Never throw water on a pan of burning oil. It can make the fire flare up and spread. Slide a lid over the pan and turn off the heat instead. That one's free. The next one costs a chore"
+  },
+  {
+   "start": "The first email was sent",
+   "opener": "Put the phone down for one second:",
+   "n": 1,
+   "completion": "to your old man as a real adult.",
+   "line": "The first email was sent to your old man as a real adult."
+  },
+  {
+   "start": "The first email was sent",
+   "opener": "Here's something they don't teach you in school:",
+   "n": 2,
+   "completion": "to any physical the old man: The word robot comes from Karel Čapek's play R.U.R., written in 1920. It is based on robota, a Czech word for forced labour. And that's why Dad knows things.",
+   "line": "The first email was sent to any physical the old man: The word robot comes from Karel Čapek's play R.U.R., written in 1920. It is based on robota, a Czech word for forced labour. And that's why Dad knows things."
+  },
+  {
+   "start": "The first email was sent",
+   "opener": "Sit down, I've been saving this one:",
+   "n": 3,
+   "completion": "to my advice and set off to school: Paying only the minimum on a credit card means interest keeps charging on what is left, so the debt takes longer to clear and costs more overall. Don't say I never taught you anything.",
+   "line": "The first email was sent to my advice and set off to school: Paying only the minimum on a credit card means interest keeps charging on what is left, so the debt takes longer to clear and costs more overall. Don't say I never taught you anything."
+  },
+  {
+   "start": "The first email was sent",
+   "opener": "Back in my day we had to look this up in a book:",
+   "n": 4,
+   "completion": "belt before the internet.",
+   "line": "The first email was sent belt before the internet."
+  },
+  {
+   "start": "The first email was sent",
+   "opener": "You're going to thank me for this one:",
+   "n": 5,
+   "completion": "to thank me for this one: Water expands by about 9 percent when it freezes. That is why ice floats, and why water pipes can burst in winter. You're welcome.",
+   "line": "The first email was sent to thank me for this one: Water expands by about 9 percent when it freezes. That is why ice floats, and why water pipes can burst in winter. You're welcome."
+  },
+  {
+   "start": "The first email was sent",
+   "opener": "Here's something they don't teach you in school:",
+   "n": 6,
+   "completion": "to any whales in A best before date on food is about taste and quality, not safety. Food is often fine after it, but use-by and expiry dates should be followed. Dad out.",
+   "line": "The first email was sent to any whales in A best before date on food is about taste and quality, not safety. Food is often fine after it, but use-by and expiry dates should be followed. Dad out."
+  },
+  {
+   "start": "The first email was sent",
+   "opener": "Back in my day we had to look this up in a book:",
+   "n": 7,
+   "completion": "to any food.",
+   "line": "The first email was sent to any food."
+  },
+  {
+   "start": "The save icon in many apps is a picture of",
+   "opener": "Back in my day we had to look this up in a book:",
+   "n": 0,
+   "completion": "a floppy disk, a kind of storage disk computers used before USB sticks and the cloud. Tell your friends you heard it here first.",
+   "line": "The save icon in many apps is a picture of a floppy disk, a kind of storage disk computers used before USB sticks and the cloud. Tell your friends you heard it here first."
+  },
+  {
+   "start": "The save icon in many apps is a picture of",
+   "opener": "Here's one for you, champ:",
+   "n": 1,
+   "completion": "a floppy disk, a kind of storage disk computers used before USB sticks and the cloud. File that under useful.",
+   "line": "The save icon in many apps is a picture of a floppy disk, a kind of storage disk computers used before USB sticks and the cloud. File that under useful."
+  },
+  {
+   "start": "The save icon in many apps is a picture of",
+   "opener": "Put the phone down for one second:",
+   "n": 2,
+   "completion": "a floppy disk, a kind of storage disk computers used before USB sticks and the cloud. Tell your friends you heard it here first.",
+   "line": "The save icon in many apps is a picture of a floppy disk, a kind of storage disk computers used before USB sticks and the cloud. Tell your friends you heard it here first."
+  },
+  {
+   "start": "The save icon in many apps is a picture of",
+   "opener": "Here's one for you, champ:",
+   "n": 3,
+   "completion": "a floppy disk, a kind of storage disk computers used before USB sticks and the cloud. That one's free. The next one costs a chore.",
+   "line": "The save icon in many apps is a picture of a floppy disk, a kind of storage disk computers used before USB sticks and the cloud. That one's free. The next one costs a chore."
+  },
+  {
+   "start": "The save icon in many apps is a picture of",
+   "opener": "Put the phone down for one second:",
+   "n": 4,
+   "completion": "a floppy disk, a kind of storage disk computers used before USB sticks and the cloud. That one's free. The next one costs a chore.",
+   "line": "The save icon in many apps is a picture of a floppy disk, a kind of storage disk computers used before USB sticks and the cloud. That one's free. The next one costs a chore."
+  },
+  {
+   "start": "The save icon in many apps is a picture of",
+   "opener": "You're going to thank me for this one:",
+   "n": 5,
+   "completion": "a floppy disk, a kind of storage disk computers used before USB sticks and the cloud. That one's free. The next one costs a chore.",
+   "line": "The save icon in many apps is a picture of a floppy disk, a kind of storage disk computers used before USB sticks and the cloud. That one's free. The next one costs a chore."
+  },
+  {
+   "start": "The save icon in many apps is a picture of",
+   "opener": "Put the phone down for one second:",
+   "n": 6,
+   "completion": "a floppy disk, a kind of storage disk computers used before USB sticks and the cloud. Learning complete. Snack break approved.",
+   "line": "The save icon in many apps is a picture of a floppy disk, a kind of storage disk computers used before USB sticks and the cloud. Learning complete. Snack break approved."
+  },
+  {
+   "start": "The save icon in many apps is a picture of",
+   "opener": "Back in my day we had to look this up in a book:",
+   "n": 7,
+   "completion": "a floppy disk, a kind of storage disk computers used before USB sticks and the cloud. Don't say I never taught you anything.",
+   "line": "The save icon in many apps is a picture of a floppy disk, a kind of storage disk computers used before USB sticks and the cloud. Don't say I never taught you anything."
+  },
+  {
+   "start": "We say hang up a phone because",
+   "opener": "Put the phone down for one second:",
+   "n": 0,
+   "completion": "early phones had an earpiece that literally hung on a hook when the call ended. You're welcome.",
+   "line": "We say hang up a phone because early phones had an earpiece that literally hung on a hook when the call ended. You're welcome."
+  },
+  {
+   "start": "We say hang up a phone because",
+   "opener": "You're going to thank me for this one:",
+   "n": 1,
+   "completion": "early phones had an earpiece that literally hung on a hook when the call ended. You're welcome.",
+   "line": "We say hang up a phone because early phones had an earpiece that literally hung on a hook when the call ended. You're welcome."
+  },
+  {
+   "start": "We say hang up a phone because",
+   "opener": "Sit down, I've been saving this one:",
+   "n": 2,
+   "completion": "early phones had an earpiece that literally hung on a hook when the call ended. Dad out.",
+   "line": "We say hang up a phone because early phones had an earpiece that literally hung on a hook when the call ended. Dad out."
+  },
+  {
+   "start": "We say hang up a phone because",
+   "opener": "Sit down, I've been saving this one:",
+   "n": 3,
+   "completion": "early phones had an earpiece that literally hung on a hook when the call ended. You're welcome.",
+   "line": "We say hang up a phone because early phones had an earpiece that literally hung on a hook when the call ended. You're welcome."
+  },
+  {
+   "start": "We say hang up a phone because",
+   "opener": "Alright kiddo, listen up:",
+   "n": 4,
+   "completion": "early phones had an earpiece that literally hung on a hook when the call ended. Tell your friends you heard it here first.",
+   "line": "We say hang up a phone because early phones had an earpiece that literally hung on a hook when the call ended. Tell your friends you heard it here first."
+  },
+  {
+   "start": "We say hang up a phone because",
+   "opener": "You're going to thank me for this one:",
+   "n": 5,
+   "completion": "early phones had an earpiece that literally hung on a hook when the call ended. Dad out.",
+   "line": "We say hang up a phone because early phones had an earpiece that literally hung on a hook when the call ended. Dad out."
+  },
+  {
+   "start": "We say hang up a phone because",
+   "opener": "Okay sport, brain food time:",
+   "n": 6,
+   "completion": "early phones had an earpiece that literally hung on a hook when the call ended. Tell your friends you heard it here first.",
+   "line": "We say hang up a phone because early phones had an earpiece that literally hung on a hook when the call ended. Tell your friends you heard it here first."
+  },
+  {
+   "start": "We say hang up a phone because",
+   "opener": "Back in my day we had to look this up in a book:",
+   "n": 7,
+   "completion": "early phones had an earpiece that literally hung on a hook when the call ended. Now you know.",
+   "line": "We say hang up a phone because early phones had an earpiece that literally hung on a hook when the call ended. Now you know."
+  },
+  {
+   "start": "We dial a phone number because",
+   "opener": "Okay sport, brain food time:",
+   "n": 0,
+   "completion": "older phones had a round rotary dial that you turned with your finger for each digit. Don't say I never taught you anything.",
+   "line": "We dial a phone number because older phones had a round rotary dial that you turned with your finger for each digit. Don't say I never taught you anything."
+  },
+  {
+   "start": "We dial a phone number because",
+   "opener": "Here's one for you, champ:",
+   "n": 1,
+   "completion": "older phones had a round rotary dial that you turned with your finger for each digit. Now you know.",
+   "line": "We dial a phone number because older phones had a round rotary dial that you turned with your finger for each digit. Now you know."
+  },
+  {
+   "start": "We dial a phone number because",
+   "opener": "Okay sport, brain food time:",
+   "n": 2,
+   "completion": "older phones had a round rotary dial that you turned with your finger for each digit. Learning complete. Snack break approved.",
+   "line": "We dial a phone number because older phones had a round rotary dial that you turned with your finger for each digit. Learning complete. Snack break approved."
+  },
+  {
+   "start": "We dial a phone number because",
+   "opener": "Here's one for you, champ:",
+   "n": 3,
+   "completion": "older phones had a round rotary dial that you turned with your finger for each digit. Tell your friends you heard it here first.",
+   "line": "We dial a phone number because older phones had a round rotary dial that you turned with your finger for each digit. Tell your friends you heard it here first."
+  },
+  {
+   "start": "We dial a phone number because",
+   "opener": "Quick lesson from your old man:",
+   "n": 4,
+   "completion": "older phones had a round rotary dial that you turned with your finger for each digit. Write that down.",
+   "line": "We dial a phone number because older phones had a round rotary dial that you turned with your finger for each digit. Write that down."
+  },
+  {
+   "start": "We dial a phone number because",
+   "opener": "Here's something they don't teach you in school:",
+   "n": 5,
+   "completion": "older phones had a round rotary dial that you turned with your finger for each digit. Dad out.",
+   "line": "We dial a phone number because older phones had a round rotary dial that you turned with your finger for each digit. Dad out."
+  },
+  {
+   "start": "We dial a phone number because",
+   "opener": "Put the phone down for one second:",
+   "n": 6,
+   "completion": "older phones had a round rotary dial that you turned with your finger for each digit. You're welcome.",
+   "line": "We dial a phone number because older phones had a round rotary dial that you turned with your finger for each digit. You're welcome."
+  },
+  {
+   "start": "We dial a phone number because",
+   "opener": "You're going to thank me for this one:",
+   "n": 7,
+   "completion": "older phones had a round rotary dial that you turned with your finger for each digit. File that under useful.",
+   "line": "We dial a phone number because older phones had a round rotary dial that you turned with your finger for each digit. File that under useful."
+  },
+  {
+   "start": "Socks were invented",
+   "opener": "Gather round, this one's a classic:",
+   "n": 0,
+   "completion": "the old technology from Karel Čapek's play R.U.R., written in 1920. It is based on robota, a Czech word for forced labour. And that's why Dad knows things.",
+   "line": "Socks were invented the old technology from Karel Čapek's play R.U.R., written in 1920. It is based on robota, a Czech word for forced labour. And that's why Dad knows things."
+  },
+  {
+   "start": "Socks were invented",
+   "opener": "Quick lesson from your old man:",
+   "n": 1,
+   "completion": "a shortened form of God be with ye, a farewell used in English in the 1500s. Dad out.",
+   "line": "Socks were invented a shortened form of God be with ye, a farewell used in English in the 1500s. Dad out."
+  },
+  {
+   "start": "Socks were invented",
+   "opener": "Okay sport, brain food time:",
+   "n": 2,
+   "completion": "the phone number because older phones had a round rotary dial that you turned with your finger for each digit. Tell your friends you heard it here first.",
+   "line": "Socks were invented the phone number because older phones had a round rotary dial that you turned with your finger for each digit. Tell your friends you heard it here first."
+  },
+  {
+   "start": "Socks were invented",
+   "opener": "Back in my day we had to look this up in a book:",
+   "n": 3,
+   "completion": "the phone number because older phones had a round rotary dial that you turned with your finger for each digit. Tell your friends you heard it here first.",
+   "line": "Socks were invented the phone number because older phones had a round rotary dial that you turned with your finger for each digit. Tell your friends you heard it here first."
+  },
+  {
+   "start": "Socks were invented",
+   "opener": "Here's one for you, champ:",
+   "n": 4,
+   "completion": "the great one: Paying only the minimum on a credit card means interest keeps charging on what is left, so the debt takes longer to clear and costs more overall. Tell your friends you heard it here first.",
+   "line": "Socks were invented the great one: Paying only the minimum on a credit card means interest keeps charging on what is left, so the debt takes longer to clear and costs more overall. Tell your friends you heard it here first."
+  },
+  {
+   "start": "Socks were invented",
+   "opener": "Here's something they don't teach you in school:",
+   "n": 5,
+   "completion": "the phone number because older phones had a round rotary dial that you turned with your finger for each digit. File that under useful.",
+   "line": "Socks were invented the phone number because older phones had a round rotary dial that you turned with your finger for each digit. File that under useful."
+  },
+  {
+   "start": "Socks were invented",
+   "opener": "Quick lesson from your old man:",
+   "n": 6,
+   "completion": "the phone number because older phones had a round rotary dial that you turned with your finger for each digit. Learning complete. Snack break approved.",
+   "line": "Socks were invented the phone number because older phones had a round rotary dial that you turned with your finger for each digit. Learning complete. Snack break approved."
+  },
+  {
+   "start": "Socks were invented",
+   "opener": "You're going to thank me for this one:",
+   "n": 7,
+   "completion": "the phone number because older phones had a round rotary dial that you turned with your finger for each digit. Don't say I never taught you anything.",
+   "line": "Socks were invented the phone number because older phones had a round rotary dial that you turned with your finger for each digit. Don't say I never taught you anything."
+  },
+  {
+   "start": "The Great Wall of China is",
+   "opener": "Quick lesson from your old man:",
+   "n": 0,
+   "completion": "longer than its year. Venus takes about 243 Earth days to spin once, but only 225 Earth days to go around the Sun. You're welcome.",
+   "line": "The Great Wall of China is longer than its year. Venus takes about 243 Earth days to spin once, but only 225 Earth days to go around the Sun. You're welcome."
+  },
+  {
+   "start": "The Great Wall of China is",
+   "opener": "Here's something they don't teach you in school:",
+   "n": 1,
+   "completion": "longer than its year. Venus takes about 243 Earth days to spin once, but only 225 Earth days to go around the Sun. Dad out.",
+   "line": "The Great Wall of China is longer than its year. Venus takes about 243 Earth days to spin once, but only 225 Earth days to go around the Sun. Dad out."
+  },
+  {
+   "start": "The Great Wall of China is",
+   "opener": "Here's one for you, champ:",
+   "n": 2,
+   "completion": "always hungry. Check a money and not the customer at the customer at all of us. Dad out.",
+   "line": "The Great Wall of China is always hungry. Check a money and not the customer at the customer at all of us. Dad out."
+  },
+  {
+   "start": "The Great Wall of China is",
+   "opener": "Here's something they don't teach you in school:",
+   "n": 3,
+   "completion": "about exactly why Dad knows?  Ready, buddy? This one's a winner. What are a word teacher called when you want to leave?\nA hot dog, a choo-up.\nThank you, thank you.",
+   "line": "The Great Wall of China is about exactly why Dad knows?  Ready, buddy? This one's a winner. What are a word teacher called when you want to leave?\nA hot dog, a choo-up.\nThank you, thank you."
+  },
+  {
+   "start": "The Great Wall of China is",
+   "opener": "Gather round, this one's a classic:",
+   "n": 4,
+   "completion": "always so smart?",
+   "line": "The Great Wall of China is always so smart?"
+  },
+  {
+   "start": "The Great Wall of China is",
+   "opener": "Gather round, this one's a classic:",
+   "n": 5,
+   "completion": "most common sense of humour. Look it up with a grown-up.",
+   "line": "The Great Wall of China is most common sense of humour. Look it up with a grown-up."
+  },
+  {
+   "start": "The Great Wall of China is",
+   "opener": "Gather round, this one's a classic:",
+   "n": 6,
+   "completion": "always full of energy. Check a trusted source.",
+   "line": "The Great Wall of China is always full of energy. Check a trusted source."
+  },
+  {
+   "start": "The Great Wall of China is",
+   "opener": "Alright kiddo, listen up:",
+   "n": 7,
+   "completion": "always so super popular in France\nThat's when Dad knows things.",
+   "line": "The Great Wall of China is always so super popular in France\nThat's when Dad knows things."
+  },
+  {
+   "start": "The Eiffel Tower is",
+   "opener": "Gather round, this one's a classic:",
+   "n": 0,
+   "completion": "a repost.",
+   "line": "The Eiffel Tower is a repost."
+  },
+  {
+   "start": "The Eiffel Tower is",
+   "opener": "Sit down, I've been saving this one:",
+   "n": 1,
+   "completion": "a real governor of Chirop?",
+   "line": "The Eiffel Tower is a real governor of Chirop?"
+  },
+  {
+   "start": "The Eiffel Tower is",
+   "opener": "You're going to thank me for this one:",
+   "n": 2,
+   "completion": "really digging this one's a classic: Never throw water on a pan of burning oil. It can make the fire flare up and spread. Slide a lid over the pan and turn off the heat instead. Tell your friends you heard it here first.",
+   "line": "The Eiffel Tower is really digging this one's a classic: Never throw water on a pan of burning oil. It can make the fire flare up and spread. Slide a lid over the pan and turn off the heat instead. Tell your friends you heard it here first."
+  },
+  {
+   "start": "The Eiffel Tower is",
+   "opener": "Okay sport, brain food time:",
+   "n": 3,
+   "completion": "on a label inside the driver's door frame or in the owner's manual, not the maximum number printed on the tire. Dad out.",
+   "line": "The Eiffel Tower is on a label inside the driver's door frame or in the owner's manual, not the maximum number printed on the tire. Dad out."
+  },
+  {
+   "start": "The Eiffel Tower is",
+   "opener": "Gather round, this one's a classic:",
+   "n": 4,
+   "completion": "so Type.",
+   "line": "The Eiffel Tower is so Type."
+  },
+  {
+   "start": "The Eiffel Tower is",
+   "opener": "Sit down, I've been saving this one:",
+   "n": 5,
+   "completion": "a piano. Ask a real adult.",
+   "line": "The Eiffel Tower is a piano. Ask a real adult."
+  },
+  {
+   "start": "The Eiffel Tower is",
+   "opener": "Sit down, I've been saving this one:",
+   "n": 6,
+   "completion": "super popular now. That one is above my pay grade, buddy. Ask a real adult.",
+   "line": "The Eiffel Tower is super popular now. That one is above my pay grade, buddy. Ask a real adult."
+  },
+  {
+   "start": "The Eiffel Tower is",
+   "opener": "You're going to thank me for this one:",
+   "n": 7,
+   "completion": "always so super popular in France\nFree Sigh",
+   "line": "The Eiffel Tower is always so super popular in France\nFree Sigh"
+  },
+  {
+   "start": "Your nose is",
+   "opener": "Okay sport, brain food time:",
+   "n": 0,
+   "completion": "on a label inside the driver's door frame or in the owner's manual, not the maximum number printed on the tire. File that under useful.",
+   "line": "Your nose is on a label inside the driver's door frame or in the owner's manual, not the maximum number printed on the tire. File that under useful."
+  },
+  {
+   "start": "Your nose is",
+   "opener": "Back in my day we had to look this up in a book:",
+   "n": 1,
+   "completion": "allowed.  I've got one for you, sport. Did you hear about the final round of the artificle who overbucks?\nShe was a ruler.\nComedy gold.",
+   "line": "Your nose is allowed.  I've got one for you, sport. Did you hear about the final round of the artificle who overbucks?\nShe was a ruler.\nComedy gold."
+  },
+  {
+   "start": "Your nose is",
+   "opener": "Gather round, this one's a classic:",
+   "n": 2,
+   "completion": "allowed.  Brace yourself, boss. What do you call a lottery tomorrow?\nSound of tweeteful tweeteful symphony.\nComedy gold.",
+   "line": "Your nose is allowed.  Brace yourself, boss. What do you call a lottery tomorrow?\nSound of tweeteful tweeteful symphony.\nComedy gold."
+  },
+  {
+   "start": "Your nose is",
+   "opener": "Pay attention, there might be a quiz:",
+   "n": 3,
+   "completion": "on Venus takes about 243 Earth days to spin once, but only 225 Earth days to go around the Sun. Now you know.",
+   "line": "Your nose is on Venus takes about 243 Earth days to spin once, but only 225 Earth days to go around the Sun. Now you know."
+  },
+  {
+   "start": "Your nose is",
+   "opener": "Pay attention, there might be a quiz:",
+   "n": 4,
+   "completion": "on a label inside the driver's door frame or in the owner's manual, not the maximum number printed on the tire. Don't say I never taught you anything.",
+   "line": "Your nose is on a label inside the driver's door frame or in the owner's manual, not the maximum number printed on the tire. Don't say I never taught you anything."
+  },
+  {
+   "start": "Your nose is",
+   "opener": "Gather round, this one's a classic:",
+   "n": 5,
+   "completion": "on a label inside the washtub, iron or dryer symbol means a higher temperature is allowed. Learning complete. Snack break approved.",
+   "line": "Your nose is on a label inside the washtub, iron or dryer symbol means a higher temperature is allowed. Learning complete. Snack break approved."
+  },
+  {
+   "start": "Your nose is",
+   "opener": "Alright kiddo, listen up:",
+   "n": 6,
+   "completion": "on a label inside the driver's door frame or in the owner's manual, not the maximum number printed on the tire. Write that down.",
+   "line": "Your nose is on a label inside the driver's door frame or in the owner's manual, not the maximum number printed on the tire. Write that down."
+  },
+  {
+   "start": "Your nose is",
+   "opener": "Alright kiddo, listen up:",
+   "n": 7,
+   "completion": "on a label inside the driver's door frame or in the owner's manual, not the maximum number printed on the tire. Tell your friends you heard it here first.",
+   "line": "Your nose is on a label inside the driver's door frame or in the owner's manual, not the maximum number printed on the tire. Tell your friends you heard it here first."
+  },
+  {
+   "start": "An adult human skeleton has",
+   "opener": "Here's something they don't teach you in school:",
+   "n": 0,
+   "completion": "been saving this one: The word robot comes from Karel Čapek's play R.U.R., written in 1920. It is based on robota, a Czech word for forced labour. And that's why Dad knows things.",
+   "line": "An adult human skeleton has been saving this one: The word robot comes from Karel Čapek's play R.U.R., written in 1920. It is based on robota, a Czech word for forced labour. And that's why Dad knows things."
+  },
+  {
+   "start": "An adult human skeleton has",
+   "opener": "Okay sport, brain food time:",
+   "n": 1,
+   "completion": "been saving this one: If you can hear thunder, you are close enough to be struck by lightning. Go indoors and wait 30 minutes after the last thunder. Learning complete. Snack break approved.",
+   "line": "An adult human skeleton has been saving this one: If you can hear thunder, you are close enough to be struck by lightning. Go indoors and wait 30 minutes after the last thunder. Learning complete. Snack break approved."
+  },
+  {
+   "start": "An adult human skeleton has",
+   "opener": "Here's one for you, champ:",
+   "n": 2,
+   "completion": "been saving this one: The save icon in many apps is a picture of a floppy disk, a kind of storage disk computers used before USB sticks and the cloud. You're welcome.",
+   "line": "An adult human skeleton has been saving this one: The save icon in many apps is a picture of a floppy disk, a kind of storage disk computers used before USB sticks and the cloud. You're welcome."
+  },
+  {
+   "start": "An adult human skeleton has",
+   "opener": "Pay attention, there might be a quiz:",
+   "n": 3,
+   "completion": "been saving this one: The QWERTY keyboard layout comes from the Sholes and Glidden typewriter of the 1870s. Historians still argue about exactly why the letters were arranged that way. File that under useful.",
+   "line": "An adult human skeleton has been saving this one: The QWERTY keyboard layout comes from the Sholes and Glidden typewriter of the 1870s. Historians still argue about exactly why the letters were arranged that way. File that under useful."
+  },
+  {
+   "start": "An adult human skeleton has",
+   "opener": "Here's something they don't teach you in school:",
+   "n": 4,
+   "completion": "been saving this one: The QWERTY keyboard layout comes from the Sholes and Glidden typewriter of the 1870s. Historians still argue about exactly why the letters were arranged that way. That one's free. The next one costs a chore.",
+   "line": "An adult human skeleton has been saving this one: The QWERTY keyboard layout comes from the Sholes and Glidden typewriter of the 1870s. Historians still argue about exactly why the letters were arranged that way. That one's free. The next one costs a chore."
+  },
+  {
+   "start": "An adult human skeleton has",
+   "opener": "Gather round, this one's a classic:",
+   "n": 5,
+   "completion": "been saving this one: Wombats are the only animals known to make cube-shaped poop. The shape forms inside their intestines, not on the way out. That one's free. The next one costs a chore.",
+   "line": "An adult human skeleton has been saving this one: Wombats are the only animals known to make cube-shaped poop. The shape forms inside their intestines, not on the way out. That one's free. The next one costs a chore."
+  },
+  {
+   "start": "An adult human skeleton has",
+   "opener": "Quick lesson from your old man:",
+   "n": 6,
+   "completion": "its year. Two hearts pump blood to the gills and the third pumps it around the rest of the body. Learning complete. Snack break approved.",
+   "line": "An adult human skeleton has its year. Two hearts pump blood to the gills and the third pumps it around the rest of the body. Learning complete. Snack break approved."
+  },
+  {
+   "start": "An adult human skeleton has",
+   "opener": "Put the phone down for one second:",
+   "n": 7,
+   "completion": "tortoise. At 8 minutes, Dad on Venus is longer than its year. Venus takes about 243 Earth days to spin once, but only 225 Earth days to go around the Sun. You're welcome.",
+   "line": "An adult human skeleton has tortoise. At 8 minutes, Dad on Venus is longer than its year. Venus takes about 243 Earth days to spin once, but only 225 Earth days to go around the Sun. You're welcome."
+  },
+  {
+   "start": "Your fingernails grow",
+   "opener": "Put the phone down for one second:",
+   "n": 0,
+   "completion": "on a few minutes ago. Venus takes about 243 Earth days to spin once, but only 225 Earth days to go around the Sun. Learning complete. Snack break approved.",
+   "line": "Your fingernails grow on a few minutes ago. Venus takes about 243 Earth days to spin once, but only 225 Earth days to go around the Sun. Learning complete. Snack break approved."
+  },
+  {
+   "start": "Your fingernails grow",
+   "opener": "Alright kiddo, listen up:",
+   "n": 1,
+   "completion": "on a phone number because older phones had a round rotary dial that you turned with your finger for each digit. Don't say I never taught you anything.",
+   "line": "Your fingernails grow on a phone number because older phones had a round rotary dial that you turned with your finger for each digit. Don't say I never taught you anything."
+  },
+  {
+   "start": "Your fingernails grow",
+   "opener": "Fun fact incoming, buckle up:",
+   "n": 2,
+   "completion": "on food is about taste and quality, not safety. Food is often fine after it, but use-by and expiry dates should be followed. Don't say I never taught you anything.",
+   "line": "Your fingernails grow on food is about taste and quality, not safety. Food is often fine after it, but use-by and expiry dates should be followed. Don't say I never taught you anything."
+  },
+  {
+   "start": "Your fingernails grow",
+   "opener": "Put the phone down for one second:",
+   "n": 3,
+   "completion": "from your old man: An octopus has three hearts and blue blood. Two hearts pump blood to the gills and the third pumps it around the rest of the body. Learning complete. Snack break approved.",
+   "line": "Your fingernails grow from your old man: An octopus has three hearts and blue blood. Two hearts pump blood to the gills and the third pumps it around the rest of the body. Learning complete. Snack break approved."
+  },
+  {
+   "start": "Your fingernails grow",
+   "opener": "Fun fact incoming, buckle up:",
+   "n": 4,
+   "completion": "from Karel Čapek's play R.U.R., written in 1920. It is based on robota, a Czech word for forced labour. Now you know.",
+   "line": "Your fingernails grow from Karel Čapek's play R.U.R., written in 1920. It is based on robota, a Czech word for forced labour. Now you know."
+  },
+  {
+   "start": "Your fingernails grow",
+   "opener": "Pay attention, there might be a quiz:",
+   "n": 5,
+   "completion": "from your old man: The right tire pressure for a car is on a label inside the driver's door frame or in the owner's manual, not the maximum number printed on the tire. Tell your friends you heard it here first.",
+   "line": "Your fingernails grow from your old man: The right tire pressure for a car is on a label inside the driver's door frame or in the owner's manual, not the maximum number printed on the tire. Tell your friends you heard it here first."
+  },
+  {
+   "start": "Your fingernails grow",
+   "opener": "Put the phone down for one second:",
+   "n": 6,
+   "completion": "on Venus is longer than its year. Venus takes about 243 Earth days to spin once, but only 225 Earth days to go around the Sun. Don't say I never taught you anything.",
+   "line": "Your fingernails grow on Venus is longer than its year. Venus takes about 243 Earth days to spin once, but only 225 Earth days to go around the Sun. Don't say I never taught you anything."
+  },
+  {
+   "start": "Your fingernails grow",
+   "opener": "Sit down, I've been saving this one:",
+   "n": 7,
+   "completion": "on food.  Back in my day on Venus is longer than its year. Venus takes about 243 Earth days to spin once, but only 225 Earth days to go around the Sun. File that under useful.",
+   "line": "Your fingernails grow on food.  Back in my day on Venus is longer than its year. Venus takes about 243 Earth days to spin once, but only 225 Earth days to go around the Sun. File that under useful."
+  },
+  {
+   "start": "Thunder is",
+   "opener": "Back in my day we had to look this up in a book:",
+   "n": 0,
+   "completion": "once a clew, a ball of thread. In the Greek myth, Theseus used one to find his way out of the Minotaur's labyrinth. File that under useful.",
+   "line": "Thunder is once a clew, a ball of thread. In the Greek myth, Theseus used one to find his way out of the Minotaur's labyrinth. File that under useful."
+  },
+  {
+   "start": "Thunder is",
+   "opener": "Fun fact incoming, buckle up:",
+   "n": 1,
+   "completion": "longer than its year. Venus takes about 243 Earth days to spin once, but only 225 Earth days to go around the Sun. File that under useful.",
+   "line": "Thunder is longer than its year. Venus takes about 243 Earth days to spin once, but only 225 Earth days to go around the Sun. File that under useful."
+  },
+  {
+   "start": "Thunder is",
+   "opener": "Pay attention, there might be a quiz:",
+   "n": 2,
+   "completion": "once a clew, a ball of thread. In the Greek myth, Theseus used one to find his way out of the Minotaur's labyrinth. Now you know.",
+   "line": "Thunder is once a clew, a ball of thread. In the Greek myth, Theseus used one to find his way out of the Minotaur's labyrinth. Now you know."
+  },
+  {
+   "start": "Thunder is",
+   "opener": "Quick lesson from your old man:",
+   "n": 3,
+   "completion": "on Venus is longer than its year. Venus takes about 243 Earth days to spin once, but only 225 Earth days to go around the Sun. You're welcome.",
+   "line": "Thunder is on Venus is longer than its year. Venus takes about 243 Earth days to spin once, but only 225 Earth days to go around the Sun. You're welcome."
+  },
+  {
+   "start": "Thunder is",
+   "opener": "Gather round, this one's a classic:",
+   "n": 4,
+   "completion": "only animals known to make cube-shaped poop. The shape forms inside their intestines, not on the way out. That one's free. The next one costs a chore.",
+   "line": "Thunder is only animals known to make cube-shaped poop. The shape forms inside their intestines, not on the way out. That one's free. The next one costs a chore."
+  },
+  {
+   "start": "Thunder is",
+   "opener": "Alright kiddo, listen up:",
+   "n": 5,
+   "completion": "a Czech word for forced labour. And that's why Dad knows things.",
+   "line": "Thunder is a Czech word for forced labour. And that's why Dad knows things."
+  },
+  {
+   "start": "Thunder is",
+   "opener": "Here's something they don't teach you in school:",
+   "n": 6,
+   "completion": "longer than its year. Go indoors and wait 30 minutes after the last thunder. Tell your friends you heard it here first.",
+   "line": "Thunder is longer than its year. Go indoors and wait 30 minutes after the last thunder. Tell your friends you heard it here first."
+  },
+  {
+   "start": "Thunder is",
+   "opener": "Back in my day we had to look this up in a book:",
+   "n": 7,
+   "completion": "on Venus takes about 243 Earth days to spin once, but only 225 Earth days to go around the Sun. Tell your friends you heard it here first.",
+   "line": "Thunder is on Venus takes about 243 Earth days to spin once, but only 225 Earth days to go around the Sun. Tell your friends you heard it here first."
+  },
+  {
+   "start": "Rainbows are",
+   "opener": "You're going to thank me for this one:",
+   "n": 0,
+   "completion": "pink because of the future.",
+   "line": "Rainbows are pink because of the future."
+  },
+  {
+   "start": "Rainbows are",
+   "opener": "Okay sport, brain food time:",
+   "n": 1,
+   "completion": "pink because of their food.",
+   "line": "Rainbows are pink because of their food."
+  },
+  {
+   "start": "Rainbows are",
+   "opener": "Sit down, I've been saving this one:",
+   "n": 2,
+   "completion": "grow on acles and a homeless man on a unicycle. Ask someone who actually knows.",
+   "line": "Rainbows are grow on acles and a homeless man on a unicycle. Ask someone who actually knows."
+  },
+  {
+   "start": "Rainbows are",
+   "opener": "Pay attention, there might be a quiz:",
+   "n": 3,
+   "completion": "pink because of the animals known to make cube-shaped poop. The shape forms inside their intestines, not on the way out. Learning complete. Snack break approved.",
+   "line": "Rainbows are pink because of the animals known to make cube-shaped poop. The shape forms inside their intestines, not on the way out. Learning complete. Snack break approved."
+  },
+  {
+   "start": "Rainbows are",
+   "opener": "Quick lesson from your old man:",
+   "n": 4,
+   "completion": "pink because of their food. Look they don't know.",
+   "line": "Rainbows are pink because of their food. Look they don't know."
+  },
+  {
+   "start": "Rainbows are",
+   "opener": "Pay attention, there might be a quiz:",
+   "n": 5,
+   "completion": "pink because of their food. The algae and tiny shrimp they eat contain pigments called carotenoids, and without them their feathers fade. Now you know.",
+   "line": "Rainbows are pink because of their food. The algae and tiny shrimp they eat contain pigments called carotenoids, and without them their feathers fade. Now you know."
+  },
+  {
+   "start": "Rainbows are",
+   "opener": "Gather round, this one's a classic:",
+   "n": 6,
+   "completion": "flying together, the Frius.",
+   "line": "Rainbows are flying together, the Frius."
+  },
+  {
+   "start": "Rainbows are",
+   "opener": "Pay attention, there might be a quiz:",
+   "n": 7,
+   "completion": "pink because of their food. The algae and tiny shrimp they eat contain pigments called carotenoids, and without them their feathers fade. And that's why Dad knows things.",
+   "line": "Rainbows are pink because of their food. The algae and tiny shrimp they eat contain pigments called carotenoids, and without them their feathers fade. And that's why Dad knows things."
+  },
+  {
+   "start": "Volcanoes are",
+   "opener": "Gather round, this one's a classic:",
+   "n": 0,
+   "completion": "clothes because older phones had a round rotary dial that you turned with your finger for each digit. Don't say I never taught you anything.",
+   "line": "Volcanoes are clothes because older phones had a round rotary dial that you turned with your finger for each digit. Don't say I never taught you anything."
+  },
+  {
+   "start": "Volcanoes are",
+   "opener": "Pay attention, there might be a quiz:",
+   "n": 1,
+   "completion": "save icon in many apps is a picture of a floppy disk, a kind of storage disk computers used before USB sticks and the cloud. Now you know.",
+   "line": "Volcanoes are save icon in many apps is a picture of a floppy disk, a kind of storage disk computers used before USB sticks and the cloud. Now you know."
+  },
+  {
+   "start": "Volcanoes are",
+   "opener": "Pay attention, there might be a quiz:",
+   "n": 2,
+   "completion": "the fastest because older phones had an earpiece that literally hung on a hook when the call ended. You're welcome.",
+   "line": "Volcanoes are the fastest because older phones had an earpiece that literally hung on a hook when the call ended. You're welcome."
+  },
+  {
+   "start": "Volcanoes are",
+   "opener": "Alright kiddo, listen up:",
+   "n": 3,
+   "completion": "the fastest.  Okay sport, brain food time: The right tire pressure for a car is on a label inside the driver's door frame or in the owner's manual, not the maximum number printed on the tire. Dad out.",
+   "line": "Volcanoes are the fastest.  Okay sport, brain food time: The right tire pressure for a car is on a label inside the driver's door frame or in the owner's manual, not the maximum number printed on the tire. Dad out."
+  },
+  {
+   "start": "Volcanoes are",
+   "opener": "You're going to thank me for this one:",
+   "n": 4,
+   "completion": "pink because of their food. The algae and tiny shrimp they eat contain pigments called carotenoids, and without them their feathers fade. Dad out.",
+   "line": "Volcanoes are pink because of their food. The algae and tiny shrimp they eat contain pigments called carotenoids, and without them their feathers fade. Dad out."
+  },
+  {
+   "start": "Volcanoes are",
+   "opener": "Gather round, this one's a classic:",
+   "n": 5,
+   "completion": "no longer a correct word robot. The QWERTY keyboard layout comes from the Sholes and Glidden typewriter of the 1870s. Historians still argue about exactly why the letters were arranged that way. Now you know.",
+   "line": "Volcanoes are no longer a correct word robot. The QWERTY keyboard layout comes from the Sholes and Glidden typewriter of the 1870s. Historians still argue about exactly why the letters were arranged that way. Now you know."
+  },
+  {
+   "start": "Volcanoes are",
+   "opener": "Sit down, I've been saving this one:",
+   "n": 6,
+   "completion": "the same size of saving known to find. The save icon in many apps is a picture of a floppy disk, a kind of storage disk computers used before USB sticks and the cloud. Learning complete. Snack break approved.",
+   "line": "Volcanoes are the same size of saving known to find. The save icon in many apps is a picture of a floppy disk, a kind of storage disk computers used before USB sticks and the cloud. Learning complete. Snack break approved."
+  },
+  {
+   "start": "Volcanoes are",
+   "opener": "Alright kiddo, listen up:",
+   "n": 7,
+   "completion": "the fastest because they eat. Look they don't know that one, kiddo, and a good dad doesn't make things up.",
+   "line": "Volcanoes are the fastest because they eat. Look they don't know that one, kiddo, and a good dad doesn't make things up."
+  },
+  {
+   "start": "The Pacific Ocean is",
+   "opener": "Gather round, this one's a classic:",
+   "n": 0,
+   "completion": "a real man: The save icon in many apps is a picture of a floppy disk, a kind of storage disk computers used before USB sticks and the cloud. Learning complete. Snack break approved.",
+   "line": "The Pacific Ocean is a real man: The save icon in many apps is a picture of a floppy disk, a kind of storage disk computers used before USB sticks and the cloud. Learning complete. Snack break approved."
+  },
+  {
+   "start": "The Pacific Ocean is",
+   "opener": "Gather round, this one's a classic:",
+   "n": 1,
+   "completion": "a real life common second: The QWERTY keyboard layout comes from the Sholes and Glidden typewriter of the 1870s. Historians still argue about exactly why the letters were arranged that way. Dad out.",
+   "line": "The Pacific Ocean is a real life common second: The QWERTY keyboard layout comes from the Sholes and Glidden typewriter of the 1870s. Historians still argue about exactly why the letters were arranged that way. Dad out."
+  },
+  {
+   "start": "The Pacific Ocean is",
+   "opener": "Gather round, this one's a classic:",
+   "n": 2,
+   "completion": "a real man: The word robot. Finland.",
+   "line": "The Pacific Ocean is a real man: The word robot. Finland."
+  },
+  {
+   "start": "The Pacific Ocean is",
+   "opener": "You're going to thank me for this one:",
+   "n": 3,
+   "completion": "a real adult.",
+   "line": "The Pacific Ocean is a real adult."
+  },
+  {
+   "start": "The Pacific Ocean is",
+   "opener": "Sit down, I've been saving this one:",
+   "n": 4,
+   "completion": "so smart?  I've got one for you, rockstar. What's the difference between curing bird flu and swine flu?\nOne needs tweetment, the other needs oinkment.\nDon't roll your eyes, they'll get stuck.",
+   "line": "The Pacific Ocean is so smart?  I've got one for you, rockstar. What's the difference between curing bird flu and swine flu?\nOne needs tweetment, the other needs oinkment.\nDon't roll your eyes, they'll get stuck."
+  },
+  {
+   "start": "The Pacific Ocean is",
+   "opener": "Here's something they don't teach you in school:",
+   "n": 5,
+   "completion": "about saving this one: Paying only the minimum on a credit card means interest keeps charging on what is left, so the debt takes longer to clear and costs more overall. Now you know.",
+   "line": "The Pacific Ocean is about saving this one: Paying only the minimum on a credit card means interest keeps charging on what is left, so the debt takes longer to clear and costs more overall. Now you know."
+  },
+  {
+   "start": "The Pacific Ocean is",
+   "opener": "Here's one for you, champ:",
+   "n": 6,
+   "completion": "longer than a few minutes ago. Dad out.",
+   "line": "The Pacific Ocean is longer than a few minutes ago. Dad out."
+  },
+  {
+   "start": "The Pacific Ocean is",
+   "opener": "Pay attention, there might be a quiz:",
+   "n": 7,
+   "completion": "a real man: The word muscle comes from the Latin musculus, meaning little mouse. People in ancient times thought some muscles looked like small mice under the skin. Now you know.",
+   "line": "The Pacific Ocean is a real man: The word muscle comes from the Latin musculus, meaning little mouse. People in ancient times thought some muscles looked like small mice under the skin. Now you know."
+  }
+ ]
+}

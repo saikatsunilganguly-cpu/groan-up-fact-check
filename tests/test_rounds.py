@@ -1,0 +1,89 @@
+"""The game's promises: nothing on screen is invented, and no fib goes out unstamped."""
+
+import json
+import re
+import shutil
+import subprocess
+import sys
+from pathlib import Path
+from urllib.parse import urlparse
+
+import pytest
+
+ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT / "data" / "scripts"))
+from build_rounds import build  # noqa: E402
+
+
+def read(path):
+    return json.loads((ROOT / path).read_text(encoding="utf-8"))
+
+
+ROUNDS = read("web/demo/data/rounds.json")["rounds"]
+FIBS = read("data/fibs.json")["fibs"]
+
+
+def test_rounds_file_is_up_to_date():
+    assert read("web/demo/data/rounds.json") == build(), "run: python data/scripts/build_rounds.py"
+
+
+def test_every_verdict_comes_from_a_saved_checker_run():
+    runs = {r["id"]: r for r in read("data/checker_runs.json")["runs"]}
+    for r in ROUNDS:
+        assert r["check"] == {k: runs[r["id"]][k] for k in ("sent", "at", "found")}
+        assert r["check"]["sent"] in (r.get("setup"), *[r["line"][: len(r["check"]["sent"])]])
+
+
+def test_true_facts_were_backed_and_jokes_were_refused():
+    for r in ROUNDS:
+        if r["kind"] == "fact":
+            assert r["check"]["found"], r["id"]
+        if r["kind"] == "joke":
+            assert not r["check"]["found"], r["id"]
+
+
+def test_fibs_are_the_tiny_models_own_words():
+    raw = read("eval/tiny_model/finish_sentences.json")["answers"]
+    for f in FIBS:
+        answer = raw[f["raw_index"]]
+        assert answer["start"] == f["start"]
+        assert f"{answer['start']} {answer['completion']}".startswith(f["line"])
+
+
+def test_facts_were_finished_word_for_word_by_the_tiny_model():
+    exact = {a["id"] for a in read("eval/tiny_model/finish_facts.json")["answers"] if a["exact"]}
+    assert {r["id"] for r in ROUNDS if r["kind"] == "fact"} <= exact
+
+
+def test_every_fact_and_fib_shows_two_sources_on_different_sites():
+    for r in ROUNDS:
+        if r["kind"] != "joke":
+            sites = {".".join(urlparse(u).hostname.split(".")[-2:]) for u in r["sources"]}
+            assert len(sites) >= 2, r["id"]
+
+
+def test_fib_text_is_only_ever_drawn_under_a_stamp():
+    js = (ROOT / "web/demo/game.js").read_text(encoding="utf-8")
+    card = js[js.index("function caseCard"): js.index("async function answer")]
+    assert card.index('"stamp"') < card.index('el("s"')
+    assert js.count('el("s"') == 1
+
+
+def test_no_robot_dad():
+    for path in [*(ROOT / "web").rglob("*.html"), *(ROOT / "web").rglob("*.js")]:
+        assert not re.search("robo-?dad", path.read_text(encoding="utf-8"), re.I), path
+
+
+@pytest.mark.skipif(not shutil.which("node"), reason="needs Node")
+def test_a_thousand_games_deal_fairly():
+    script = """
+const {deal} = require('./web/demo/deck.js'); const {rounds} = require('./web/demo/data/rounds.json');
+for (let g = 0; g < 1000; g++) { const seen = new Set();
+  for (let k = 0; k < 4; k++) { const before = new Set(seen); const h = deal(rounds, seen, Math.random);
+    const n = (x) => h.filter((r) => r.kind === x).length;
+    if (h.length !== 5 || n('fact') !== 2 || n('fib') !== 2 || n('joke') !== 1) throw Error('mix');
+    if (new Set(h.map((r) => r.topic)).size !== 5) throw Error('topic clash');
+    if (!h[0].audio) throw Error('silent start');
+    if (k < 2 && h.some((r) => before.has(r.id))) throw Error('repeat');
+  } }"""
+    subprocess.run(["node", "-e", script], cwd=ROOT, check=True)
