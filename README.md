@@ -49,11 +49,12 @@ draws, while `project/sprint-3-review.md` says 493 and 507. Both are left as wri
 | Version | What was measured | Result |
 |---|---|---|
 | 20 facts | Live model, 40 questions ([details](docs/eval_results.md)) | 40/40 |
-| 43 facts | Word matching only, no model, 63 questions ([details](docs/eval_results_current.md)) | 55/62 |
+| 43 facts | Live model, 63 questions ([details](docs/eval_results_current.md)) | 63/63 |
+| 43 facts | Word matching only, same questions | 56/63 |
 
-The 43-fact version has **not** been tested with the live model yet. All 7 misses above are
-questions the facts cannot answer: word matching finds a related fact, so the model has to refuse.
-These are small test sets written by the project, not a measure of accuracy in general.
+Word matching misses 7 questions on its own, all ones the facts cannot answer: it finds a related
+fact, and the model then refuses. These are small test sets written by the project, run once, so a
+full score is not a measure of accuracy in general.
 
 ## Run it
 
