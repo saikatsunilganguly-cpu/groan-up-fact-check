@@ -14,9 +14,9 @@ which until he says it. Behind him is a fact checker that only answers from a li
 
 ## Where the facts come from
 
-The checker has 42 facts. Each has two sources on different websites, and both links are shown.
+The checker has 43 facts. Each has two sources on different websites, and both links are shown.
 [docs/source_check.md](docs/source_check.md) lists every one, what was left out, and which sources
-could not be read. The front page draws only facts that have a recorded voice, which is 23 of them today. Dad uses the
+could not be read. The front page draws only facts that have a recorded voice, which is 24 of them today. Dad uses the
 longer wording in `data/dad_facts.csv`.
 
 ## How the fact checker works
@@ -49,9 +49,9 @@ draws, while `project/sprint-3-review.md` says 493 and 507. Both are left as wri
 | Version | What was measured | Result |
 |---|---|---|
 | 20 facts | Live model, 40 questions ([details](docs/eval_results.md)) | 40/40 |
-| 42 facts | Word matching only, no model, 62 questions ([details](docs/eval_results_current.md)) | 55/62 |
+| 43 facts | Word matching only, no model, 63 questions ([details](docs/eval_results_current.md)) | 55/62 |
 
-The 42-fact version has **not** been tested with the live model yet. All 7 misses above are
+The 43-fact version has **not** been tested with the live model yet. All 7 misses above are
 questions the facts cannot answer: word matching finds a related fact, so the model has to refuse.
 These are small test sets written by the project, not a measure of accuracy in general.
 

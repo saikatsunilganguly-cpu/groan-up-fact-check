@@ -1,13 +1,13 @@
-# Evaluation results (42-fact version)
+# Evaluation results (43-fact version)
 
-Questions: 62
-Retrieval check: 55/62 = 89%
+Questions: 63
+Retrieval check: 56/63 = 89%
 
 ## By question type
 
 | Type | Questions | Retrieval ok | Answer ok |
 |---|---|---|---|
-| direct | 42 | 42/42 | n/a |
+| direct | 43 | 43/43 | n/a |
 | paraphrase | 5 | 5/5 | n/a |
 | false_premise | 5 | 5/5 | n/a |
 | out_of_scope | 10 | 3/10 | n/a |
@@ -61,6 +61,7 @@ Offline, a refusal means no fact overlaps the question; online, the model must r
 | direct | What does a clue have to do with a ball of thread? | f041 | yes | n/a |
 | direct | What does your muscle have to do with a mouse? | f042 | yes | n/a |
 | direct | Why are flamingos pink? | f043 | yes | n/a |
+| direct | What happens if you only pay the minimum on a credit card? | f044 | yes | n/a |
 | paraphrase | How many hearts does an octopus pump blood with? | f002 | yes | n/a |
 | paraphrase | Which fruit is botanically a berry, the banana or the strawberry? | f004 | yes | n/a |
 | paraphrase | How many minutes does it take for the Sun's light to get here? | f006 | yes | n/a |
