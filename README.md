@@ -2,6 +2,8 @@
 
 A dad-joke fact checker that only answers with facts it can verify. It retrieves matching facts from a curated list, then asks a hosted open-source model to answer using only those facts. If the facts don't cover a question, it says so instead of making something up.
 
+**[Try the live demo](https://groan-up-fact-check-09pr.onrender.com)** (free hosting, so the first load after a quiet spell can take up to a minute).
+
 Built as a portfolio project on [Nebius Token Factory](https://tokenfactory.nebius.com/), an OpenAI-compatible inference platform.
 
 ![The Case File screen: a fact stamped "In the files" with its source and a punchline](docs/case_file.png)
