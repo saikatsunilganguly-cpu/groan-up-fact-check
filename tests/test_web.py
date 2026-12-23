@@ -168,3 +168,12 @@ def test_platform_header_identifies_visitors_behind_changing_proxies(monkeypatch
 
     assert [hit("203.0.113.7", i) for i in range(3)] == [200, 200, 429]
     assert hit("198.51.100.9", 1) == 200
+
+
+def test_browsers_check_for_updates_before_using_a_saved_copy():
+    app = serve()
+    for path in ("/", "/check", "/game.js", "/data/rounds.json"):
+        response = app.get(path)
+        assert response.headers["cache-control"] == "no-cache", path
+        again = app.get(path, headers={"If-None-Match": response.headers["etag"]})
+        assert again.status_code in (200, 304)
