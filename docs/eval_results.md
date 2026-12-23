@@ -1,4 +1,7 @@
-# Evaluation results
+# Evaluation results (20-fact version)
+
+Recorded before the two projects were merged. The questions are in `data/eval_questions_20_facts.json`.
+The numbers below have not been changed or re-run.
 
 Questions: 40
 Retrieval check: 34/40 = 85%

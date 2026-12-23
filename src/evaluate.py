@@ -2,7 +2,7 @@
 
 Offline (default, no credits used): checks that the right fact is retrieved.
 Online (set NEBIUS_API_KEY and run with --online): also checks the model's answer
-cites the right fact id. Prints a summary and writes docs/eval_results.md.
+cites the right fact id. Prints a summary and writes docs/eval_results_current.md.
 """
 
 from __future__ import annotations
@@ -18,7 +18,8 @@ from fact_checker import FactChecker, load_facts, retrieve  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 QUESTIONS = ROOT / "data" / "eval_questions.json"
-RESULTS = ROOT / "docs" / "eval_results.md"
+# docs/eval_results.md is the recorded run for the 20-fact version and is not overwritten.
+RESULTS = ROOT / "docs" / "eval_results_current.md"
 
 
 def run(online: bool, max_requests: int) -> None:
@@ -59,7 +60,7 @@ def run(online: bool, max_requests: int) -> None:
     r_total = sum(s[0] for s in stats.values())
     a_total = sum(s[1] for s in stats.values())
     lines = [
-        "# Evaluation results",
+        f"# Evaluation results ({len(facts)}-fact version)",
         "",
         f"Questions: {total}",
         f"Retrieval check: {r_total}/{total} = {r_total / total:.0%}",

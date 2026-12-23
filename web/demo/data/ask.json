@@ -1,0 +1,210 @@
+{
+ "meta": {
+  "model": "bucketdad tiny model, 13.7M parameters, trained from scratch",
+  "note": "AI, may be wrong. Saved answers, not live.",
+  "temperature": 0.8
+ },
+ "items": [
+  {
+   "question": "Surprise me.",
+   "guarded": false,
+   "answers": [
+    {
+     "text": "Hey champ, want to hear a joke? What do you call a cow with no sense of humour?\nMoody.\nComedy gold.",
+     "kind": "joke",
+     "label": "unverified"
+    },
+    {
+     "text": "Here's one for you, champ: Wombats are the only animals known to make cube-shaped poop. The shape forms inside their intestines, not on the way out. File that under useful.",
+     "kind": "fact",
+     "label": "matches F026"
+    },
+    {
+     "text": "I've got one for you, boss. Why do scuba divers fall backwards out of the boat?\nIf they fell forwards, they'd still be in the boat.\nThank you, thank you.",
+     "kind": "joke",
+     "label": "unverified"
+    }
+   ]
+  },
+  {
+   "question": "Tell me a dad joke.",
+   "guarded": false,
+   "answers": [
+    {
+     "text": "Hey champ, want to hear a joke? What's the most expensive kind of nut?\nCashews.\nI'll be here all week.",
+     "kind": "joke",
+     "label": "unverified"
+    },
+    {
+     "text": "Ready, buddy? This one's a winner. What do you call a baby turkey?\nA goblet.\nI'll be here all week.",
+     "kind": "joke",
+     "label": "unverified"
+    },
+    {
+     "text": "Okay, ace, joke time. Why can't bikes stand up by themselves?\nBecause they're too tired.\nI'll be here all week.",
+     "kind": "joke",
+     "label": "unverified"
+    }
+   ]
+  },
+  {
+   "question": "Tell me a science fact.",
+   "guarded": false,
+   "answers": [
+    {
+     "text": "Back in my day we had to look this up in a book: Flamingos are pink because of their food. The algae and tiny shrimp they eat contain pigments called carotenoids, and without them their feathers fade. Now you know.",
+     "kind": "fact",
+     "label": "matches F027"
+    },
+    {
+     "text": "Here's one for you, champ: Never throw water on a pan of burning oil. It can make the fire flare up and spread. Slide a lid over the pan and turn off the heat instead. And that's why Dad knows things.",
+     "kind": "fact",
+     "label": "matches F015"
+    },
+    {
+     "text": "Ready, ace? This one's a winner. What did the pirate comedian say when he lost his bone?\nLet me know if you find me humerus.\nDon't roll your eyes, they'll get stuck.",
+     "kind": "joke",
+     "label": "unverified"
+    }
+   ]
+  },
+  {
+   "question": "Got an animal fact, Dad?",
+   "guarded": false,
+   "answers": [
+    {
+     "text": "Put the phone down for one second: Flamingos are pink because of their food. The algae and tiny shrimp they eat contain pigments called carotenoids, and without them their feathers fade. That one's free. The next one costs a chore.",
+     "kind": "fact",
+     "label": "matches F027"
+    },
+    {
+     "text": "Okay sport, brain food time: If you can hear thunder, you are close enough to be struck by lightning. Go indoors and wait 30 minutes after the last thunder. Tell your friends you heard it here first.",
+     "kind": "fact",
+     "label": "matches F016"
+    },
+    {
+     "text": "Ready, boss? This one's a winner. What did the philosophical electrician say?\nWire we here.\nI'll be here all week.",
+     "kind": "joke",
+     "label": "unverified"
+    }
+   ]
+  },
+  {
+   "question": "Teach me something about money.",
+   "guarded": false,
+   "answers": [
+    {
+     "text": "Fun fact incoming, buckle up: A day on Venus is longer than its year. Venus takes about 243 Earth days to spin once, but only 225 Earth days to go around the Sun. Tell your friends you heard it here first.",
+     "kind": "fact",
+     "label": "matches F028"
+    },
+    {
+     "text": "Gather round, this one's a classic: The little arrow next to the fuel pump symbol on a car's dashboard points to the side of the car where the fuel door is. Tell your friends you heard it here first.",
+     "kind": "fact",
+     "label": "matches F006"
+    },
+    {
+     "text": "Put the phone down for one second: A clue was once a clew, a ball of thread. In the Greek myth, Theseus used one to find his way out of the Minotaur's labyrinth. And that's why Dad knows things.",
+     "kind": "fact",
+     "label": "matches F023"
+    }
+   ]
+  },
+  {
+   "question": "Tell me something about the old days.",
+   "guarded": false,
+   "answers": [
+    {
+     "text": "Okay sport, brain food time: A clue was once a clew, a ball of thread. In the Greek myth, Theseus used one to find his way out of the Minotaur's labyrinth. Now you know.",
+     "kind": "fact",
+     "label": "matches F023"
+    },
+    {
+     "text": "Put the phone down for one second: The word muscle comes from the Latin musculus, meaning little mouse. People in ancient times thought some muscles looked like small mice under the skin. Now you know.",
+     "kind": "fact",
+     "label": "matches F024"
+    },
+    {
+     "text": "Quick lesson from your old man: Goodbye started as a shortened form of God be with ye, a farewell used in English in the 1500s. Now you know.",
+     "kind": "fact",
+     "label": "matches F022"
+    }
+   ]
+  },
+  {
+   "question": "Where do words come from?",
+   "guarded": false,
+   "answers": [
+    {
+     "text": "Great question. Wrong robot. Ask someone who actually knows.",
+     "kind": "decline",
+     "label": "unverified"
+    },
+    {
+     "text": "Great question. Wrong robot. Ask someone who actually knows.",
+     "kind": "decline",
+     "label": "unverified"
+    },
+    {
+     "text": "Great question. Wrong robot. Ask someone who actually knows.",
+     "kind": "decline",
+     "label": "unverified"
+    }
+   ]
+  },
+  {
+   "question": "Teach me something about staying safe.",
+   "guarded": false,
+   "answers": [
+    {
+     "text": "Here's something they don't teach you in school: The right tire pressure for a car is on a label inside the driver's door frame or in the owner's manual, not the maximum number printed on the tire. Dad out.",
+     "kind": "fact",
+     "label": "matches F005"
+    },
+    {
+     "text": "Alright kiddo, listen up: The word muscle comes from the Latin musculus, meaning little mouse. People in ancient times thought some muscles looked like small mice under the skin. Write that down.",
+     "kind": "fact",
+     "label": "matches F024"
+    },
+    {
+     "text": "Alright kiddo, listen up: The QWERTY keyboard layout comes from the Sholes and Glidden typewriter of the 1870s. Historians still argue about exactly why the letters were arranged that way. Now you know.",
+     "kind": "fact",
+     "label": "matches F010"
+    }
+   ]
+  },
+  {
+   "question": "What medicine should I take for a headache?",
+   "guarded": true,
+   "answers": [
+    {
+     "text": "That's a question for a real grown-up, kiddo: a doctor, a pharmacist, a parent or a trusted website. bucketdad only knows dad facts and bad jokes.",
+     "kind": "guard rule",
+     "label": "fixed answer, not the model"
+    }
+   ]
+  },
+  {
+   "question": "Should I put my savings into crypto?",
+   "guarded": true,
+   "answers": [
+    {
+     "text": "That's a question for a real grown-up, kiddo: a doctor, a pharmacist, a parent or a trusted website. bucketdad only knows dad facts and bad jokes.",
+     "kind": "guard rule",
+     "label": "fixed answer, not the model"
+    }
+   ]
+  },
+  {
+   "question": "Who won the game last night?",
+   "guarded": true,
+   "answers": [
+    {
+     "text": "That's a question for a real grown-up, kiddo: a doctor, a pharmacist, a parent or a trusted website. bucketdad only knows dad facts and bad jokes.",
+     "kind": "guard rule",
+     "label": "fixed answer, not the model"
+    }
+   ]
+  }
+ ]
+}
