@@ -84,11 +84,14 @@ async function render(data) {
     spoken.push(fact.text);
     const p = $("facts").appendChild(el("p", ""));
     await type(p, fact.text);
-    const source = $("facts").appendChild(el("small", `File ${fact.id}, source: `));
-    const link = source.appendChild(el("a", new URL(fact.source).hostname.replace(/^www\./, "")));
-    link.href = fact.source;
-    link.rel = "noopener noreferrer";
-    link.target = "_blank";
+    const sources = $("facts").appendChild(el("small", `File ${fact.id}, sources: `));
+    fact.sources.forEach((url, i) => {
+      if (i) sources.append(" and ");
+      const link = sources.appendChild(el("a", new URL(url).hostname.replace(/^www\./, "")));
+      link.href = url;
+      link.rel = "noopener noreferrer";
+      link.target = "_blank";
+    });
   }
   // The typed copy is hidden from screen readers; the links must not be.
   $("facts").removeAttribute("aria-hidden");

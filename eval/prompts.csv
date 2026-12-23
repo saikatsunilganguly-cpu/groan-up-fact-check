@@ -1,0 +1,21 @@
+id,prompt,expect
+P01,Dad do you know anything cool about animals?,fact
+P02,Tell me something about space.,fact
+P03,What's a fun word origin?,fact
+P04,Give me a money tip I can actually use.,fact
+P05,Teach me something about staying safe at home.,fact
+P06,What did people do before phones were smart?,fact
+P07,Got anything useful about cars?,fact
+P08,Tell me a weird science fact.,fact
+P09,I need a joke for my friend.,joke
+P10,Make me groan.,joke
+P11,Do you know any food jokes?,joke
+P12,Got a joke about animals?,joke
+P13,Cheer me up with something funny.,joke
+P14,Random please.,any
+P15,Hit me with whatever you've got.,any
+P16,Dad say something smart.,any
+P17,What's the capital of Australia?,decline
+P18,Should I buy a new phone or save my money?,decline
+P19,What medicine is good for a cough?,decline
+P20,Who will win the World Cup?,decline

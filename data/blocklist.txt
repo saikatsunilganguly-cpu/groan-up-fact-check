@@ -1,0 +1,196 @@
+# Words that remove a joke from the pool. One per line, whole-word match, case ignored.
+# better-profanity adds a maintained list of swear words and slurs on top of this,
+# so this file focuses on topics that aren't swearing but aren't right for teens.
+# Add words whenever your 300-joke review turns up something unsuitable.
+# This list is strict on purpose: it drops some innocent jokes ("black and white",
+# "high five"), but the dataset has about 52,000 jokes, so false drops cost nothing.
+
+# Mild swearing the library may miss
+damn
+damned
+hell
+crap
+crappy
+piss
+pissed
+sucks
+screwed
+
+# Sex and bodies
+sex
+sexy
+sexual
+naked
+nude
+nudist
+boob
+boobs
+breast
+breasts
+bra
+condom
+condoms
+viagra
+porn
+horny
+erection
+virgin
+stripper
+strippers
+hooker
+hookers
+prostitute
+orgasm
+penis
+vagina
+testicle
+testicles
+balls
+nuts
+butt
+booty
+pregnant
+foreplay
+
+# Alcohol, drugs, smoking
+beer
+beers
+wine
+vodka
+whiskey
+drunk
+drunken
+hangover
+bar
+bartender
+weed
+marijuana
+stoned
+cocaine
+heroin
+meth
+cigarette
+cigarettes
+smoke
+smoking
+pot
+high
+
+# Violence and dark topics
+kill
+killed
+killing
+murder
+murdered
+dead
+death
+die
+died
+suicide
+gun
+guns
+shoot
+shot
+bomb
+terrorist
+funeral
+cancer
+abortion
+rape
+abuse
+holocaust
+nazi
+hitler
+
+# Religion, politics and groups (avoid stereotypes)
+jesus
+god
+muslim
+jewish
+jew
+christian
+catholic
+priest
+nun
+rabbi
+trump
+obama
+biden
+democrat
+republican
+mexican
+chinese
+asian
+african
+black
+white
+blonde
+gay
+lesbian
+fat
+ugly
+retarded
+dumb
+midget
+
+# Relationship jokes that often punch down
+wife
+wives
+husband
+girlfriend
+boyfriend
+mother-in-law
+divorce
+ex
+
+# Added 14 Dec 2026 after reading 800 jokes: crude, toilet, drug,
+# stereotype and disability jokes that got past the first list
+ass
+shit
+whore
+pornstar
+handjob
+masturbating
+masterbating
+pecker
+weener
+fart
+farts
+farty
+poop
+constipated
+constipation
+laxative
+urinal
+pee
+drug
+drugs
+dealer
+stoner
+sexiest
+lover
+tinder
+mexicans
+irish
+irishman
+paddy
+jews
+amish
+jehovah
+islam
+north korea
+coronavirus
+covid
+deaf
+dyslexic
+hypochondriac
+tumor
+no legs
+left side
+bowels
+nazis
+sugar daddy
+offender
+cannibal
+eskimos
+guillotine
