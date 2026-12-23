@@ -68,7 +68,7 @@ h1 {
 .say { display: grid; grid-template-columns: 2.6rem 1fr; gap: .6rem; align-items: start; }
 .say.kid { grid-template-columns: 1fr 2.6rem; }
 .say.kid .who { grid-column: 2; grid-row: 1; }
-.bubble { background: var(--paper); color: var(--ink); border-radius: 4px 16px 16px 16px; padding: .7rem .95rem; font: 500 1.25rem/1.4 var(--display); }
+.bubble { background: #fbfaf6; color: #1c2126; border-radius: 4px 16px 16px 16px; padding: .7rem .95rem; font: 500 1.25rem/1.4 var(--display); }
 .say.kid .bubble { grid-column: 1; grid-row: 1; border-radius: 16px 4px 16px 16px; justify-self: end; background: #fff7dc; color: #2a2420; font-size: 1.1rem; }
 .say.kid.leo .bubble { background: #eef0f2; }
 
@@ -102,7 +102,7 @@ footer p { margin: 0 0 .75rem; }
 /* Your call */
 .call { margin-top: 1.4rem; }
 .ask { font: 800 1.35rem/1.2 var(--display); margin: 0 0 .7rem; }
-.picks { display: grid; grid-template-columns: repeat(3, 1fr); gap: .6rem; }
+.picks { display: grid; grid-template-columns: 1fr 1fr; gap: .8rem; }
 .picks button {
   font: 800 clamp(1.2rem, 5vw, 1.5rem)/1 var(--display); color: #1d1a0f; background: var(--yellow);
   border: 0; border-radius: 14px; padding: 1.15rem .5rem 1.05rem; cursor: pointer; box-shadow: 0 5px 0 var(--yellow-dark);
@@ -114,11 +114,10 @@ footer p { margin: 0 0 .75rem; }
 .case { margin-top: 1.4rem; background: #fffaf0; color: #2b2118; border-radius: 6px 14px 14px 14px; padding: 1.2rem 1.25rem 1.1rem; box-shadow: 0 3px 0 rgba(0,0,0,.22); animation: file .35s ease-out both; }
 .case-top { display: flex; align-items: center; gap: 1rem; }
 .stamp { margin: 0; font: 800 1.7rem/1 var(--display); border: 4px solid; border-radius: 8px; padding: .4rem .8rem .35rem; transform: rotate(-5deg); animation: stamp .4s .12s ease-in both; }
-.fact .stamp { color: #1f6b41; } .fib .stamp { color: #a92a1d; } .joke .stamp { color: #7a5200; }
+.fact .stamp { color: #1f6b41; } .fib .stamp { color: #a92a1d; }
 .verdict { margin: 0; font: 800 1.15rem/1.2 var(--display); }
 .case h3 { margin: 1.1rem 0 .2rem; font: 700 .95rem/1.3 var(--body); color: #6b5b45; }
 .on-file { margin: 0; font: 500 1.25rem/1.35 var(--display); }
-.case-top + .on-file { margin-top: 1.1rem; }
 .why { margin: .9rem 0 0; } .why s { color: #7c6d59; }
 .sources { margin: .9rem 0 0; font-size: .95rem; overflow-wrap: anywhere; }
 .log-line { margin: .6rem 0 0; font-size: .88rem; line-height: 1.45; color: #6b5b45; }

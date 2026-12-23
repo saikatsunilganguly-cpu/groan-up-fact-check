@@ -107,6 +107,9 @@ def create_app(checker: FactChecker | None = None, limits: Limits | None = None,
     async def security_headers(request: Request, call_next):
         response = await call_next(request)
         response.headers.update(HEADERS)
+        # Browsers must ask before reusing a saved copy, or visitors keep seeing the page
+        # from before an update. Unchanged files still come back as a quick 304.
+        response.headers.setdefault("Cache-Control", "no-cache")
         return response
 
     def visitor(request: Request) -> str:
