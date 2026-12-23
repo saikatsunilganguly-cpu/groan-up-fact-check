@@ -11,3 +11,5 @@ services:
         value: zai-org/GLM-5.4
       - key: DAILY_MODEL_CAP
         value: "300"
+      - key: CLIENT_IP_HEADER
+        value: CF-Connecting-IP  # Render's proxy addresses change between requests

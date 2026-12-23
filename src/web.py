@@ -94,6 +94,8 @@ def create_app(checker: FactChecker | None = None, limits: Limits | None = None,
     limits = limits or Limits(int(os.environ.get("REQUESTS_PER_MINUTE", "10")),
                               int(os.environ.get("DAILY_MODEL_CAP", "500")))
     hops = int(os.environ.get("TRUSTED_PROXY_HOPS", "0")) if proxy_hops is None else proxy_hops
+    # A header the hosting platform sets itself and overwrites if a caller sends it.
+    ip_header = os.environ.get("CLIENT_IP_HEADER", "")
     offline = FactChecker(facts=checker.facts, api_key="")
     facts = {f["id"]: f for f in checker.facts}
     jokes = json.loads(JOKES.read_text(encoding="utf-8"))["jokes"]
@@ -108,6 +110,8 @@ def create_app(checker: FactChecker | None = None, limits: Limits | None = None,
         return response
 
     def visitor(request: Request) -> str:
+        if ip_header and request.headers.get(ip_header):
+            return request.headers[ip_header]
         chain = [p.strip() for p in request.headers.get("x-forwarded-for", "").split(",") if p.strip()]
         if hops and len(chain) >= hops:
             return chain[-hops]  # entries further left can be forged by the caller
