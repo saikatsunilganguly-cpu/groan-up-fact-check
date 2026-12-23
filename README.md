@@ -4,32 +4,38 @@ A dad-joke fact checker that only answers with facts it can verify. It retrieves
 
 Built as a portfolio project on [Nebius Token Factory](https://tokenfactory.nebius.com/), an OpenAI-compatible inference platform.
 
+![The Case File screen: a fact stamped "In the files" with its source and a punchline](docs/case_file.png)
+
 ## How it works
 
 ```
-question ──► keyword retrieval over data/facts.json ──► top facts
+question ──► keyword retrieval over data/facts.json ──► up to 3 facts
                                                           │
-                     hosted model (Token Factory API) ◄───┘
-                     "answer ONLY from these facts, cite the id"
+       no match: refuse, no model call                    ▼
+                                    hosted model picks the fact that answers, or refuses
                                                           │
-                     answer + cited fact id + token usage log
+       checks on the reply (citation, numbers) ◄──────────┘
+                     │
+                     ▼
+  web page: the fact file's own wording + source + a punchline from data/jokes.json
 ```
 
 Design choices:
 
-- **Grounded answers.** The model sees only retrieved facts, and must cite a fact id. A reply without a valid citation is replaced by a refusal. A reply containing a number the cited facts don't contain is replaced by the facts word for word.
-- **Known limit.** Those checks cover citations and numbers only. A wrong claim made purely in words could still get through.
-- **Every fact has a source.** The test suite fails if a fact is added without one.
-- **Budget guard.** A request cap stops the app before free credits run out.
-- **Offline mode.** Without an API key the app still runs with no spend. It shows the closest matching fact and says it can't check whether that answers the question.
-- **Measured.** `src/evaluate.py` reports retrieval accuracy and, online, answer accuracy across direct, paraphrased, false-premise and out-of-scope (trick) questions, and writes `docs/eval_results.md`.
+- **The model never writes the facts you see on the web page.** It chooses which fact answers; the page shows that fact word for word. The command-line version does show the model's reply, after the checks below.
+- **Checks on every reply.** No valid citation means a refusal. A number missing from the cited fact means the fact is shown word for word.
+- **Known limits.** The model can still pick a fact that doesn't answer the question, and in the command line a wrong claim made only in words could get through. Keyword retrieval misses rewordings such as "Which world is the biggest?". The same question can get a slightly different verdict on different runs.
+- **Spending limits.** A daily cap on model calls, a per-visitor rate limit, and a cache of repeat questions. They are held in memory and reset on restart, so they are not a substitute for a provider-side limit.
+- **Every fact has a source link**, and the tests fail if one is added without it.
+- **Practice mode.** Without an API key the app runs with no spend and labels the closest match as unchecked.
+- **Accessibility.** Animation follows the system's reduced-motion setting and has an on-page switch; results are announced to screen readers. Not yet tested with a screen reader or audited.
 
 ## Quick start
 
 ```bash
 git clone https://github.com/saikatsunilganguly-cpu/groan-up-fact-check.git
 cd groan-up-fact-check
-pip install -r requirements.txt
+pip install -r requirements-dev.txt
 
 # Offline mode (no credits used)
 python src/fact_checker.py
@@ -43,10 +49,22 @@ python src/fact_checker.py
 
 Never commit your API key. Keep it in an environment variable. `.gitignore` already excludes `.env` files.
 
+## Web app
+
+```bash
+uvicorn web:app --app-dir src
+```
+
+Then open http://127.0.0.1:8000. Settings are listed in [.env.example](.env.example).
+
+### Deploy
+
+`render.yaml` and `Dockerfile` describe a Render web service: create a Blueprint from this repository and enter `NEBIUS_API_KEY` in the dashboard. After deploying, check `/healthz`, ask one question, and confirm that rate limiting applies per visitor (`TRUSTED_PROXY_HOPS`).
+
 ## Tests and evaluation
 
 ```bash
-python -m pytest -q tests          # unit tests, no network
+python -m pytest -q tests          # no model calls; browser tests need: playwright install chromium
 python src/evaluate.py             # offline retrieval accuracy
 python src/evaluate.py --online --max-requests 60   # adds answer accuracy (uses credits, capped by --max-requests)
 ```
@@ -58,7 +76,10 @@ Results: see [docs/eval_results.md](docs/eval_results.md).
 ```
 data/facts.json            verified facts with sources
 data/eval_questions.json   labelled questions for evaluation
-src/fact_checker.py        retrieval, model call, budget guard, CLI
+src/fact_checker.py        retrieval, model call, reply checks, CLI
+src/web.py                 web server, limits, cache
+web/                       Case File page (HTML, CSS, JavaScript)
+data/jokes.json            punchlines, kept apart from facts
 src/evaluate.py            accuracy report
 tests/                     unit tests
 docs/                      evaluation results and notes
@@ -67,7 +88,7 @@ docs/                      evaluation results and notes
 ## Roadmap
 
 - Add more facts, each with a source, reviewed before publishing.
-- Add a web front end and a spoken demo.
+- Add a spoken demo.
 - Compare two or three models on the same evaluation set and report cost per correct answer.
 
 ## Licence

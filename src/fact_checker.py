@@ -126,7 +126,7 @@ class FactChecker:
         if self._client is None:
             from openai import OpenAI  # imported lazily so offline mode needs no SDK
             self._client = OpenAI(base_url=os.environ.get("TOKEN_FACTORY_BASE_URL", DEFAULT_BASE_URL),
-                                  api_key=self.api_key)
+                                  api_key=self.api_key, timeout=20, max_retries=1)
         return self._client
 
     def answer(self, question: str) -> Answer:
@@ -156,7 +156,7 @@ class FactChecker:
                 {"role": "system", "content": system},
                 {"role": "user", "content": f"Verified facts:\n{context}\n\nQuestion: {question}"},
             ],
-            max_tokens=400,
+            max_tokens=800,  # reasoning models spend part of this before replying
             temperature=0.2,
         )
         u = getattr(resp, "usage", None)
