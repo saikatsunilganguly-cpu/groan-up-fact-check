@@ -2,9 +2,11 @@ import sys
 from pathlib import Path
 from types import SimpleNamespace
 
+import pytest
+
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "src"))
 
-from fact_checker import FactChecker, load_facts, retrieve, BudgetExceeded  # noqa: E402
+from fact_checker import FactChecker, load_facts, retrieve, BudgetExceeded, REFUSAL  # noqa: E402
 
 
 class FakeClient:
@@ -42,11 +44,11 @@ def test_retrieve_returns_nothing_for_unrelated_question():
     assert retrieve("zebra quantum tax law", load_facts()) == []
 
 
-def test_offline_mode_returns_verified_fact_without_network():
+def test_offline_mode_returns_the_related_fact_without_network():
     checker = FactChecker(api_key="")
     result = checker.answer("Do octopuses have hearts?")
     assert result.mode == "offline"
-    assert result.verified
+    assert result.fact_ids == ["f002"]
     assert "three hearts" in result.text
 
 
@@ -132,3 +134,67 @@ def test_false_premise_is_corrected_by_the_cited_fact():
 
 def test_sources_are_urls():
     assert all(f["source"].startswith("https://") for f in load_facts())
+
+
+def _online(reply: str) -> FactChecker:
+    return FactChecker(api_key="x", client=FakeClient(reply))
+
+
+@pytest.mark.parametrize("question", [
+    "How many moons does Mars have?",
+    "How fast does light travel?",
+    "Do dolphins have hearts?",
+    "How many legs does an octopus have?",
+    "How many bones does a shark have?",
+])
+def test_offline_mode_never_marks_a_keyword_match_as_verified(question):
+    result = FactChecker(api_key="").answer(question)
+    assert not result.verified
+    assert "can't check" in result.text
+
+
+@pytest.mark.parametrize("reply", [
+    "Octopuses have nine hearts [f002].",
+    "Octopuses have 9 hearts [f002].",
+])
+def test_reply_with_a_wrong_number_is_replaced_by_the_fact(reply):
+    result = _online(reply).answer("How many hearts does an octopus have?")
+    assert "Octopuses have three hearts." in result.text
+    assert "nine" not in result.text and "9" not in result.text
+
+
+@pytest.mark.parametrize("reply", [
+    "Octopuses have nine hearts.",
+    "Octopuses have eight legs [f999].",
+    "Octopuses have three hearts [f002] and lay eggs [f999].",
+])
+def test_reply_without_a_valid_citation_is_not_shown(reply):
+    result = _online(reply).answer("How many hearts does an octopus have?")
+    assert result.text == REFUSAL
+    assert not result.verified
+    assert result.fact_ids == []
+
+
+def test_curly_apostrophe_refusal_is_not_verified():
+    result = _online("I can\u2019t verify that one yet [f002].").answer("octopus hearts")
+    assert not result.verified
+
+
+@pytest.mark.parametrize("question,reply", [
+    ("How many bones are in a skeleton?", "An adult human skeleton has 206 bones [f001]. No bones about it!"),
+    ("Do octopuses have two hearts?", "Nope, octopuses have 3 hearts [f002]."),
+    ("How long does sunlight take to reach Earth?", "About eight minutes and twenty seconds [f006]."),
+])
+def test_correct_replies_keep_their_wording(question, reply):
+    result = _online(reply).answer(question)
+    assert result.text == reply and result.verified
+
+
+def test_online_evaluation_without_a_key_stops_before_writing_results(monkeypatch):
+    import evaluate
+
+    monkeypatch.delenv("NEBIUS_API_KEY", raising=False)
+    monkeypatch.setattr(evaluate.RESULTS.__class__, "write_text",
+                        lambda *a, **k: pytest.fail("results file was written"))
+    with pytest.raises(SystemExit, match="NEBIUS_API_KEY"):
+        evaluate.run(online=True, max_requests=1)

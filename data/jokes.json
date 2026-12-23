@@ -1,0 +1,25 @@
+{
+  "note": "Punchlines shown under a fact. Wordplay only: no numbers and no new factual claims.",
+  "jokes": {
+    "f001": ["No bones about it.", "I find that very humerus.", "You could say I boned up on that."],
+    "f002": ["So never call an octopus half-hearted.", "That is a lot of love to give.", "I looked it up with all my heart. Theirs beat me."],
+    "f003": ["Flamboyant? They own the word.", "Fancy name for people who stand around in pink.", "I would join, but I cannot pull off the outfit."],
+    "f004": ["That news is very a-peel-ing.", "The banana split the vote.", "I slipped that one past you."],
+    "f005": ["And you thought your Monday was long.", "Venus should really get a better calendar.", "Imagine waiting for that weekend."],
+    "f006": ["So the sunshine is always a bit late. Relatable.", "A long commute, and still so bright.", "I would explain more, but it would just go over your head."],
+    "f007": ["Water really knows how to take up space when it chills.", "Even water spreads out on a cold day. So do I.", "That is one cool fact."],
+    "f008": ["Lightning never got the memo.", "Shocking, I know.", "Some jokes strike again too. You are welcome."],
+    "f009": ["Banff-tastic.", "Canada really parked that one early.", "I have a park joke, but it needs more trail and error."],
+    "f010": ["Finally, a square deal.", "Nature thought outside the circle.", "Block party at the wombat house."],
+    "f011": ["Sharks have been making waves a very long time.", "Trees are the new kids. Leaf them alone.", "That fact has real bite."],
+    "f012": ["That is otterly adorable.", "Holding hands: significant otter edition.", "No drifting apart in this family."],
+    "f013": ["Inboxes have never been the same.", "I hope someone wrote back.", "Reply all was only a matter of time."],
+    "f014": ["Big deal. Literally.", "Jupiter does not need to planet. It just is.", "Nobody tells Jupiter to move over."],
+    "f015": ["So gossip really travels at the pool.", "Sounds fishy, but there it is.", "I heard it through the wave-vine."],
+    "f016": ["The tooth, the whole tooth, and nothing but the tooth.", "Something to chew on.", "Brush up on your facts."],
+    "f017": ["Peanuts have been living a double life.", "That is nuts. Or rather, it is not.", "Shell of a revelation."],
+    "f018": ["So stop squinting up there.", "That myth just hit a wall.", "I moon-t to tell you sooner."],
+    "f019": ["Half asleep and still smarter than me before coffee.", "Talk about sleeping on a problem, partly.", "I do that in meetings."],
+    "f020": ["Now that is crystal clear. Or not.", "I can see right through it.", "A shattering revelation."]
+  }
+}
