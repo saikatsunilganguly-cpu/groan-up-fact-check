@@ -109,7 +109,6 @@ footer p { margin: 0 0 .75rem; }
 .bar { display: flex; justify-content: space-between; align-items: center; gap: 1rem; }
 .bar[hidden], .call[hidden], .big[hidden] { display: none; }
 .bar p { margin: 0; font-size: .95rem; color: var(--on-wall-muted); font-variant-numeric: tabular-nums; }
-.bar .storm { font: inherit; font-size: .85rem; color: var(--on-wall-muted); background: none; border: 1px solid rgba(255,255,255,.35); border-radius: 999px; padding: .3rem .75rem; min-height: 2rem; cursor: pointer; white-space: nowrap; }
 .pips { list-style: none; display: flex; gap: .45rem; margin: 0; padding: 0; }
 .pips li { width: 1.5rem; height: .5rem; border-radius: 99px; background: rgba(255,255,255,.18); }
 .pips .now { background: #fff; }
