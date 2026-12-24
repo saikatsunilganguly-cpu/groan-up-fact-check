@@ -176,3 +176,15 @@ def test_ask_nova_keeps_the_family_in_view_on_a_phone(open_page, fake_client):
     ask(page, "Do octopuses have hearts?")
     expect(page.locator("#stamp")).to_have_text("File found")
     expect(page.locator("#scene")).to_be_in_viewport(ratio=0.9)
+
+
+@pytest.mark.parametrize("width,height", [(375, 667), (850, 860), (1024, 640), (1366, 768)])
+def test_folded_newspaper_never_covers_play(open_page, fake_client, width, height):
+    page = open_page(fake_client(), path="/")
+    page.set_viewport_size({"width": width, "height": height})
+    play = page.locator("#start").bounding_box()
+    paper = page.locator("#pick-up").bounding_box()
+    apart = (paper["y"] >= play["y"] + play["height"] or paper["y"] + paper["height"] <= play["y"]
+             or paper["x"] >= play["x"] + play["width"] or paper["x"] + paper["width"] <= play["x"])
+    assert apart
+
