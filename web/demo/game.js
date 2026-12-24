@@ -8,6 +8,7 @@
   const JOKE_AFTER = 3; // Dad interrupts with a joke after this many rounds
   const scene = window.GroanScene;
   const audio = new Audio(); // reused for every line: phones only allow sound from an element a tap started
+  document.addEventListener("tv", (e) => { audio.muted = !e.detail.voice; }); // the TV's Voice key
   let rounds = [], checker = "", reactions = null;
   let hand = [], joke = null, at = 0, score = 0, run = 0, timer = null;
   const seen = new Set();

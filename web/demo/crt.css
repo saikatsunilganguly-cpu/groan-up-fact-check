@@ -80,7 +80,8 @@ body { background-color: #15110f; }
 
 /* Playing on a phone: trim the set's top and control panel, not the picture, so a long file fits above Next. */
 @media (max-width: 30rem) and (max-height: 52rem) {
-  .playing .crt .room, .scene#scene.crt .room { margin: -11% 0 -19% -2%; }
+  .playing .crt .room { margin: -11% 0 -19% -2%; }
+  .playing .crt .keys { display: none; }
   .playing .bar, .playing .call, .playing #reveal { scroll-margin-top: calc(56vw + 1.25rem); }
   .playing .case { margin-top: .5rem; padding: .7rem .9rem; }
   .playing .case h3 { margin-top: .4rem; }
@@ -113,4 +114,42 @@ body { background-color: #15110f; }
 /* On a phone the set stays on top, on a solid band, so words go cleanly under it and never around it. */
 @media (max-width: 35.99rem) {
   .playing .scene#scene.crt, main > #scene.crt { box-shadow: 0 0 0 50vw var(--wall); clip-path: inset(-.5rem -50vw); }
+}
+
+/* The keys on the front of the set. */
+.crt .keys { position: absolute; z-index: 3; display: flex; gap: 1.2%; padding: .5% 1%; box-sizing: border-box; transform-origin: 0 0; container-type: size;
+  background: linear-gradient(#1d1c19, #121210); border-radius: 4px; box-shadow: inset 0 1px 0 rgba(255,255,255,.08), inset 0 -2px 4px rgba(0,0,0,.6); }
+.crt .keys button { flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6cqh; min-width: 0; min-height: 0; margin: 0; padding: 0;
+  font: 700 max(.5rem, 26cqh)/1 system-ui, sans-serif; letter-spacing: .04em; text-transform: uppercase; white-space: nowrap; color: #d9d3c2; cursor: pointer;
+  background: linear-gradient(#3a3833, #24231f); border: 1px solid #070706; border-radius: 3px; box-shadow: inset 0 1px 0 rgba(255,255,255,.18), 0 2px 0 #050504; }
+.crt .keys button:hover { background: linear-gradient(#48453f, #2d2b26); }
+.crt .keys button:active { transform: translateY(2px); box-shadow: inset 0 1px 0 rgba(255,255,255,.1); }
+.crt .keys button:focus-visible { outline: 2px solid #f0b929; outline-offset: 1px; }
+.crt .keys i { width: max(4px, 12cqh); aspect-ratio: 1; border-radius: 50%; background: #4a2a22; }
+.crt .keys button[aria-pressed="true"] i { background: #ff5a3c; box-shadow: 0 0 6px 1px rgba(255,90,60,.8); }
+.crt .keys button[data-key="colour"] i { background: conic-gradient(#ff5a3c, #f0b929, #4fd1a5, #4aa8ff, #ff5a3c); }
+
+/* What the keys do to the picture. The stamp stays readable even with the set off. */
+.crt.tone-bw .picture { filter: grayscale(1) contrast(1.1); }
+.crt.tone-sepia .picture { filter: sepia(.85) contrast(1.05); }
+.crt.nolines .glass { background: radial-gradient(ellipse 55% 28% at 26% 10%, rgba(255,255,255,.13), rgba(255,255,255,0) 70%), radial-gradient(ellipse at center, rgba(0,0,0,0) 58%, rgba(0,0,0,.55) 100%); }
+.crt.nolines .static, .crt.nolines .tear, .crt.off .static, .crt.off .tear { display: none; }
+.crt .picture { transition: scale .28s ease-in, opacity .1s linear .24s; }
+.crt.off .picture { scale: 1 0; opacity: 0; }
+@media (prefers-reduced-motion: reduce) { .crt .picture { transition: none; } }
+
+/* The big room sits behind the page, so it has to be lifted to take clicks. */
+@media (min-width: 62rem) and (min-height: 38rem) {
+  #scene.crt, .playing .stage #scene.crt, .stage .scene#scene.crt, main > #scene.crt { z-index: 0; }
+  header, .bar, .play-area, footer, main > .desk, main > .back { position: relative; z-index: 1; }
+}
+
+/* Before a game on a phone, leave room under the set for its keys. */
+@media (max-width: 30rem) {
+  body:not(.playing) .crt .room { margin-bottom: -3%; }
+}
+/* A short phone: trim above the set and slim Play, so the keys and the folded paper both show. */
+@media (max-width: 30rem) and (max-height: 52rem) {
+  body:not(.playing) .crt .room { margin: -12% 0 -4% -2%; }
+  body:not(.playing) #start { padding-block: .55rem; }
 }
