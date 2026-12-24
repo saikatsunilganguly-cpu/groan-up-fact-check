@@ -24,7 +24,7 @@
   const CLIPS = ["idle", "talk", "wait", "amazed", "groan", "laugh", "check", "cringe"];
 
   const vids = {};
-  let current = null, still = false, held = false, box = null, screen = null, picture = null, room = null, mark = null;
+  let current = null, still = false, held = false, box = null, screen = null, picture = null, room = null, mark = null, keys = null;
 
   // A big screen gets the whole room; a phone gets the close-up. Same TV, same picture.
   const roomy = () => (root.matchMedia && root.matchMedia("(min-width: 62rem) and (min-height: 38rem)").matches)
@@ -40,6 +40,7 @@
       set.src = geo.src; set.width = geo.w; set.height = geo.h;
       screen.style.width = `${geo.vw}px`;
       screen.style.height = `${geo.vh}px`;
+      if (keys) keys.place(geo.src, geo.w, geo.h);
     }
     screen.style.transform = `scale(${room.clientWidth / geo.w}) matrix3d(${geo.m})`;
   }
@@ -48,15 +49,17 @@
     box = el;
     still = root.matchMedia && root.matchMedia("(prefers-reduced-motion: reduce)").matches;
     el.classList.add("film", "crt");
-    el.setAttribute("role", "img");
+    el.setAttribute("role", "group");
     el.setAttribute("aria-label", "Dad in a bucket hat and plaid shirt holds his World's Okayest Dad mug in the living room; Nova and Leo sit on the couch.");
     el.innerHTML = `<div class="room"><div class="screen"><div class="picture"><img src="video/hub.webp${V}" alt="" width="1280" height="720"></div>` +
       `<div class="static"></div><div class="tear"></div><div class="glass"></div></div>` +
       `<img class="set" alt=""></div>`;
+    keys = null;
     room = el.querySelector(".room");
     screen = el.querySelector(".screen");
     picture = el.querySelector(".picture");
     geo = null;
+    keys = root.TvKeys ? root.TvKeys.mount(el, room) : null;
     fit();
     if (root.ResizeObserver) new ResizeObserver(fit).observe(room); 
     root.addEventListener("resize", fit);
