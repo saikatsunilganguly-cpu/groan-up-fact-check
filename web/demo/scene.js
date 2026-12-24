@@ -16,8 +16,8 @@
   const PAUSE = 1100;   // the wait for Nova when there is no tablet clip
   const V = "?v=film2";
   // Clips that exist. Add a name here once web/demo/video/<name>.mp4 is in place.
-  // "check" (Nova and her tablet) and "cringe" (hood down) have stand-ins until then.
-  const CLIPS = ["idle", "talk", "wait", "amazed", "groan", "laugh"];
+  // "check" and "cringe" play 4 s forward and then backward, so they end on the hub picture.
+  const CLIPS = ["idle", "talk", "wait", "amazed", "groan", "laugh", "check", "cringe"];
 
   const vids = {};
   let current = null, still = false, held = false, box = null, mark = null;
