@@ -164,8 +164,14 @@
     const me = run, r = hand[at], right = pick === r.kind;
     if (right) score++;
     $("call").hidden = true;
-    say("leo", `${STAMP[pick]}. Check it, Nova.`);
-    await sleep(scene.check()); if (me !== run) return;
+    // The bridge to the reveal: Leo asks, then Nova says she is checking while she reads her tablet.
+    const ask = reactions.ask[pick];
+    say("leo", ask.line);
+    await speak(`audio/kids/${ask.id}.mp3`, ask.line); if (me !== run) return;
+    const reply = pickOne(reactions.check);
+    say("nova", reply.line);
+    const looked = sleep(scene.check());
+    await Promise.all([looked, speak(`audio/kids/${reply.id}.mp3`, reply.line)]); if (me !== run) return;
 
     const last = at === hand.length - 1;
     const next = el("button", "big next", last ? "See your score" : "Next round");
