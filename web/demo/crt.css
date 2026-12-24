@@ -38,7 +38,7 @@
 @media (prefers-reduced-motion: reduce) { .crt .static, .crt .tear, .crt.glitch .picture img, .crt.glitch .picture video { animation: none; opacity: revert; } .crt .static, .crt .tear { display: none; } }
 
 /* The same room, blurred and turned down, behind the whole page. */
-body::before { content: ""; position: fixed; inset: 0; z-index: -1; pointer-events: none; background: url("set/backdrop.webp") center / cover no-repeat; }
+body::before { content: ""; position: fixed; inset: 0; z-index: -1; pointer-events: none; background: url("set/backdrop.webp?v=2") center / cover no-repeat; }
 
 /* Panels behind the buttons take the room's dark tone. */
 :root { --wall: #15110f; }
@@ -51,8 +51,14 @@ body { background-color: #15110f; }
 @media (max-width: 30rem) {
   .scene#scene.crt { margin-left: -1.25rem; margin-right: -1.25rem; border-radius: 0; }
   main > #scene.crt { margin-left: -16px; margin-right: -16px; border-radius: 0; }
-  .crt .room { width: 116%; margin-left: -8%; }
+  .crt .room { width: 104%; margin: -3% 0 -7% -2%; }
 }
 @media (max-width: 61.99rem) and (min-height: 34rem) {
   .bar, .call, #reveal { scroll-margin-top: calc(min(80vw, 24rem) + 1rem); }
+}
+
+/* On a laptop the whole set, and the Play button's top, fit without scrolling. */
+@media (min-width: 62rem) {
+  #scene.crt { max-width: max(26rem, calc((100vh - 9rem) * 1.21)); }
+  .scene#scene.crt { margin-left: auto; margin-right: auto; width: 100%; }
 }

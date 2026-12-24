@@ -17,7 +17,7 @@
   const V = "?v=film2";
   // The television: a render with the glass cut out, and the tilt that lays the picture on it.
   // w/h are the render's size, vw/vh the flat screen that m (a CSS matrix3d) bends into place.
-  const SET = {"w": 1400, "h": 1009, "vw": 1000, "vh": 807, "m": "0.5991849,-0.066449316,0,-0.0001618743,0.0086547803,0.6969814,0,5.8168996e-06,0,0,1,0,226.83391,185.17036,0,1"};
+  const SET = {"w": 1400, "h": 1156, "vw": 1000, "vh": 814, "m": "0.70454592,-0.079301608,0,-0.00017114341,0.0062602089,0.80181196,0,3.4133838e-06,0,0,1,0,143.80266,191.85405,0,1"};
   // Clips that exist. Add a name here once web/demo/video/<name>.mp4 is in place.
   // "check" and "cringe" play 4 s forward and then backward, so they end on the hub picture.
   const CLIPS = ["idle", "talk", "wait", "amazed", "groan", "laugh", "check", "cringe"];
@@ -38,7 +38,7 @@
     el.setAttribute("aria-label", "Dad in a bucket hat and plaid shirt holds his World's Okayest Dad mug in the living room; Nova and Leo sit on the couch.");
     el.innerHTML = `<div class="room"><div class="screen"><div class="picture"><img src="video/hub.webp${V}" alt="" width="1280" height="720"></div>` +
       `<div class="static"></div><div class="tear"></div><div class="glass"></div></div>` +
-      `<img class="set" src="set/room.webp?v=1" alt="" width="${SET.w}" height="${SET.h}"></div>`;
+      `<img class="set" src="set/room.webp?v=2" alt="" width="${SET.w}" height="${SET.h}"></div>`;
     room = el.querySelector(".room");
     screen = el.querySelector(".screen");
     picture = el.querySelector(".picture");
