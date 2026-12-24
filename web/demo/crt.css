@@ -3,7 +3,7 @@
    the picture sits behind it, tilted to match. */
 #scene.crt { aspect-ratio: auto; overflow: hidden; border-radius: 18px; background: #0b0c0d; box-shadow: 0 16px 34px rgba(0,0,0,.45); }
 .crt .room { position: relative; width: 100%; }
-.crt .room .set { position: relative; z-index: 2; display: block; width: 100%; height: auto; object-fit: fill; pointer-events: none; }
+#scene.crt .room .set { position: relative; inset: auto; z-index: 2; display: block; width: 100%; height: auto; object-fit: fill; pointer-events: none; }
 .crt .room .screen { position: absolute; top: 0; left: 0; z-index: 1; transform-origin: 0 0; overflow: hidden; background: #060707; line-height: 0; }
 /* A widescreen film on an old squarer tube: thin black bands, nobody cut off. */
 .crt .picture { position: absolute; left: 0; right: 0; top: 50%; aspect-ratio: 3 / 2; transform: translateY(-50%); }
@@ -49,7 +49,8 @@ body { background-color: #15110f; }
 }
 /* On a phone the set fills the width and stays put while you read. */
 @media (max-width: 30rem) {
-  #scene.crt { margin-left: -1.25rem; margin-right: -1.25rem; border-radius: 0; }
+  .scene#scene.crt { margin-left: -1.25rem; margin-right: -1.25rem; border-radius: 0; }
+  main > #scene.crt { margin-left: -16px; margin-right: -16px; border-radius: 0; }
   .crt .room { width: 116%; margin-left: -8%; }
 }
 @media (max-width: 61.99rem) and (min-height: 34rem) {
