@@ -86,3 +86,8 @@ body { background-color: #15110f; }
   .playing .case h3 { margin-top: .4rem; }
   .playing .on-file { font-size: 1rem; line-height: 1.4; }
 }
+
+/* The pinned set never takes more than about half a window, so nothing gets stuck behind it. */
+@media (min-width: 30.01rem) and (max-width: 61.99rem) {
+  .playing .scene#scene.crt, main > #scene.crt { max-width: min(34rem, 52vh); }
+}
