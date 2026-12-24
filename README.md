@@ -16,7 +16,7 @@ AI sounds just as sure when it is wrong. Here you can watch it happen, and see w
   sources each, or says it can't.
 - **A person in between.** Every fib is reviewed as false and suitable for teens before it goes in.
 
-Led by Saikat Sunil Ganguly as a delivery project: [decisions](project/decisions.md) ·
+Built with AI assistance; I own the decisions and review. Led by Saikat Sunil Ganguly as a delivery project: [decisions](project/decisions.md) ·
 [risks](project/risks.md) · [test results](docs/eval_results_current.md) · [charter](project/charter.md)
 
 ## One loop, one cast
