@@ -188,3 +188,11 @@ def test_folded_newspaper_never_covers_play(open_page, fake_client, width, heigh
              or paper["x"] >= play["x"] + play["width"] or paper["x"] + paper["width"] <= play["x"])
     assert apart
 
+
+
+def test_the_set_scrolls_with_the_start_screen(open_page, fake_client):
+    page = open_page(fake_client(), path="/")
+    page.set_viewport_size({"width": 700, "height": 600})
+    before = page.locator("#scene").bounding_box()["y"]
+    page.evaluate("window.scrollBy(0, 200)")
+    assert page.locator("#scene").bounding_box()["y"] < before - 150
