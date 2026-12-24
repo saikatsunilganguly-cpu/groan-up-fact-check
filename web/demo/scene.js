@@ -6,17 +6,24 @@
 //   GroanScene.answer(seconds)   Dad talks and finishes, mouth closed, as the line ends
 //   GroanScene.wait()            the suspense: Dad smirks, the kids think
 //   GroanScene.react(mood)       amazed | groan | cringe | laugh
+//   GroanScene.check()           Nova looks it up; returns how long to wait, in ms
+//   GroanScene.stamp(kind, text) a stamp over the window, clear of the kids; no kind removes it
+//   GroanScene.hold(on)          freeze on the still picture (the page's motion switch)
 (function (root) {
   const LEN = 8;        // every clip is 8 seconds
   const TAIL = 0.4;     // Dad's mouth is closed for the last 0.4 s of the talk clip
+  const CHECK_RATE = 2.5; // the whole tablet clip, fast, so it still ends on the hub picture
+  const PAUSE = 1100;   // the wait for Nova when there is no tablet clip
   const V = "?v=film2";
   // Clips that exist. Add a name here once web/demo/video/<name>.mp4 is in place.
-  const CLIPS = ["idle", "talk", "wait", "amazed", "groan", "laugh"];
+  // "check" and "cringe" play 4 s forward and then backward, so they end on the hub picture.
+  const CLIPS = ["idle", "talk", "wait", "amazed", "groan", "laugh", "check", "cringe"];
 
   const vids = {};
-  let current = null, still = false;
+  let current = null, still = false, held = false, box = null, mark = null;
 
   function mount(el) {
+    box = el;
     still = root.matchMedia && root.matchMedia("(prefers-reduced-motion: reduce)").matches;
     el.classList.add("film");
     el.setAttribute("role", "img");
@@ -38,10 +45,11 @@
   }
 
   function show(name, at = 0, loop = false) {
-    const v = vids[name];
+    const v = held ? null : vids[name];
     const old = current && vids[current];
     if (!v) { if (old) { old.classList.remove("on"); old.pause(); } current = null; return; }
     v.loop = loop;
+    v.playbackRate = name === "check" ? CHECK_RATE : 1;
     try { v.currentTime = at; } catch (e) { /* not loaded yet: it starts from the beginning */ }
     v.style.zIndex = 2;
     v.classList.add("on");
@@ -64,9 +72,29 @@
   }
   const answer = (seconds) => { const s = answerStart(seconds); show("talk", s.at, s.loops > 0); };
   function react(mood) {
-    const clip = mood === "cringe" ? "groan" : mood; // a cringe uses the groan clip
+    const clip = mood === "cringe" && !CLIPS.includes("cringe") ? "groan" : mood;
     if (CLIPS.includes(clip)) show(clip, 0.35); else idle();
   }
 
-  root.GroanScene = { mount, idle, ask, answer, wait, react, answerStart };
+  function check() {
+    if (!CLIPS.includes("check") || !vids.check || held) return PAUSE;
+    show("check");
+    return (LEN / CHECK_RATE) * 1000;
+  }
+  function stamp(kind, text) {
+    if (mark) mark.remove();
+    mark = null;
+    if (!kind || !box) return;
+    mark = document.createElement("p");
+    mark.className = `onscreen ${kind}`;
+    mark.textContent = text;
+    mark.setAttribute("aria-hidden", "true"); // the card or the announcement says it too
+    box.appendChild(mark);
+  }
+  function hold(on) {
+    held = on;
+    if (on) show(null); else idle();
+  }
+
+  root.GroanScene = { mount, idle, ask, answer, wait, react, check, stamp, hold, answerStart };
 })(typeof window !== "undefined" ? window : globalThis);
