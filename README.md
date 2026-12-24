@@ -119,7 +119,7 @@ The **code** is MIT: see [LICENSE](LICENSE). That licence does **not** cover eve
 |---|---|
 | Voices (`web/demo/audio/`), made with ElevenLabs (elevenlabs.io) on the free plan | Non-commercial use only, with credit |
 | Pictures made with FLUX.1 Kontext [dev] (`art/`, and the scene edited from them) | FLUX.1 [dev] Non-Commercial License |
-| Video clips, made with Google Veo and Gemini Omni | Google's terms |
+| Video clips and storm sound, made with Google Veo and Gemini Omni | Google's terms |
 | Jokes, from shuttie/dadjokes | Apache 2.0 |
 | Fonts | SIL Open Font License |
 
