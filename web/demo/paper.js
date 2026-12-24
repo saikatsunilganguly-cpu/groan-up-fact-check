@@ -18,6 +18,7 @@
   }
   function pickUp() {
     if (!paper.open) paper.showModal();
+    paper.focus({ preventScroll: true });
     fit();
   }
 
