@@ -60,3 +60,8 @@ footer { font-size: .95rem; color: #a9c0c8; align-items: flex-start; display: fl
 @keyframes flip { from { opacity: 0; transform: rotateX(-90deg); } }
 /* One switch for both the system setting and the on-page button: app.js adds .calm. */
 body.calm *, body.calm #nova { animation: none !important; transition: none !important; }
+/* On a phone the family stays put while you read Nova's answer. */
+@media (max-width: 61.99rem) and (min-height: 34rem) {
+  #scene { position: sticky; top: 8px; z-index: 5; box-shadow: 0 0 0 8px #24495a; }
+  #asked, #result { scroll-margin-top: calc(min(56.25vw, 18rem) + 20px); }
+}
