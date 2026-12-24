@@ -23,5 +23,13 @@
  "laugh": [
   {"id": "nova_laugh_1", "kid": "nova", "line": "Okay, that one was funny."},
   {"id": "leo_laugh_1", "kid": "leo", "line": "Ha! Fine, I laughed."}
+ ],
+ "ask": {
+  "fact": {"id": "leo_check_fact", "kid": "leo", "line": "Fact. Check it, Nova."},
+  "fib": {"id": "leo_check_fib", "kid": "leo", "line": "Fib. Check it, Nova."}
+ },
+ "check": [
+  {"id": "nova_check_1", "kid": "nova", "line": "Hang on, let me check."},
+  {"id": "nova_check_2", "kid": "nova", "line": "Just a minute, checking."}
  ]
 }
