@@ -1,39 +1,66 @@
-/* "Why Dad fibs", printed as the front page of the family's newspaper.
-   It stays in the game's own column, so it never lies over the TV. */
-section.more.paper {
-  container-type: inline-size; box-sizing: border-box; width: 100%; max-width: 27rem; margin: 2rem auto; padding: .8rem 1rem 1.1rem;
-  color: #1f1b14; border: 0; border-radius: 1px; transform: rotate(-1.2deg);
+/* "Why Dad fibs", the front page of the family's newspaper. Folded on the floor until picked up. */
+dialog.paper {
+  container-type: inline-size; box-sizing: border-box; position: fixed; inset: auto; margin: 0; width: 31rem; max-width: none; max-height: none; overflow: visible;
+  padding: .7rem 1rem .9rem; transform-origin: 0 0; color: #1f1b14; border: 0; border-radius: 1px;
   background:
-    linear-gradient(180deg, transparent 49.4%, rgba(90,70,40,.16) 49.8%, rgba(255,255,255,.5) 50.2%, transparent 51%),
     radial-gradient(ellipse at 50% 0, rgba(255,255,255,.5), rgba(255,255,255,0) 60%),
     repeating-linear-gradient(0deg, rgba(80,60,30,.04) 0 1px, transparent 1px 3px), #e6dfca;
   box-shadow: inset 0 0 40px rgba(110,85,40,.32), 3px 4px 0 #cfc6ab, 6px 8px 0 #b9b096, 0 18px 30px rgba(0,0,0,.6);
-  font-family: Georgia, "Times New Roman", serif; text-shadow: none;
+  font-family: Georgia, "Times New Roman", serif; text-shadow: none; line-height: 1.4;
 }
+dialog.paper::backdrop { background: transparent; }
 .paper p { max-width: none; }
-.paper .folio { display: flex; justify-content: space-between; gap: .5rem; margin: 0; padding-bottom: .2rem; border-bottom: 1px solid #1f1b14; font-size: .62rem; text-transform: uppercase; letter-spacing: .08em; }
-.paper .masthead { margin: .35rem 0 .3rem; text-align: center; white-space: nowrap; font: 900 11cqi/1 Georgia, "Times New Roman", serif; letter-spacing: -.02em; }
-.paper .dateline { margin: 0 0 .55rem; padding: .2rem 0; text-align: center; border-block: 3px double #1f1b14; font-size: .66rem; text-transform: uppercase; letter-spacing: .1em; }
-.paper h2 { margin: 0; text-align: center; font: 900 9.2cqi/1.02 Georgia, "Times New Roman", serif; text-transform: uppercase; letter-spacing: -.01em; }
-.paper .kicker { margin: .45rem 0 .6rem; padding: .25rem 0; text-align: center; font-style: italic; font-size: 1rem; border-block: 1px solid rgba(31,27,20,.55); }
-.paper .columns { column-count: 2; column-gap: .9rem; column-rule: 1px solid rgba(31,27,20,.35); font-size: .8rem; line-height: 1.38; text-align: justify; hyphens: auto; }
-.paper .columns p { margin: 0 0 .5rem; }
+.paper .put-down { position: absolute; z-index: 1; top: -.1rem; right: .2rem; min-height: 0; margin: 0; padding: .2rem .5rem; font: 700 .65rem/1.2 Georgia, serif; text-transform: uppercase; color: #e6dfca; background: #1f1b14; border: 0; border-radius: 2px; box-shadow: none; cursor: pointer; }
+.paper .folio { display: flex; gap: 1.2rem; margin: 0; padding-bottom: .2rem; border-bottom: 1px solid #1f1b14; font-size: .62rem; text-transform: uppercase; letter-spacing: .08em; }
+.paper .masthead { margin: .25rem 0 .2rem; text-align: center; white-space: nowrap; font: 900 9.5cqi/1 Georgia, "Times New Roman", serif; letter-spacing: -.02em; }
+.paper .dateline { margin: 0 0 .4rem; padding: .15rem 0; text-align: center; border-block: 3px double #1f1b14; font-size: .64rem; text-transform: uppercase; letter-spacing: .1em; }
+.paper h2 { margin: 0; text-align: center; text-wrap: balance; font: 900 6.6cqi/1.04 Georgia, "Times New Roman", serif; text-transform: uppercase; }
+.paper .kicker { margin: .35rem 0 .45rem; padding: .15rem 0; text-align: center; font-style: italic; font-size: .9rem; border-block: 1px solid rgba(31,27,20,.55); }
+.paper .columns { column-count: 2; column-gap: .9rem; column-rule: 1px solid rgba(31,27,20,.35); font-size: .82rem; line-height: 1.35; text-align: justify; hyphens: auto; }
+.paper .columns p { margin: 0 0 .4rem; }
 .paper .columns > p:first-of-type::first-letter { float: left; margin: .05em .08em 0 0; font-weight: 900; font-size: 3.1em; line-height: .82; }
-.paper .photo { margin: 0 0 .5rem; }
-.paper .photo img { display: block; width: 100%; height: auto; filter: grayscale(1) contrast(1.2) sepia(.2); border: 1px solid #1f1b14; }
-.paper .photo figcaption { margin-top: .2rem; font-size: .66rem; font-style: italic; line-height: 1.25; text-align: left; }
-.paper .inside { margin: .5rem 0 0; padding-top: .25rem; border-top: 3px double #1f1b14; font-weight: 900; font-size: .72rem; text-transform: uppercase; letter-spacing: .12em; }
-.paper .cast { grid-template-columns: repeat(3, 1fr); gap: 0; margin: .4rem 0 .6rem; }
+.paper .photo { margin: 0 0 .4rem; }
+.paper .photo img { display: block; width: 100%; height: 8rem; object-fit: cover; object-position: 50% 22%; filter: grayscale(1) contrast(1.2) sepia(.2); border: 1px solid #1f1b14; }
+.paper .photo figcaption { margin-top: .15rem; font-size: .66rem; font-style: italic; line-height: 1.25; text-align: left; }
+.paper .inside { margin: .2rem 0 0; padding-top: .2rem; border-top: 3px double #1f1b14; font-weight: 900; font-size: .68rem; text-transform: uppercase; letter-spacing: .12em; }
+.paper .cast { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0; margin: .3rem 0 .55rem; }
 .paper .cast div { display: block; padding: 0 .5rem; border-left: 1px solid rgba(31,27,20,.35); }
 .paper .cast div:first-child { border-left: 0; padding-left: 0; }
-.paper .cast dt { display: flex; align-items: center; gap: .35rem; margin-bottom: .2rem; font: 900 .85rem/1 Georgia, serif; }
-.paper .cast img { width: 26px; height: 26px; filter: grayscale(1) contrast(1.15); }
-.paper .cast dd { font-size: .72rem; line-height: 1.3; }
+.paper .cast dt { display: flex; align-items: center; gap: .35rem; margin-bottom: .15rem; font: 900 .82rem/1 Georgia, serif; }
+.paper .cast img { width: 24px; height: 24px; border-radius: 50%; filter: grayscale(1) contrast(1.15); }
+.paper .cast dd { margin: 0; font-size: .7rem; line-height: 1.28; }
 .paper .classified { margin: 0; border: 2px solid #1f1b14; outline: 1px solid #1f1b14; outline-offset: 2px; text-align: center; }
-.paper .classified a { display: block; padding: .55rem .5rem; color: #1f1b14; font-weight: 900; font-size: .82rem; text-transform: uppercase; letter-spacing: .06em; text-decoration: none; }
+.paper .classified a { display: block; padding: .4rem .5rem; color: #1f1b14; font-weight: 900; font-size: .8rem; text-transform: uppercase; letter-spacing: .06em; text-decoration: none; }
 .paper .classified a:hover, .paper .classified a:focus-visible { background: #1f1b14; color: #e6dfca; }
+@media (max-width: 34rem) { dialog.paper { width: 23rem; } .paper .folio { gap: .6rem; font-size: .56rem; } }
+
+/* Folded on the floor. */
+button.floor-paper {
+  position: fixed; z-index: 7; left: .75rem; right: .75rem; bottom: .4rem; display: flex; align-items: baseline; justify-content: space-between; gap: .6rem; width: auto; min-height: 0; margin: 0; padding: .55rem .8rem;
+  color: #1f1b14; background: repeating-linear-gradient(0deg, rgba(80,60,30,.05) 0 1px, transparent 1px 3px), #e6dfca; border: 0; border-radius: 1px; cursor: pointer;
+  box-shadow: inset 0 0 20px rgba(110,85,40,.3), 0 3px 0 #b9b096, 0 10px 18px rgba(0,0,0,.6); font-family: Georgia, "Times New Roman", serif; text-shadow: none; text-transform: none; letter-spacing: 0;
+}
+.floor-paper .fp-name { font-weight: 900; font-size: 1.15rem; white-space: nowrap; }
+.floor-paper .fp-head, .floor-paper .fp-lines { display: none; }
+.floor-paper .fp-tag { font-size: .66rem; text-transform: uppercase; letter-spacing: .08em; }
+.playing .floor-paper { display: none; }
 
 @media (min-width: 62rem) and (min-height: 38rem) {
-  /* Left edge of the floor, with a clear gap before the set. */
-  section.more.paper { width: calc(100% - 1.5rem); margin: 3.5rem 0 2rem; }
+  /* Portrait, lying flat on the carpet at the left, well clear of the set. */
+  button.floor-paper {
+    left: 6vw; right: auto; bottom: 1.2rem; flex-direction: column; align-items: stretch; justify-content: flex-start; gap: .35rem; width: 12rem; height: 14rem; padding: .7rem .7rem;
+    text-align: center; transform-origin: 50% 100%; transform: perspective(700px) rotateX(46deg) rotate(-9deg); transition: transform .2s ease;
+  }
+  button.floor-paper:hover, button.floor-paper:focus-visible { transform: perspective(700px) rotateX(32deg) rotate(-6deg) translateY(-.5rem); }
+  .floor-paper .fp-name { font-size: 1.3rem; border-bottom: 3px double #1f1b14; padding-bottom: .3rem; }
+  .floor-paper .fp-head { display: block; font-weight: 900; font-size: 1.05rem; text-transform: uppercase; }
+  .floor-paper .fp-lines { display: block; flex: 1; opacity: .45; background: repeating-linear-gradient(0deg, #1f1b14 0 2px, transparent 2px 8px); -webkit-mask: linear-gradient(90deg, #000 46%, transparent 46% 54%, #000 54%); mask: linear-gradient(90deg, #000 46%, transparent 46% 54%, #000 54%); }
+  .floor-paper .fp-tag { padding: .25rem; color: #e6dfca; background: #1f1b14; }
+}
+.wrap:has(dialog.paper[open]) .floor-paper, body:has(dialog.paper[open]) .floor-paper { visibility: hidden; }
+
+/* The credits start below the fold and keep clear of the folded paper. */
+footer { padding-bottom: 5rem; }
+@media (min-width: 62rem) and (min-height: 38rem) {
+  body footer { margin-top: 70vh; padding-bottom: 17rem; }
 }
