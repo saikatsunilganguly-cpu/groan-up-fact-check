@@ -1,0 +1,35 @@
+/* Buttons like the rubber keys on a late-80s remote. Used by the game and Ask Nova. */
+:root { --key-grey: #5d6066; --key-red: #b9342b; --key-green: #25754a; --key-amber: #f0b92e; --key-blue: #2d5f9e; }
+
+#start, .picks button, .next, .bar .storm, .ghost, #go, #flip, .samples button, #votes button, #motion {
+  --key: var(--key-grey);
+  color: #fbfaf4; border: 0; text-transform: uppercase; letter-spacing: .06em; text-shadow: 0 -1px 0 rgba(0,0,0,.45);
+  background: radial-gradient(120% 90% at 50% 0%, rgba(255,255,255,.3), rgba(255,255,255,0) 60%), var(--key);
+  box-shadow: inset 0 2px 1px rgba(255,255,255,.28), inset 0 -4px 6px rgba(0,0,0,.38), 0 0 0 3px #0b0b0c, 0 5px 0 3px #0b0b0c, 0 9px 12px 2px rgba(0,0,0,.45);
+  transition: transform .06s, box-shadow .06s;
+}
+#start:active, .picks button:active, .next:active, .bar .storm:active, .ghost:active, #go:active:not(:disabled), #flip:active:not(:disabled), .samples button:active, #votes button:active, #motion:active {
+  transform: translateY(4px);
+  box-shadow: inset 0 2px 1px rgba(255,255,255,.18), inset 0 -2px 4px rgba(0,0,0,.45), 0 0 0 3px #0b0b0c, 0 1px 0 3px #0b0b0c, 0 3px 5px 2px rgba(0,0,0,.4);
+}
+
+/* The big keys: amber to play and move on, green for Fact, red for Fib. */
+#start, .next, #go, #flip { --key: var(--key-amber); color: #221a05; text-shadow: 0 1px 0 rgba(255,255,255,.35); }
+#start { border-radius: 22px; }
+.next { border-radius: 18px; }
+.picks button { border-radius: 16px; color: #fbfaf4; }
+.picks button[data-pick="fact"] { --key: var(--key-green); }
+.picks button[data-pick="fib"] { --key: var(--key-red); }
+.picks button::before { content: ""; display: inline-block; width: .5em; height: .5em; margin-right: .45em; border-radius: 50%; background: currentColor; opacity: .85; vertical-align: .1em; }
+.samples button, #motion, #votes button { --key: var(--key-blue); border-radius: 999px; }
+.bar .storm { border-radius: 999px; font-size: .75rem; }
+
+/* The handset the answer keys sit in. */
+.call, .playing #call {
+  padding: .8rem .9rem 1.2rem; border-radius: 20px;
+  background: repeating-linear-gradient(90deg, rgba(255,255,255,.025) 0 1px, transparent 1px 3px), linear-gradient(175deg, #3a3c41, #1d1e21);
+  box-shadow: inset 0 1px 0 rgba(255,255,255,.18), 0 10px 22px rgba(0,0,0,.45);
+}
+.call .ask { text-transform: uppercase; letter-spacing: .12em; font-size: .95rem; color: #c9ccd2; text-align: center; }
+.call .picks { gap: 1rem; padding: 0 .25rem; }
+.playing .next { box-shadow: inset 0 2px 1px rgba(255,255,255,.28), inset 0 -4px 6px rgba(0,0,0,.38), 0 0 0 3px #0b0b0c, 0 5px 0 3px #0b0b0c, 0 0 0 .7rem var(--wall); }
