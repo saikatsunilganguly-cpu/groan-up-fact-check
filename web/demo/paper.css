@@ -10,18 +10,20 @@ dialog.paper {
 }
 dialog.paper::backdrop { background: transparent; }
 .paper p { max-width: none; }
-.paper .put-down { position: absolute; z-index: 1; top: -.1rem; right: .2rem; min-height: 0; margin: 0; padding: .2rem .5rem; font: 700 .65rem/1.2 Georgia, serif; text-transform: uppercase; color: #e6dfca; background: #1f1b14; border: 0; border-radius: 2px; box-shadow: none; cursor: pointer; }
-.paper .folio { display: flex; gap: 1.2rem; margin: 0; padding-bottom: .2rem; border-bottom: 1px solid #1f1b14; font-size: .62rem; text-transform: uppercase; letter-spacing: .08em; }
+.paper .put-down { min-height: 0; margin: 0 0 0 auto; padding: .15rem .5rem; font: 700 .62rem/1.2 Georgia, serif; text-transform: uppercase; color: #e6dfca; background: #1f1b14; border: 0; border-radius: 2px; box-shadow: none; cursor: pointer; }
+.paper .top { display: flex; align-items: center; gap: .6rem; padding-bottom: .25rem; border-bottom: 1px solid #1f1b14; }
+.paper .folio { display: flex; gap: 1.2rem; margin: 0; font-size: .62rem; text-transform: uppercase; letter-spacing: .08em; }
 .paper .masthead { margin: .25rem 0 .2rem; text-align: center; white-space: nowrap; font: 900 9.5cqi/1 Georgia, "Times New Roman", serif; letter-spacing: -.02em; }
 .paper .dateline { margin: 0 0 .4rem; padding: .15rem 0; text-align: center; border-block: 3px double #1f1b14; font-size: .64rem; text-transform: uppercase; letter-spacing: .1em; }
-.paper h2 { margin: 0; text-align: center; text-wrap: balance; font: 900 6.6cqi/1.04 Georgia, "Times New Roman", serif; text-transform: uppercase; }
+.paper h2 { margin: 0; text-align: center; font: 900 5.7cqi/1.12 Georgia, "Times New Roman", serif; text-transform: uppercase; }
+.paper h2 span { display: block; white-space: nowrap; }
 .paper .kicker { margin: .35rem 0 .45rem; padding: .15rem 0; text-align: center; font-style: italic; font-size: .9rem; border-block: 1px solid rgba(31,27,20,.55); }
 .paper .columns { column-count: 2; column-gap: .9rem; column-rule: 1px solid rgba(31,27,20,.35); font-size: .82rem; line-height: 1.35; text-align: justify; hyphens: auto; }
 .paper .columns p { margin: 0 0 .4rem; }
 .paper .columns > p:first-of-type::first-letter { float: left; margin: .05em .08em 0 0; font-weight: 900; font-size: 3.1em; line-height: .82; }
-.paper .photo { margin: 0 0 .4rem; }
-.paper .photo img { display: block; width: 100%; height: 8rem; object-fit: cover; object-position: 50% 22%; filter: grayscale(1) contrast(1.2) sepia(.2); border: 1px solid #1f1b14; }
-.paper .photo figcaption { margin-top: .15rem; font-size: .66rem; font-style: italic; line-height: 1.25; text-align: left; }
+.paper .photo { margin: 0 0 .5rem; }
+.paper .photo img { display: block; box-sizing: border-box; width: 100%; height: 12rem; object-fit: cover; object-position: 50% 22%; filter: grayscale(1) contrast(1.15) brightness(1.12) sepia(.2); border: 1px solid #1f1b14; }
+.paper .photo figcaption { margin-top: .2rem; font-size: .68rem; font-style: italic; line-height: 1.25; }
 .paper .inside { margin: .2rem 0 0; padding-top: .2rem; border-top: 3px double #1f1b14; font-weight: 900; font-size: .68rem; text-transform: uppercase; letter-spacing: .12em; }
 .paper .cast { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0; margin: .3rem 0 .55rem; }
 .paper .cast div { display: block; padding: 0 .5rem; border-left: 1px solid rgba(31,27,20,.35); }
@@ -32,7 +34,7 @@ dialog.paper::backdrop { background: transparent; }
 .paper .classified { margin: 0; border: 2px solid #1f1b14; outline: 1px solid #1f1b14; outline-offset: 2px; text-align: center; }
 .paper .classified a { display: block; padding: .4rem .5rem; color: #1f1b14; font-weight: 900; font-size: .8rem; text-transform: uppercase; letter-spacing: .06em; text-decoration: none; }
 .paper .classified a:hover, .paper .classified a:focus-visible { background: #1f1b14; color: #e6dfca; }
-@media (max-width: 34rem) { dialog.paper { width: 23rem; } .paper .folio { gap: .6rem; font-size: .56rem; } }
+@media (max-width: 34rem) { dialog.paper { width: 23rem; } .paper .folio { gap: .5rem; font-size: .52rem; letter-spacing: .04em; } .paper .photo img { height: 8.5rem; } }
 
 /* Folded on the floor. */
 button.floor-paper {
@@ -55,8 +57,8 @@ button.floor-paper {
   .floor-paper .fp-name { font-size: 1.3rem; border-bottom: 3px double #1f1b14; padding-bottom: .3rem; }
   .floor-paper .fp-head { display: block; font-weight: 900; font-size: .92rem; line-height: 1.05; text-transform: uppercase; text-wrap: balance; }
   .floor-paper .fp-kicker { display: block; font-style: italic; font-size: .72rem; line-height: 1.2; border-block: 1px solid rgba(31,27,20,.55); padding: .1rem 0; }
-  .floor-paper .fp-story { display: flex; flex: 1; gap: .4rem; min-height: 0; }
-  .floor-paper .fp-story img { width: 50%; height: 100%; object-fit: cover; object-position: 50% 22%; filter: grayscale(1) contrast(1.2) sepia(.2); border: 1px solid #1f1b14; }
+  .floor-paper .fp-story { display: flex; flex-direction: column; flex: 1; gap: .3rem; min-height: 0; }
+  .floor-paper .fp-story img { width: 100%; height: 4.6rem; object-fit: cover; object-position: 50% 22%; filter: grayscale(1) contrast(1.15) brightness(1.12) sepia(.2); border: 1px solid #1f1b14; }
   .floor-paper .fp-lines { flex: 1; opacity: .45; background: repeating-linear-gradient(0deg, #1f1b14 0 2px, transparent 2px 8px); }
   .floor-paper .fp-tag { padding: .25rem; color: #e6dfca; background: #1f1b14; }
 }
@@ -65,4 +67,10 @@ button.floor-paper {
 /* The credits start below the fold and keep clear of the folded paper. */
 @media (min-width: 62rem) and (min-height: 38rem) {
   body footer { margin-top: 70vh; padding-bottom: 17rem; }
+}
+
+dialog.paper:focus { outline: none; }
+/* On a big screen, clear the left side while the paper is held: nothing peeks out from behind it, and the room stays lit. */
+@media (min-width: 62rem) and (min-height: 38rem) {
+  body:has(dialog.paper[open]) :is(header, .bar, .play-area, #start, footer) { visibility: hidden; }
 }
