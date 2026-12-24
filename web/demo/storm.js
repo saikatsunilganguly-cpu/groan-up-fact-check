@@ -1,10 +1,8 @@
 // Rain and thunder for the storm in the window, cut from the sound of one of the Google Flow (Veo) clips.
 // Quiet on purpose: the voices have to stay clear over it.
 const Storm = (() => {
-  const KEY = "storm-off";
   let ctx = null, master = null, timer = 0;
-  let off = false;
-  try { off = localStorage.getItem(KEY) === "1"; } catch (e) { /* storage blocked: start with sound on */ }
+  let off = false; // follows the TV's power key
 
   const FILES = { rain: "audio/storm/rain.mp3", thunder: "audio/storm/thunder.mp3" };
   const sounds = {};
@@ -72,17 +70,16 @@ const Storm = (() => {
     ctx.resume();
   }
 
-  function toggle() {
-    off = !off;
-    try { localStorage.setItem(KEY, off ? "1" : "0"); } catch (e) { /* not remembered, still switches */ }
-    if (off) { if (ctx) ctx.suspend(); } else play();
-    return off;
-  }
+  document.addEventListener("tv", (e) => {
+    off = !e.detail.power;
+    if (!ctx) return;
+    if (off) ctx.suspend(); else ctx.resume();
+  });
 
   document.addEventListener("visibilitychange", () => {
     if (!ctx || off) return;
     if (document.hidden) ctx.suspend(); else ctx.resume();
   });
 
-  return { play, toggle, isOff: () => off, started: () => !!ctx };
+  return { play };
 })();

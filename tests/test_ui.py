@@ -225,6 +225,8 @@ def test_the_set_never_covers_the_reveal(open_page, fake_client, width, height):
 @pytest.mark.parametrize("width", [390, 1366])
 def test_the_tv_keys_really_switch_things(open_page, fake_client, width):
     page = open_page(fake_client(), path="/", width=width)
+    expect(page.locator(".keys button")).to_have_count(3)
+    expect(page.locator("#storm")).to_have_count(0)
     tv = page.locator("#scene")
 
     def key(name):
@@ -234,20 +236,13 @@ def test_the_tv_keys_really_switch_things(open_page, fake_client, width):
     expect(tv).to_have_class(re.compile(r"\boff\b"))
     key("power").click()
     expect(tv).not_to_have_class(re.compile(r"\boff\b"))
-    key("rain").click()  # the first press starts the storm, the second stops it
-    expect(key("rain")).to_have_attribute("aria-pressed", "true")
-    key("rain").click()
-    expect(key("rain")).to_have_attribute("aria-pressed", "false")
-    expect(page.locator("#storm")).to_have_text("Rain off")
-    key("voice").click()
-    expect(key("voice")).to_have_attribute("aria-pressed", "false")
     key("lines").click()
     expect(tv).to_have_class(re.compile(r"\bnolines\b"))
     key("colour").click()
     expect(tv).to_have_class(re.compile(r"\btone-bw\b"))
     page.reload()  # choices are remembered, except power
     expect(tv).to_have_class(re.compile(r"\btone-bw\b"))
-    expect(key("voice")).to_have_attribute("aria-pressed", "false")
+    expect(key("lines")).to_have_attribute("aria-pressed", "false")
 
 
 def test_ask_nova_shows_only_the_keys_that_work_there(open_page, fake_client):
