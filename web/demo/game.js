@@ -4,6 +4,7 @@
   const LIVE = "https://groan-up-fact-check-09pr.onrender.com";
   const NAMES = { dad: "Dad", nova: "Nova", leo: "Leo" };
   const STAMP = { fact: "Fact", fib: "Fib" };
+  const WIDE = "(min-width: 62rem)"; // family and card side by side (same width in demo.css)
   const JOKE_AFTER = 3; // Dad interrupts with a joke after this many rounds
   const scene = window.GroanScene;
   const audio = new Audio(); // reused for every line: phones only allow sound from an element a tap started
@@ -82,6 +83,7 @@
   async function playRound() {
     stop();
     const me = run, r = hand[at];
+    scene.stamp();
     $("log").replaceChildren();
     $("reveal").replaceChildren();
     $("call").hidden = true;
@@ -99,6 +101,7 @@
   async function jokeBreak() {
     stop();
     const me = run;
+    scene.stamp();
     $("log").replaceChildren();
     $("reveal").replaceChildren();
     backToFamily();
@@ -141,7 +144,10 @@
   function caseCard(r, right) {
     const card = el("article", `case ${r.kind}`);
     const top = el("div", "case-top");
-    top.append(el("p", "stamp", STAMP[r.kind]), el("p", "verdict", right ? "You called it." : "Dad got you."));
+    // Sources sit beside the stamp, so a small screen never shows one without the other.
+    const head = el("div");
+    head.append(el("p", "verdict", right ? "You called it." : "Dad got you."), sourcesLine([...r.sources, ...(r.extra_sources || [])]));
+    top.append(el("p", "stamp", STAMP[r.kind]), head);
     card.append(top);
     card.append(el("h3", "", "What's on file"), el("p", "on-file", r.file));
     if (r.kind === "fib") {
@@ -149,7 +155,6 @@
       p.append(el("s", "", r.line), " " + r.why);
       card.append(p);
     }
-    card.append(sourcesLine([...r.sources, ...(r.extra_sources || [])]));
     card.append(checkLine(r));
     return card;
   }
@@ -160,17 +165,22 @@
     if (right) score++;
     $("call").hidden = true;
     say("leo", `${STAMP[pick]}. Check it, Nova.`);
-    await sleep(1100); if (me !== run) return;
+    await sleep(scene.check()); if (me !== run) return;
 
     const last = at === hand.length - 1;
     const next = el("button", "big next", last ? "See your score" : "Next round");
     next.type = "button";
     next.onclick = last ? finish : at + 1 === JOKE_AFTER ? jokeBreak : () => { at++; playRound(); };
+    // The card and the stamp on the picture arrive together, so a fib is never up without its file.
+    $("log").replaceChildren();
     $("reveal").replaceChildren(caseCard(r, right), next);
+    scene.stamp(r.kind, STAMP[r.kind]);
     $("pips").children[at].classList.add(right ? "hit" : "miss");
     $("count").textContent = `Round ${at + 1} of ${hand.length}. Score: ${score}`;
     $("reveal").focus({ preventScroll: true });
-    $("reveal").scrollIntoView({ block: matchMedia("(max-width: 46rem)").matches ? "start" : "nearest", behavior: "smooth" });
+    backToFamily();
+    // On a narrow screen, bring the card up to just under the family.
+    if (!matchMedia(WIDE).matches) $("bar").scrollIntoView({ block: "start", behavior: "smooth" });
 
     const fib = r.kind === "fib";
     const line = pickOne(fib ? [...reactions.cringe, ...reactions.groan.filter((x) => x.id === "nova_groan_2")] : reactions.fact);
@@ -182,6 +192,7 @@
 
   function finish() {
     stop();
+    scene.stamp();
     $("log").replaceChildren();
     $("reveal").replaceChildren();
     backToFamily();
@@ -204,6 +215,7 @@
 
   function start() {
     $("start").hidden = true;
+    document.body.classList.add("playing");
     ({ hand, joke } = GroanDeck.deal(rounds, seen, Math.random));
     at = 0; score = 0;
     $("pips").replaceChildren(...hand.map(() => el("li")));

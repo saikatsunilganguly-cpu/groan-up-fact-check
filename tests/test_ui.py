@@ -118,9 +118,11 @@ def test_motion_button_is_remembered(open_page, fake_client):
     expect(page.locator("#motion")).to_have_text("Motion: off")
 
 
+@pytest.mark.parametrize("width,height", [(375, 667), (390, 800), (1366, 768)])
 @pytest.mark.parametrize("motion", ["no-preference", "reduce"])
-def test_a_whole_game_plays_to_the_end(open_page, fake_client, motion):
+def test_a_whole_game_plays_to_the_end(open_page, fake_client, motion, width, height):
     page = open_page(fake_client(), motion=motion, path="/")
+    page.set_viewport_size({"width": width, "height": height})
     problems = []
     page.on("console", lambda m: m.type == "error" and problems.append(m.text))
     page.reload()
@@ -140,7 +142,14 @@ def test_a_whole_game_plays_to_the_end(open_page, fake_client, motion):
             expect(page.locator(".case .why s")).to_be_visible()
         assert page.locator(".sources a").count() >= 2
         assert page.evaluate("document.documentElement.scrollWidth <= window.innerWidth")
+        # The family and the way forward are both on screen at the reveal.
+        expect(page.locator("#scene .onscreen")).to_have_text(kinds[-1])
+        expect(page.locator("#scene")).to_be_in_viewport(ratio=0.9)
+        expect(page.locator(".next")).to_be_in_viewport(ratio=0.9)
+        page.wait_for_function("""() => { const top = document.querySelector('.next').getBoundingClientRect().top;
+          return [...document.querySelectorAll('.case .sources, .case .on-file')].every((n) => n.getBoundingClientRect().bottom <= top); }""")
         page.click(".next")
+        expect(page.locator("#scene .onscreen")).to_have_count(0)
         if i == 2:  # Dad's joke break: nothing to answer
             expect(page.locator(".next")).to_have_text("Back to the game", timeout=20000)
             expect(page.locator("#call")).to_be_hidden()
@@ -159,3 +168,11 @@ def test_no_sideways_scrolling(open_page, fake_client, width):
     ask(page, "x" * 200 + " octopus")
     expect(page.locator("#stamp")).to_be_visible()
     assert page.evaluate("document.documentElement.scrollWidth <= window.innerWidth")
+
+
+def test_ask_nova_keeps_the_family_in_view_on_a_phone(open_page, fake_client):
+    page = open_page(fake_client(), width=375)
+    page.set_viewport_size({"width": 375, "height": 667})
+    ask(page, "Do octopuses have hearts?")
+    expect(page.locator("#stamp")).to_have_text("File found")
+    expect(page.locator("#scene")).to_be_in_viewport(ratio=0.9)

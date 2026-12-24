@@ -14,3 +14,6 @@
 | 23 Dec 2026 | "Joke" is no longer an answer. Two choices, and Dad's joke is a break after round 3 | Playtest by the owner: a joke's setup gives it away, so the choice talked down to the player | The joke scores nothing |
 | 23 Dec 2026 | Only fibs a sensible person could fall for | Same playtest: "Peanuts are the only animals..." is not a question. Four went out and six believable ones came in, from 41 new sentence starts | A second round of checks and voice joins |
 | 23 Dec 2026 | Each game has 2 or 3 fibs, not always 2 | With a fixed number, the last round answers itself | None |
+| 23 Dec 2026 | The family, the answer and the next button share the screen | Playing it through, the desktop reveal scrolled the family away and a small phone hid the button | The intro is hidden once you press Play |
+| 23 Dec 2026 | The stamp also lands on the picture, over the window | The reveal was a card of text under the family | It arrives only together with the card, never alone |
+| 23 Dec 2026 | Nova's tablet and cringe clips come from Google Vids (Omni), played 4 s forward then backward | Flow was out of free credits, Vids is free until 31 Jan but takes only a start picture | Those two clips retrace their own moves |
