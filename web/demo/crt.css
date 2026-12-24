@@ -1,0 +1,47 @@
+/* The living room plays on an old CRT television. Both the game and Ask Nova use this. */
+#scene.crt {
+  aspect-ratio: auto; padding: .55rem .55rem 0; border-radius: 22px; overflow: hidden;
+  background: repeating-linear-gradient(92deg, rgba(0,0,0,.16) 0 2px, transparent 2px 7px), linear-gradient(170deg, #7a4f2e, #4a2c18 55%, #2f1b0f);
+}
+.crt .screen {
+  position: relative; aspect-ratio: 16 / 9; overflow: hidden; background: #1a1410;
+  border-radius: 4.5% / 7%; border: 4px solid #17110d;
+}
+/* Scan lines, the curve of the glass and its shine. Under the stamp, so the words stay crisp. */
+.crt .glass, .crt .static, .crt .tear { position: absolute; inset: 0; z-index: 3; pointer-events: none; }
+.crt .glass {
+  background:
+    repeating-linear-gradient(to bottom, rgba(0,0,0,0) 0 2px, rgba(0,0,0,.24) 2px 3px),
+    linear-gradient(160deg, rgba(255,255,255,.09), rgba(255,255,255,0) 32%);
+  box-shadow: inset 0 0 1.2rem .35rem rgba(0,0,0,.55);
+}
+.crt .static, .crt .tear { opacity: 0; }
+.crt .static {
+  inset: -50%; mix-blend-mode: screen;
+  background-image: url("video/static.png");
+}
+.crt .tear { top: 30%; bottom: auto; height: 9%; background: linear-gradient(rgba(120,255,255,.0), rgba(190,255,255,.35), rgba(255,120,220,0)); }
+
+/* The knobs, the speaker and the power light, below the picture. */
+.crt .chin { display: flex; align-items: center; gap: .45rem; height: 1.5rem; padding: 0 .5rem; }
+.crt .chin .grille { flex: 0 0 34%; height: .6rem; background: repeating-linear-gradient(90deg, #1d120a 0 3px, transparent 3px 7px); }
+.crt .chin .power { width: .4rem; height: .4rem; margin-left: auto; border-radius: 50%; background: #ff5a47; box-shadow: 0 0 .4rem #ff5a47; }
+.crt .chin .knob { width: .85rem; height: .85rem; border-radius: 50%; background: radial-gradient(circle at 35% 30%, #e8dcc4, #8d7c5f 70%); box-shadow: 0 1px 2px rgba(0,0,0,.6); }
+
+/* A glitch: a third of a second, now and then. Soft on purpose, with no full-screen flashing. */
+.crt.glitch .static { opacity: .22; animation: crt-static .32s steps(5) both; }
+.crt.glitch .tear { opacity: 1; animation: crt-tear .32s linear both; }
+.crt.glitch .screen img, .crt.glitch .screen video { animation: crt-jitter .32s steps(6) both; }
+@keyframes crt-static { 0% { transform: translate(0, 0); } 33% { transform: translate(7%, -5%); } 66% { transform: translate(-6%, 4%); } 100% { transform: translate(3%, 6%); } }
+@keyframes crt-tear { from { transform: translateY(-120%); } to { transform: translateY(520%); } }
+@keyframes crt-jitter {
+  0%, 100% { transform: none; filter: none; }
+  20% { transform: translateX(-1.2%); filter: saturate(1.7) hue-rotate(-12deg); }
+  50% { transform: translateX(.9%) skewX(-1.5deg); filter: drop-shadow(3px 0 rgba(255,0,90,.55)) drop-shadow(-3px 0 rgba(0,220,255,.55)); }
+  75% { transform: translateX(-.5%); }
+}
+@media (prefers-reduced-motion: reduce) { .crt .static, .crt .tear, .crt.glitch .screen img, .crt.glitch .screen video { animation: none; opacity: revert; } .crt .static, .crt .tear { display: none; } }
+
+@media (max-width: 61.99rem) and (min-height: 34rem) {
+  .bar, .call, #reveal { scroll-margin-top: calc(min(56.25vw, 24rem) + 3rem); }
+}
