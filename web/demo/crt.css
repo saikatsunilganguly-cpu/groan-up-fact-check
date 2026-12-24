@@ -116,18 +116,22 @@ body { background-color: #15110f; }
   .playing .scene#scene.crt, main > #scene.crt { box-shadow: 0 0 0 50vw var(--wall); clip-path: inset(-.5rem -50vw); }
 }
 
-/* The keys on the front of the set. */
-.crt .keys { position: absolute; z-index: 3; display: flex; gap: 1.2%; padding: .5% 1%; box-sizing: border-box; transform-origin: 0 0; container-type: size;
-  background: linear-gradient(#1d1c19, #121210); border-radius: 4px; box-shadow: inset 0 1px 0 rgba(255,255,255,.08), inset 0 -2px 4px rgba(0,0,0,.6); }
-.crt .keys button { flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6cqh; min-width: 0; min-height: 0; margin: 0; padding: 0;
-  font: 700 max(.5rem, 26cqh)/1 system-ui, sans-serif; letter-spacing: .04em; text-transform: uppercase; white-space: nowrap; color: #d9d3c2; cursor: pointer;
-  background: linear-gradient(#3a3833, #24231f); border: 1px solid #070706; border-radius: 3px; box-shadow: inset 0 1px 0 rgba(255,255,255,.18), 0 2px 0 #050504; }
-.crt .keys button:hover { background: linear-gradient(#48453f, #2d2b26); }
-.crt .keys button:active { transform: translateY(2px); box-shadow: inset 0 1px 0 rgba(255,255,255,.1); }
-.crt .keys button:focus-visible { outline: 2px solid #f0b929; outline-offset: 1px; }
-.crt .keys i { width: max(4px, 12cqh); aspect-ratio: 1; border-radius: 50%; background: #4a2a22; }
-.crt .keys button[aria-pressed="true"] i { background: #ff5a3c; box-shadow: 0 0 6px 1px rgba(255,90,60,.8); }
-.crt .keys button[data-key="colour"] i { background: conic-gradient(#ff5a3c, #f0b929, #4fd1a5, #4aa8ff, #ff5a3c); }
+/* The controls on the front of the set: a push button, a knob and a latching key, like the real thing. */
+.crt .keys { position: absolute; z-index: 3; display: flex; align-items: stretch; justify-content: space-around; box-sizing: border-box; transform-origin: 0 0; container-type: size;
+  background: linear-gradient(#1b1a17, #131311); border-radius: 3px; box-shadow: inset 0 1px 3px rgba(0,0,0,.8), inset 0 -1px 0 rgba(255,255,255,.08); }
+.crt .keys button { position: relative; flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: space-between; min-width: 0; min-height: 0; margin: 0; padding: 9cqh 0 6cqh;
+  font: 600 max(.44rem, 19cqh)/1 system-ui, sans-serif; letter-spacing: .08em; text-transform: uppercase; color: #a9a393; background: none; border: 0; box-shadow: none; cursor: pointer; }
+.crt .keys button:hover { color: #efe9d8; background: none; }
+.crt .keys button:focus-visible { outline: 2px solid #f0b929; outline-offset: -1px; }
+.crt .keys i { display: block; box-sizing: border-box; background: linear-gradient(#4a4740, #1e1d1a); border: 1px solid #050504; box-shadow: inset 0 1px 0 rgba(255,255,255,.2), 0 2px 1px rgba(0,0,0,.7); }
+.crt .keys [data-key="power"] i { width: 62cqh; height: 36cqh; margin-top: 6cqh; border-radius: 3px; }
+.crt .keys [data-key="power"]::after { content: ""; position: absolute; top: 22cqh; left: calc(50% + 36cqh); width: max(3px, 9cqh); aspect-ratio: 1; border-radius: 50%; background: #4a2a22; }
+.crt .keys [data-key="power"][aria-pressed="true"]::after { background: #ff5a3c; box-shadow: 0 0 6px 1px rgba(255,90,60,.85); }
+.crt .keys [data-key="colour"] i { width: 50cqh; height: 50cqh; border-radius: 50%; background: linear-gradient(#e6dfca, #e6dfca) 50% 8% / 2px 34% no-repeat, radial-gradient(circle at 40% 32%, #55524a, #171614 70%); transform: rotate(-60deg); transition: transform .2s; }
+.crt.tone-bw .keys [data-key="colour"] i { transform: none; }
+.crt.tone-sepia .keys [data-key="colour"] i { transform: rotate(60deg); }
+.crt .keys [data-key="lines"] i { width: 62cqh; height: 36cqh; margin-top: 6cqh; border-radius: 3px; }
+.crt .keys [data-key="lines"][aria-pressed="true"] i, .crt .keys button:active i { translate: 0 2px; background: linear-gradient(#2a2925, #34322d); box-shadow: inset 0 2px 3px rgba(0,0,0,.7); }
 
 /* What the keys do to the picture. The stamp stays readable even with the set off. */
 .crt.tone-bw .picture { filter: grayscale(1) contrast(1.1); }
