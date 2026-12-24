@@ -18,3 +18,4 @@
 | 23 Dec 2026 | The stamp also lands on the picture, over the window | The reveal was a card of text under the family | It arrives only together with the card, never alone |
 | 23 Dec 2026 | Nova's tablet and cringe clips come from Google Vids (Omni), played 4 s forward then backward | Flow was out of free credits, Vids is free until 31 Jan but takes only a start picture | Those two clips retrace their own moves |
 | 23 Dec 2026 | A spoken bridge comes before the reveal: Leo asks Nova to check, then Nova says she is checking | Leo's ask was on screen with no voice, so nothing was heard between your pick and the reaction | Four short ElevenLabs clips, and the reveal waits for them |
+| 23 Dec 2026 | Rain and thunder play behind the game, made in the browser, with a button to turn them off | The window shows a storm and nothing was heard | No file to license; a generated storm sounds plainer than a recording |
