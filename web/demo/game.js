@@ -8,7 +8,7 @@
   const JOKE_AFTER = 3; // Dad interrupts with a joke after this many rounds
   const scene = window.GroanScene;
   const audio = new Audio(); // reused for every line: phones only allow sound from an element a tap started
-  document.addEventListener("tv", (e) => { audio.muted = !e.detail.voice; }); // the TV's Voice key
+  document.addEventListener("tv", (e) => { audio.muted = !e.detail.power; }); // a set that is switched off is quiet
   let rounds = [], checker = "", reactions = null;
   let hand = [], joke = null, at = 0, score = 0, run = 0, timer = null;
   const seen = new Set();
@@ -230,12 +230,6 @@
   }
 
   scene.mount($("scene"));
-  const stormLabel = (off) => {
-    $("storm").textContent = off ? "Rain off" : "Rain on";
-    $("storm").setAttribute("aria-pressed", String(!off));
-  };
-  stormLabel(Storm.isOff());
-  $("storm").onclick = () => stormLabel(Storm.toggle());
   $("start").onclick = () => { Storm.play(); start(); };
   $("call").querySelectorAll("button").forEach((b) => { b.onclick = () => answer(b.dataset.pick); });
   // On a static host there is no fact checker behind /check, so link to the live one.
