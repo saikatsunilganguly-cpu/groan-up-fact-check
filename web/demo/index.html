@@ -8,9 +8,9 @@
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="fonts/fonts.css">
 <link rel="stylesheet" href="demo.css?v=2">
-<link rel="stylesheet" href="crt.css?v=8">
+<link rel="stylesheet" href="crt.css?v=9">
 <link rel="stylesheet" href="remote.css">
-<link rel="stylesheet" href="paper.css">
+<link rel="stylesheet" href="paper.css?v=3">
 </head>
 <body>
 <div class="wrap">
@@ -43,21 +43,23 @@
     </div>
 
     <section class="more paper" id="how" aria-labelledby="how-h">
+      <p class="folio" aria-hidden="true"><span>Vol. 1, No. 31</span><span>Late edition</span><span>Price: one eye roll</span></p>
       <p class="masthead" aria-hidden="true">The Daily Groan</p>
-      <p class="dateline" aria-hidden="true">Late edition &middot; Rain all night &middot; Price: one eye roll</p>
+      <p class="dateline" aria-hidden="true">Rain all night. Groans likely by round three.</p>
       <h2 id="how-h">Local dad &ldquo;pretty sure&rdquo; about everything</h2>
       <p class="kicker">Why Dad fibs</p>
       <div class="columns">
+        <figure class="photo"><img src="img_dad.webp" alt="" width="240" height="240"><figcaption>Dad, pictured, remains certain.</figcaption></figure>
       <p>The tiny AI was trained from scratch on 31 real facts, some dad jokes and simple stories. When Dad starts a sentence it knows, it finishes it word for word. When he starts one it doesn't know, it grabs a real fact and puts it on the wrong thing. Both sound equally sure.</p>
       <p>That is why there is a second AI. It can only answer from a file of checked facts, and when nothing fits it says so.</p>
+      </div>
+      <p class="inside" aria-hidden="true">Inside the house</p>
       <dl class="cast">
         <div><dt><img src="img_dad.webp" alt="" width="64" height="64">Dad</dt><dd>Speaks for the tiny AI. The words it added are underlined.</dd></div>
         <div><dt><img src="img_leo.webp" alt="" width="64" height="64">Leo</dt><dd>Doubts everything. You're on his side.</dd></div>
         <div><dt><img src="img_nova.webp" alt="" width="64" height="64">Nova</dt><dd>Runs the fact checker and shows the sources.</dd></div>
       </dl>
-      <p><a class="ghost" id="ask-nova" href="/check">Ask Nova your own question</a></p>
-      </div>
-      <button class="pick-up" id="pick-up" type="button" aria-expanded="false" aria-controls="how">Pick up the paper</button>
+      <p class="classified"><a id="ask-nova" href="/check">Ask Nova your own question</a></p>
     </section>
   </main>
 
@@ -71,6 +73,5 @@
 <script src="scene.js?v=crt6"></script>
 <script src="storm.js"></script>
 <script src="game.js"></script>
-<script src="paper.js"></script>
 </body>
 </html>
