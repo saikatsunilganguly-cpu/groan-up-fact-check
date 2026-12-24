@@ -205,3 +205,17 @@ def test_folded_newspaper_shows_without_scrolling(open_page, fake_client, width,
     paper = page.locator("#pick-up").bounding_box()
     assert paper["y"] + paper["height"] <= height
 
+
+
+@pytest.mark.parametrize("width,height", [(607, 600), (737, 747), (850, 700)])
+def test_the_set_never_covers_the_reveal(open_page, fake_client, width, height):
+    page = open_page(fake_client(), path="/")
+    page.set_viewport_size({"width": width, "height": height})
+    page.click("#start")
+    page.click('[data-pick="fib"]', timeout=20000)
+    expect(page.locator(".case .stamp")).to_be_visible(timeout=20000)
+    for y in (0, 150, 400, 2000):
+        page.evaluate(f"window.scrollTo(0, {y})")
+        scene = page.locator("#scene").bounding_box()
+        case = page.locator(".case").bounding_box()
+        assert case["x"] + case["width"] <= scene["x"]
