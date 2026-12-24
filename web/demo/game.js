@@ -229,7 +229,13 @@
   }
 
   scene.mount($("scene"));
-  $("start").onclick = start;
+  const stormLabel = (off) => {
+    $("storm").textContent = off ? "Rain off" : "Rain on";
+    $("storm").setAttribute("aria-pressed", String(!off));
+  };
+  stormLabel(Storm.isOff());
+  $("storm").onclick = () => stormLabel(Storm.toggle());
+  $("start").onclick = () => { Storm.play(); start(); };
   $("call").querySelectorAll("button").forEach((b) => { b.onclick = () => answer(b.dataset.pick); });
   // On a static host there is no fact checker behind /check, so link to the live one.
   if (!/(^|\.)onrender\.com$|^localhost$|^127\./.test(location.hostname)) $("ask-nova").href = `${LIVE}/check`;
