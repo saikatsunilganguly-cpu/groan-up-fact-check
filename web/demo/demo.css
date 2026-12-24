@@ -179,9 +179,10 @@ footer p { margin: 0 0 .75rem; }
 /* A wide screen shows the family and the conversation side by side. */
 @media (min-width: 62rem) {
   .playing .wrap { max-width: 80rem; }
-  .playing .stage { display: grid; grid-template-columns: minmax(0, 1.55fr) minmax(0, 1fr); grid-template-rows: auto 1fr; column-gap: 1.5rem; align-items: start; }
-  .playing .scene { grid-column: 1; grid-row: 1 / span 2; position: sticky; top: 1rem; margin: 0; }
-  .playing .bar, .playing .play-area { grid-column: 2; }
+  .playing .stage { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.55fr); grid-template-rows: auto 1fr; column-gap: 1.5rem; align-items: start; }
+  .playing .scene { grid-column: 2; grid-row: 1 / span 2; position: sticky; top: 1rem; margin: 0; }
+  .playing .bar { grid-column: 1; grid-row: 1; }
+  .playing .play-area { grid-column: 1; grid-row: 2; }
   .playing .play-area { padding-top: 0; }
   .playing .case, .playing .log { margin-top: .8rem; }
 }
