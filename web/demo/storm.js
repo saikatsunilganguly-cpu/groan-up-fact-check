@@ -1,4 +1,4 @@
-// Rain and thunder for the storm in the window. Made in the browser, so there is no sound file to license.
+// Rain and thunder for the storm in the window, cut from the sound of one of the Google Flow (Veo) clips.
 // Quiet on purpose: the voices have to stay clear over it.
 const Storm = (() => {
   const KEY = "storm-off";
@@ -6,44 +6,50 @@ const Storm = (() => {
   let off = false;
   try { off = localStorage.getItem(KEY) === "1"; } catch (e) { /* storage blocked: start with sound on */ }
 
-  // Looping noise. "brown" leans to the low end, which is what a rumble is made of.
-  function noise(ac, seconds, brown) {
-    const buf = ac.createBuffer(1, Math.ceil(ac.sampleRate * seconds), ac.sampleRate);
-    const d = buf.getChannelData(0);
-    let last = 0;
-    for (let i = 0; i < d.length; i++) {
-      const white = Math.random() * 2 - 1;
-      if (brown) { last = (last + 0.02 * white) / 1.02; d[i] = last * 3.5; }
-      else d[i] = white;
+  const FILES = { rain: "audio/storm/rain.mp3", thunder: "audio/storm/thunder.mp3" };
+  const sounds = {};
+
+  async function load(ac, name) {
+    const data = await (await fetch(FILES[name])).arrayBuffer();
+    return new Promise((done, fail) => ac.decodeAudioData(data, done, fail)); // older iPhones need callbacks
+  }
+
+  // Fold the end of the rain back over its start, so the loop has no click or gap.
+  function seamless(ac, buf) {
+    const edge = Math.floor(buf.sampleRate * 0.1); // MP3 files carry a little silence at both ends
+    const src = buf.getChannelData(0).subarray(edge, buf.length - edge);
+    const fade = Math.floor(buf.sampleRate * 1);
+    const out = ac.createBuffer(1, src.length - fade, buf.sampleRate);
+    const d = out.getChannelData(0);
+    d.set(src.subarray(0, d.length));
+    for (let i = 0; i < fade; i++) {
+      const t = (i / fade) * Math.PI / 2;
+      d[i] = src[i] * Math.sin(t) + src[d.length + i] * Math.cos(t);
     }
+    return out;
+  }
+
+  function source(ac, buffer, out) {
     const src = ac.createBufferSource();
-    src.buffer = buf;
-    src.loop = true;
+    src.buffer = buffer;
+    src.connect(out);
     return src;
   }
 
-  function chain(...nodes) { nodes.reduce((a, b) => (a.connect(b), b)); }
-  function make(ac, type, hz) { const f = ac.createBiquadFilter(); f.type = type; f.frequency.value = hz; return f; }
-  function level(ac, v) { const g = ac.createGain(); g.gain.value = v; return g; }
-
   function rain(ac, out) {
-    const src = noise(ac, 4);
-    chain(src, make(ac, "highpass", 500), make(ac, "lowpass", 4500), level(ac, 0.035), out);
+    const src = source(ac, seamless(ac, sounds.rain), out);
+    src.loop = true;
     src.start();
   }
 
-  // One roll of thunder: a swell, a second smaller one, then a long fade.
-  function thunder(ac, out, at) {
-    const src = noise(ac, 6, true);
-    const env = level(ac, 0);
-    env.gain.setValueAtTime(0.0001, at);
-    env.gain.exponentialRampToValueAtTime(0.5, at + 0.25);
-    env.gain.exponentialRampToValueAtTime(0.16, at + 1.1);
-    env.gain.exponentialRampToValueAtTime(0.34, at + 1.6);
-    env.gain.exponentialRampToValueAtTime(0.0001, at + 5.5);
-    chain(src, make(ac, "lowpass", 320), env, out); // 320 Hz so a phone speaker can still play it
-    src.start(at);
-    src.stop(at + 6);
+  function thunder(ac, out, at) { source(ac, sounds.thunder, out).start(at); }
+
+  async function begin() {
+    try {
+      [sounds.rain, sounds.thunder] = await Promise.all([load(ctx, "rain"), load(ctx, "thunder")]);
+    } catch (e) { return; /* no storm sound; the game carries on */ }
+    rain(ctx, master);
+    schedule(2500);
   }
 
   function schedule(wait) {
@@ -59,10 +65,9 @@ const Storm = (() => {
     if (off || !AC) return;
     if (!ctx) {
       ctx = new AC();
-      master = level(ctx, 1);
+      master = ctx.createGain();
       master.connect(ctx.destination);
-      rain(ctx, master);
-      schedule(2500);
+      begin();
     }
     ctx.resume();
   }
@@ -79,5 +84,5 @@ const Storm = (() => {
     if (document.hidden) ctx.suspend(); else ctx.resume();
   });
 
-  return { play, toggle, isOff: () => off, rain, thunder };
+  return { play, toggle, isOff: () => off };
 })();
