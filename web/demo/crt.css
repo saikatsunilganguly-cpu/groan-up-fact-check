@@ -76,5 +76,4 @@ body { background-color: #15110f; }
   .playing .play-area { padding-top: .2rem; }
   main:has(> #scene) { display: flex; flex-direction: column; max-width: none; width: calc(min(34rem, 41vw) + 2.5vw); margin: 0; padding-left: 2.5vw; }
   header, .bar p, p.back { text-shadow: 0 1px 3px #000, 0 0 14px rgba(0,0,0,.8); }
-  footer { margin-top: 45vh; }
 }

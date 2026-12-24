@@ -1,38 +1,39 @@
-/* "Why Dad fibs", printed in the family's newspaper. */
+/* "Why Dad fibs", printed as the front page of the family's newspaper.
+   It stays in the game's own column, so it never lies over the TV. */
 section.more.paper {
-  color: #231f18; border-radius: 3px; padding: .9rem 1.1rem 1.1rem; margin: 1.5rem 0; transform: rotate(-.8deg);
-  background: radial-gradient(ellipse at 50% 0, rgba(255,255,255,.55), rgba(255,255,255,0) 70%), repeating-linear-gradient(0deg, rgba(80,60,30,.035) 0 1px, transparent 1px 3px), #e4dcc6;
-  box-shadow: inset 0 0 36px rgba(110,85,40,.3), 0 14px 26px rgba(0,0,0,.55);
-  font-family: Georgia, "Times New Roman", serif;
+  container-type: inline-size; box-sizing: border-box; width: 100%; max-width: 27rem; margin: 2rem auto; padding: .8rem 1rem 1.1rem;
+  color: #1f1b14; border: 0; border-radius: 1px; transform: rotate(-1.2deg);
+  background:
+    linear-gradient(180deg, transparent 49.4%, rgba(90,70,40,.16) 49.8%, rgba(255,255,255,.5) 50.2%, transparent 51%),
+    radial-gradient(ellipse at 50% 0, rgba(255,255,255,.5), rgba(255,255,255,0) 60%),
+    repeating-linear-gradient(0deg, rgba(80,60,30,.04) 0 1px, transparent 1px 3px), #e6dfca;
+  box-shadow: inset 0 0 40px rgba(110,85,40,.32), 3px 4px 0 #cfc6ab, 6px 8px 0 #b9b096, 0 18px 30px rgba(0,0,0,.6);
+  font-family: Georgia, "Times New Roman", serif; text-shadow: none;
 }
-.paper a { color: #231f18; }
-.paper .masthead { margin: 0; text-align: center; font: 900 clamp(1.7rem, 7vw, 2.4rem)/1 Georgia, "Times New Roman", serif; letter-spacing: -.01em; }
-.paper .dateline { max-width: none; margin: .3rem 0 .5rem; text-align: center; font-size: .72rem; text-transform: uppercase; letter-spacing: .14em; border-block: 3px double #231f18; padding: .2rem 0; }
-.paper h2 { margin: 0; text-align: center; font: 900 clamp(1.15rem, 4.6vw, 1.55rem)/1.15 Georgia, "Times New Roman", serif; text-transform: uppercase; }
-.paper .kicker { margin: .25rem 0 .6rem; text-align: center; font-style: italic; font-size: .95rem; }
-.paper .columns { font-size: .92rem; line-height: 1.45; }
-.paper .columns p { margin: 0 0 .6rem; max-width: none; }
-.paper .cast { margin: .6rem 0; gap: .5rem; border-top: 1px solid rgba(35,31,24,.4); padding-top: .6rem; }
-.paper .cast div { grid-template-columns: 6.5rem 1fr; gap: .6rem; }
-.paper .cast dt { font: 900 1rem/1 Georgia, serif; }
-.paper .cast img { width: 40px; height: 40px; filter: grayscale(1) contrast(1.15); }
-.paper .ghost { font-family: inherit; }
-.paper .pick-up { display: none; }
+.paper p { max-width: none; }
+.paper .folio { display: flex; justify-content: space-between; gap: .5rem; margin: 0; padding-bottom: .2rem; border-bottom: 1px solid #1f1b14; font-size: .62rem; text-transform: uppercase; letter-spacing: .08em; }
+.paper .masthead { margin: .35rem 0 .3rem; text-align: center; white-space: nowrap; font: 900 11cqi/1 Georgia, "Times New Roman", serif; letter-spacing: -.02em; }
+.paper .dateline { margin: 0 0 .55rem; padding: .2rem 0; text-align: center; border-block: 3px double #1f1b14; font-size: .66rem; text-transform: uppercase; letter-spacing: .1em; }
+.paper h2 { margin: 0; text-align: center; font: 900 9.2cqi/1.02 Georgia, "Times New Roman", serif; text-transform: uppercase; letter-spacing: -.01em; }
+.paper .kicker { margin: .45rem 0 .6rem; padding: .25rem 0; text-align: center; font-style: italic; font-size: 1rem; border-block: 1px solid rgba(31,27,20,.55); }
+.paper .columns { column-count: 2; column-gap: .9rem; column-rule: 1px solid rgba(31,27,20,.35); font-size: .8rem; line-height: 1.38; text-align: justify; hyphens: auto; }
+.paper .columns p { margin: 0 0 .5rem; }
+.paper .columns > p:first-of-type::first-letter { float: left; margin: .05em .08em 0 0; font-weight: 900; font-size: 3.1em; line-height: .82; }
+.paper .photo { margin: 0 0 .5rem; }
+.paper .photo img { display: block; width: 100%; height: auto; filter: grayscale(1) contrast(1.2) sepia(.2); border: 1px solid #1f1b14; }
+.paper .photo figcaption { margin-top: .2rem; font-size: .66rem; font-style: italic; line-height: 1.25; text-align: left; }
+.paper .inside { margin: .5rem 0 0; padding-top: .25rem; border-top: 3px double #1f1b14; font-weight: 900; font-size: .72rem; text-transform: uppercase; letter-spacing: .12em; }
+.paper .cast { grid-template-columns: repeat(3, 1fr); gap: 0; margin: .4rem 0 .6rem; }
+.paper .cast div { display: block; padding: 0 .5rem; border-left: 1px solid rgba(31,27,20,.35); }
+.paper .cast div:first-child { border-left: 0; padding-left: 0; }
+.paper .cast dt { display: flex; align-items: center; gap: .35rem; margin-bottom: .2rem; font: 900 .85rem/1 Georgia, serif; }
+.paper .cast img { width: 26px; height: 26px; filter: grayscale(1) contrast(1.15); }
+.paper .cast dd { font-size: .72rem; line-height: 1.3; }
+.paper .classified { margin: 0; border: 2px solid #1f1b14; outline: 1px solid #1f1b14; outline-offset: 2px; text-align: center; }
+.paper .classified a { display: block; padding: .55rem .5rem; color: #1f1b14; font-weight: 900; font-size: .82rem; text-transform: uppercase; letter-spacing: .06em; text-decoration: none; }
+.paper .classified a:hover, .paper .classified a:focus-visible { background: #1f1b14; color: #e6dfca; }
 
 @media (min-width: 62rem) and (min-height: 38rem) {
-  /* Lying on the carpet in front of the set, below the screen. */
-  section.more.paper {
-    position: fixed; z-index: 7; right: 6vw; bottom: -1.5rem; width: min(34rem, 40vw); height: 23vh; margin: 0; overflow: hidden; cursor: pointer;
-    transform-origin: 50% 100%; transform: perspective(900px) rotateX(34deg) rotate(-4deg);
-    transition: transform .25s ease;
-  }
-  section.more.paper:hover { transform: perspective(900px) rotateX(24deg) rotate(-3deg) translateY(-.6rem); }
-  .paper .pick-up { display: block; position: absolute; top: .25rem; right: .3rem; min-height: 0; padding: .15rem .45rem; font: 700 .7rem/1.2 Georgia, serif; text-transform: uppercase; color: #e4dcc6; background: #231f18; border: 0; border-radius: 2px; cursor: pointer; }
-  .paper .masthead { font-size: 2rem; margin-top: .55rem; }
-  section.more.paper.held {
-    z-index: 20; right: 50%; bottom: 50%; width: min(46rem, 92vw); height: auto; max-height: 92vh; overflow: auto; cursor: auto;
-    transform: translate(50%, 50%) rotate(-.5deg); box-shadow: inset 0 0 36px rgba(110,85,40,.3), 0 0 0 100vmax rgba(0,0,0,.55);
-  }
-  .paper.held .columns { column-count: 2; column-gap: 1.6rem; column-rule: 1px solid rgba(35,31,24,.35); }
-  .paper.held .cast { break-inside: avoid; }
+  /* Left edge of the floor, with a clear gap before the set. */
+  section.more.paper { width: calc(100% - 1.5rem); margin: 3.5rem 0 2rem; }
 }
