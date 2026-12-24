@@ -80,7 +80,7 @@ body { background-color: #15110f; }
 
 /* Playing on a phone: trim the set's top and control panel, not the picture, so a long file fits above Next. */
 @media (max-width: 30rem) and (max-height: 52rem) {
-  .playing .crt .room { margin: -11% 0 -19% -2%; }
+  .playing .crt .room, .scene#scene.crt .room { margin: -11% 0 -19% -2%; }
   .playing .bar, .playing .call, .playing #reveal { scroll-margin-top: calc(56vw + 1.25rem); }
   .playing .case { margin-top: .5rem; padding: .7rem .9rem; }
   .playing .case h3 { margin-top: .4rem; }
@@ -90,4 +90,9 @@ body { background-color: #15110f; }
 /* The pinned set never takes more than about half a window, so nothing gets stuck behind it. */
 @media (min-width: 30.01rem) and (max-width: 61.99rem) {
   .playing .scene#scene.crt, main > #scene.crt { max-width: min(34rem, 52vh); }
+}
+
+/* Before a game, in a mid-sized window, the set gives up some height so Play and the folded paper both show. */
+@media (min-width: 30.01rem) and (max-width: 61.99rem) {
+  body:not(.playing) .scene#scene.crt { max-width: clamp(18rem, (100vh - 25rem) * 1.21, 34rem); }
 }

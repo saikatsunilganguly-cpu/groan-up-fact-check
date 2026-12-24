@@ -196,3 +196,12 @@ def test_the_set_scrolls_with_the_start_screen(open_page, fake_client):
     before = page.locator("#scene").bounding_box()["y"]
     page.evaluate("window.scrollBy(0, 200)")
     assert page.locator("#scene").bounding_box()["y"] < before - 150
+
+
+@pytest.mark.parametrize("width,height", [(375, 667), (737, 747), (850, 860), (1024, 640), (1366, 768)])
+def test_folded_newspaper_shows_without_scrolling(open_page, fake_client, width, height):
+    page = open_page(fake_client(), path="/")
+    page.set_viewport_size({"width": width, "height": height})
+    paper = page.locator("#pick-up").bounding_box()
+    assert paper["y"] + paper["height"] <= height
+
