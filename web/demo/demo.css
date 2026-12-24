@@ -167,8 +167,8 @@ footer p { margin: 0 0 .75rem; }
 /* On a phone the family stays in view while you read, so nobody misses the reaction. */
 .bar, .call, #reveal { scroll-margin: 1rem 0; }
 @media (max-width: 61.99rem) and (min-height: 34rem) {
-  .scene { position: sticky; top: .5rem; z-index: 5; box-shadow: 0 0 0 .5rem var(--wall), 0 .9rem 1rem .2rem rgba(0,0,0,.3); }
-  .film { position: sticky; }
+  .playing .scene { position: sticky; top: .5rem; z-index: 5; box-shadow: 0 0 0 .5rem var(--wall), 0 .9rem 1rem .2rem rgba(0,0,0,.3); }
+  .playing .film { position: sticky; }
   .bar, .call, #reveal { scroll-margin-top: calc(min(56.25vw, 24rem) + 1rem); }
   .playing .bubble { font-size: 1.1rem; }
   .playing .case { margin-top: .8rem; padding: .9rem 1rem; }
