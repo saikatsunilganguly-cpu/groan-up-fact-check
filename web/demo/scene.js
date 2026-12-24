@@ -15,12 +15,20 @@
   const CHECK_RATE = 2.5; // the whole tablet clip, fast, so it still ends on the hub picture
   const PAUSE = 1100;   // the wait for Nova when there is no tablet clip
   const V = "?v=film2";
+  // The television: a render with the glass cut out, and the tilt that lays the picture on it.
+  // w/h are the render's size, vw/vh the flat screen that m (a CSS matrix3d) bends into place.
+  const SET = {"w": 1400, "h": 1009, "vw": 1000, "vh": 807, "m": "0.5991849,-0.066449316,0,-0.0001618743,0.0086547803,0.6969814,0,5.8168996e-06,0,0,1,0,226.83391,185.17036,0,1"};
   // Clips that exist. Add a name here once web/demo/video/<name>.mp4 is in place.
   // "check" and "cringe" play 4 s forward and then backward, so they end on the hub picture.
   const CLIPS = ["idle", "talk", "wait", "amazed", "groan", "laugh", "check", "cringe"];
 
   const vids = {};
-  let current = null, still = false, held = false, box = null, screen = null, mark = null;
+  let current = null, still = false, held = false, box = null, screen = null, picture = null, room = null, mark = null;
+
+  // The set keeps its shape at any size.
+  function fit() {
+    screen.style.transform = `scale(${room.clientWidth / SET.w}) matrix3d(${SET.m})`;
+  }
 
   function mount(el) {
     box = el;
@@ -28,10 +36,16 @@
     el.classList.add("film", "crt");
     el.setAttribute("role", "img");
     el.setAttribute("aria-label", "Dad in a bucket hat and plaid shirt holds his World's Okayest Dad mug in the living room; Nova and Leo sit on the couch.");
-    el.innerHTML = `<div class="screen"><img src="video/hub.webp${V}" alt="" width="1280" height="720">` +
+    el.innerHTML = `<div class="room"><div class="screen"><div class="picture"><img src="video/hub.webp${V}" alt="" width="1280" height="720"></div>` +
       `<div class="static"></div><div class="tear"></div><div class="glass"></div></div>` +
-      `<div class="chin" aria-hidden="true"><span class="grille"></span><span class="power"></span><span class="knob"></span><span class="knob"></span></div>`;
+      `<img class="set" src="set/room.webp?v=1" alt="" width="${SET.w}" height="${SET.h}"></div>`;
+    room = el.querySelector(".room");
     screen = el.querySelector(".screen");
+    picture = el.querySelector(".picture");
+    screen.style.width = `${SET.vw}px`;
+    screen.style.height = `${SET.vh}px`;
+    fit();
+    if (root.ResizeObserver) new ResizeObserver(fit).observe(room); else root.addEventListener("resize", fit);
     if (!still) CLIPS.forEach((n) => {
       const v = document.createElement("video");
       v.muted = true; v.defaultMuted = true; v.playsInline = true;
@@ -41,7 +55,7 @@
       // A clip that finishes is already back on the hub picture, so fade to the still.
       v.addEventListener("ended", () => { if (current === n) idle(); });
       v.addEventListener("error", () => { delete vids[n]; if (current === n) idle(); });
-      screen.insertBefore(v, screen.querySelector(".static"));
+      picture.appendChild(v);
       vids[n] = v;
     });
     idle();

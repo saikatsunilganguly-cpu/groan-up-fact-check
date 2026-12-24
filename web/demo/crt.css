@@ -1,37 +1,32 @@
-/* The living room plays on an old CRT television. Both the game and Ask Nova use this. */
-#scene.crt {
-  aspect-ratio: auto; padding: .55rem .55rem 0; border-radius: 22px; overflow: hidden;
-  background: repeating-linear-gradient(92deg, rgba(0,0,0,.16) 0 2px, transparent 2px 7px), linear-gradient(170deg, #7a4f2e, #4a2c18 55%, #2f1b0f);
-}
-.crt .screen {
-  position: relative; aspect-ratio: 16 / 9; overflow: hidden; background: #1a1410;
-  border-radius: 4.5% / 7%; border: 4px solid #17110d;
-}
-/* Scan lines, the curve of the glass and its shine. Under the stamp, so the words stay crisp. */
+/* The living room plays on a CRT television that sits on the floor of a 90s bedroom.
+   The game and Ask Nova both use this. set/room.webp is the room with the glass cut out;
+   the picture sits behind it, tilted to match. */
+#scene.crt { aspect-ratio: auto; overflow: hidden; border-radius: 18px; background: #0b0c0d; box-shadow: 0 16px 34px rgba(0,0,0,.45); }
+.crt .room { position: relative; width: 100%; }
+.crt .room .set { position: relative; z-index: 2; display: block; width: 100%; height: auto; object-fit: fill; pointer-events: none; }
+.crt .room .screen { position: absolute; top: 0; left: 0; z-index: 1; transform-origin: 0 0; overflow: hidden; background: #060707; line-height: 0; }
+/* A widescreen film on an old squarer tube: thin black bands, nobody cut off. */
+.crt .picture { position: absolute; left: 0; right: 0; top: 50%; aspect-ratio: 3 / 2; transform: translateY(-50%); }
+.crt .picture img, .crt .picture video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+
+/* Scan lines, the curve of the glass and its shine. */
 .crt .glass, .crt .static, .crt .tear { position: absolute; inset: 0; z-index: 3; pointer-events: none; }
 .crt .glass {
   background:
-    repeating-linear-gradient(to bottom, rgba(0,0,0,0) 0 2px, rgba(0,0,0,.24) 2px 3px),
-    linear-gradient(160deg, rgba(255,255,255,.09), rgba(255,255,255,0) 32%);
-  box-shadow: inset 0 0 1.2rem .35rem rgba(0,0,0,.55);
+    radial-gradient(ellipse 55% 28% at 26% 10%, rgba(255,255,255,.13), rgba(255,255,255,0) 70%),
+    repeating-linear-gradient(to bottom, rgba(0,0,0,0) 0 5px, rgba(0,0,0,.2) 5px 8px),
+    radial-gradient(ellipse at center, rgba(0,0,0,0) 58%, rgba(0,0,0,.55) 100%);
+  box-shadow: inset 0 0 60px 18px rgba(0,0,0,.6);
 }
 .crt .static, .crt .tear { opacity: 0; }
-.crt .static {
-  inset: -50%; mix-blend-mode: screen;
-  background-image: url("video/static.png");
-}
-.crt .tear { top: 30%; bottom: auto; height: 9%; background: linear-gradient(rgba(120,255,255,.0), rgba(190,255,255,.35), rgba(255,120,220,0)); }
-
-/* The knobs, the speaker and the power light, below the picture. */
-.crt .chin { display: flex; align-items: center; gap: .45rem; height: 1.5rem; padding: 0 .5rem; }
-.crt .chin .grille { flex: 0 0 34%; height: .6rem; background: repeating-linear-gradient(90deg, #1d120a 0 3px, transparent 3px 7px); }
-.crt .chin .power { width: .4rem; height: .4rem; margin-left: auto; border-radius: 50%; background: #ff5a47; box-shadow: 0 0 .4rem #ff5a47; }
-.crt .chin .knob { width: .85rem; height: .85rem; border-radius: 50%; background: radial-gradient(circle at 35% 30%, #e8dcc4, #8d7c5f 70%); box-shadow: 0 1px 2px rgba(0,0,0,.6); }
+.crt .static { inset: -50%; mix-blend-mode: screen; background: url("video/static.png") 0 0 / 320px; }
+.crt .tear { top: 30%; bottom: auto; height: 9%; background: linear-gradient(rgba(120,255,255,0), rgba(190,255,255,.35), rgba(255,120,220,0)); }
+#scene.crt .onscreen { z-index: 4; font-size: 84px; border-width: 10px; border-radius: 22px; box-shadow: 0 10px 22px rgba(0,0,0,.45); }
 
 /* A glitch: a third of a second, now and then. Soft on purpose, with no full-screen flashing. */
 .crt.glitch .static { opacity: .22; animation: crt-static .32s steps(5) both; }
 .crt.glitch .tear { opacity: 1; animation: crt-tear .32s linear both; }
-.crt.glitch .screen img, .crt.glitch .screen video { animation: crt-jitter .32s steps(6) both; }
+.crt.glitch .picture img, .crt.glitch .picture video { animation: crt-jitter .32s steps(6) both; }
 @keyframes crt-static { 0% { transform: translate(0, 0); } 33% { transform: translate(7%, -5%); } 66% { transform: translate(-6%, 4%); } 100% { transform: translate(3%, 6%); } }
 @keyframes crt-tear { from { transform: translateY(-120%); } to { transform: translateY(520%); } }
 @keyframes crt-jitter {
@@ -40,8 +35,23 @@
   50% { transform: translateX(.9%) skewX(-1.5deg); filter: drop-shadow(3px 0 rgba(255,0,90,.55)) drop-shadow(-3px 0 rgba(0,220,255,.55)); }
   75% { transform: translateX(-.5%); }
 }
-@media (prefers-reduced-motion: reduce) { .crt .static, .crt .tear, .crt.glitch .screen img, .crt.glitch .screen video { animation: none; opacity: revert; } .crt .static, .crt .tear { display: none; } }
+@media (prefers-reduced-motion: reduce) { .crt .static, .crt .tear, .crt.glitch .picture img, .crt.glitch .picture video { animation: none; opacity: revert; } .crt .static, .crt .tear { display: none; } }
 
+/* The same room, blurred and turned down, behind the whole page. */
+body::before { content: ""; position: fixed; inset: 0; z-index: -1; pointer-events: none; background: url("set/backdrop.webp") center / cover no-repeat; }
+
+/* Panels behind the buttons take the room's dark tone. */
+:root { --wall: #15110f; }
+body { background-color: #15110f; }
+
+@media (max-width: 61.99rem) {
+  #scene.crt { max-width: 34rem; margin-left: auto; margin-right: auto; }
+}
+/* On a phone the set fills the width and stays put while you read. */
+@media (max-width: 30rem) {
+  #scene.crt { margin-left: -1.25rem; margin-right: -1.25rem; border-radius: 0; }
+  .crt .room { width: 116%; margin-left: -8%; }
+}
 @media (max-width: 61.99rem) and (min-height: 34rem) {
-  .bar, .call, #reveal { scroll-margin-top: calc(min(56.25vw, 24rem) + 3rem); }
+  .bar, .call, #reveal { scroll-margin-top: calc(min(80vw, 24rem) + 1rem); }
 }
