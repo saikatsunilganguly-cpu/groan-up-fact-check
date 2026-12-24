@@ -84,5 +84,5 @@ const Storm = (() => {
     if (document.hidden) ctx.suspend(); else ctx.resume();
   });
 
-  return { play, toggle, isOff: () => off };
+  return { play, toggle, isOff: () => off, started: () => !!ctx };
 })();
