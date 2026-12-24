@@ -7,7 +7,10 @@
 <meta name="description" content="Dad starts a sentence. A tiny AI finishes it. Fact or fib? You make the call, then Nova opens the files.">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="fonts/fonts.css">
-<link rel="stylesheet" href="demo.css">
+<link rel="stylesheet" href="demo.css?v=2">
+<link rel="stylesheet" href="crt.css?v=10">
+<link rel="stylesheet" href="remote.css">
+<link rel="stylesheet" href="paper.css?v=5">
 </head>
 <body>
 <div class="wrap">
@@ -39,28 +42,45 @@
     </div>
     </div>
 
-    <section class="more" id="how" aria-labelledby="how-h">
-      <h2 id="how-h">Why Dad fibs</h2>
+    <dialog class="paper" id="how" aria-labelledby="how-h">
+      <button class="put-down" id="put-down" type="button">Put it down</button>
+      <p class="folio" aria-hidden="true"><span>Vol. 1, No. 31</span><span>Late edition</span><span>Price: one eye roll</span></p>
+      <p class="masthead" aria-hidden="true">The Daily Groan</p>
+      <p class="dateline" aria-hidden="true">Rain all night. Groans likely by round three.</p>
+      <h2 id="how-h">Local dad &ldquo;pretty sure&rdquo; about everything</h2>
+      <p class="kicker">Why Dad fibs</p>
+      <div class="columns">
+        <figure class="photo"><img src="img_dad.webp" alt="" width="240" height="240"><figcaption>Dad, pictured, remains certain.</figcaption></figure>
       <p>The tiny AI was trained from scratch on 31 real facts, some dad jokes and simple stories. When Dad starts a sentence it knows, it finishes it word for word. When he starts one it doesn't know, it grabs a real fact and puts it on the wrong thing. Both sound equally sure.</p>
       <p>That is why there is a second AI. It can only answer from a file of checked facts, and when nothing fits it says so.</p>
+      </div>
+      <p class="inside" aria-hidden="true">Inside the house</p>
       <dl class="cast">
         <div><dt><img src="img_dad.webp" alt="" width="64" height="64">Dad</dt><dd>Speaks for the tiny AI. The words it added are underlined.</dd></div>
         <div><dt><img src="img_leo.webp" alt="" width="64" height="64">Leo</dt><dd>Doubts everything. You're on his side.</dd></div>
         <div><dt><img src="img_nova.webp" alt="" width="64" height="64">Nova</dt><dd>Runs the fact checker and shows the sources.</dd></div>
       </dl>
-      <p><a class="ghost" id="ask-nova" href="/check">Ask Nova your own question</a></p>
-    </section>
+      <p class="classified"><a id="ask-nova" href="/check">Ask Nova your own question</a></p>
+    </dialog>
+    <button class="floor-paper" id="pick-up" type="button" aria-haspopup="dialog" aria-controls="how">
+      <span class="fp-name">The Daily Groan</span>
+      <span class="fp-head">Local dad &ldquo;pretty sure&rdquo; about everything</span>
+      <span class="fp-kicker">Why Dad fibs</span>
+      <span class="fp-story" aria-hidden="true"><img src="img_dad.webp" alt="" width="240" height="240"><span class="fp-lines"></span></span>
+      <span class="fp-tag">Pick up the paper</span>
+    </button>
   </main>
 
   <footer>
     <p>A portfolio project led by Saikat Sunil Ganguly. <a href="https://github.com/saikatsunilganguly-cpu/groan-up-fact-check">How it was built, tested and decided</a>.</p>
-    <p>Dad's lines and Nova's checks are saved from real runs, not live. Jokes are picked by hand from the shuttie/dadjokes dataset (Apache 2.0). Pictures made with FLUX.1 Kontext [dev] (non-commercial licence) and Google Nano Banana, video and storm sound with Veo 3.1 Lite in Google Flow. Voices made with ElevenLabs (elevenlabs.io), free plan.</p>
+    <p>Dad's lines and Nova's checks are saved from real runs, not live. Jokes are picked by hand from the shuttie/dadjokes dataset (Apache 2.0). Pictures made with FLUX.1 Kontext [dev] (non-commercial licence) and Google Nano Banana (including the TV room), video and storm sound with Veo 3.1 Lite in Google Flow. Voices made with ElevenLabs (elevenlabs.io), free plan.</p>
   </footer>
 </div>
 
 <script src="deck.js"></script>
-<script src="scene.js?v=film4"></script>
+<script src="scene.js?v=crt6"></script>
 <script src="storm.js"></script>
 <script src="game.js"></script>
+<script src="paper.js?v=2"></script>
 </body>
 </html>
