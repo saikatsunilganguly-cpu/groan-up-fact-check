@@ -20,15 +20,18 @@
   const CLIPS = ["idle", "talk", "wait", "amazed", "groan", "laugh", "check", "cringe"];
 
   const vids = {};
-  let current = null, still = false, held = false, box = null, mark = null;
+  let current = null, still = false, held = false, box = null, screen = null, mark = null;
 
   function mount(el) {
     box = el;
     still = root.matchMedia && root.matchMedia("(prefers-reduced-motion: reduce)").matches;
-    el.classList.add("film");
+    el.classList.add("film", "crt");
     el.setAttribute("role", "img");
     el.setAttribute("aria-label", "Dad in a bucket hat and plaid shirt holds his World's Okayest Dad mug in the living room; Nova and Leo sit on the couch.");
-    el.innerHTML = `<img src="video/hub.webp${V}" alt="" width="1280" height="720">`;
+    el.innerHTML = `<div class="screen"><img src="video/hub.webp${V}" alt="" width="1280" height="720">` +
+      `<div class="static"></div><div class="tear"></div><div class="glass"></div></div>` +
+      `<div class="chin" aria-hidden="true"><span class="grille"></span><span class="power"></span><span class="knob"></span><span class="knob"></span></div>`;
+    screen = el.querySelector(".screen");
     if (!still) CLIPS.forEach((n) => {
       const v = document.createElement("video");
       v.muted = true; v.defaultMuted = true; v.playsInline = true;
@@ -38,10 +41,22 @@
       // A clip that finishes is already back on the hub picture, so fade to the still.
       v.addEventListener("ended", () => { if (current === n) idle(); });
       v.addEventListener("error", () => { delete vids[n]; if (current === n) idle(); });
-      el.appendChild(v);
+      screen.insertBefore(v, screen.querySelector(".static"));
       vids[n] = v;
     });
     idle();
+    if (!still) glitchLater(3000);
+  }
+
+  // The old set acts up now and then. Not while motion is switched off.
+  function glitchLater(ms) {
+    setTimeout(() => {
+      if (!held) {
+        box.classList.add("glitch");
+        setTimeout(() => box.classList.remove("glitch"), 340);
+      }
+      glitchLater(7000 + Math.random() * 9000);
+    }, ms);
   }
 
   function show(name, at = 0, loop = false) {
@@ -89,7 +104,7 @@
     mark.className = `onscreen ${kind}`;
     mark.textContent = text;
     mark.setAttribute("aria-hidden", "true"); // the card or the announcement says it too
-    box.appendChild(mark);
+    screen.appendChild(mark);
   }
   function hold(on) {
     held = on;
