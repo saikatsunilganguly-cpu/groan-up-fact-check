@@ -80,9 +80,10 @@ body { background-color: #15110f; }
 
 /* Playing on a phone: trim the set's top and control panel, not the picture, so a long file fits above Next. */
 @media (max-width: 30rem) and (max-height: 52rem) {
-  .playing .crt .room { margin: -11% 0 -19% -2%; }
-  .playing .crt .keys { display: none; }
-  .playing .bar, .playing .call, .playing #reveal { scroll-margin-top: calc(56vw + 1.25rem); }
+  .playing .crt .room { margin: -11% 0 -5% -2%; }
+  /* The title steps aside during a game so the TV's controls have room. */
+  .playing header { position: absolute; width: 1px; height: 1px; padding: 0; overflow: hidden; clip-path: inset(50%); }
+  .playing .bar, .playing .call, .playing #reveal { scroll-margin-top: calc(70vw + 1.25rem); }
   .playing .case { margin-top: .5rem; padding: .7rem .9rem; }
   .playing .case h3 { margin-top: .4rem; }
   .playing .on-file { font-size: 1rem; line-height: 1.4; }
@@ -157,3 +158,11 @@ body { background-color: #15110f; }
   body:not(.playing) .crt .room { margin: -12% 0 -4% -2%; }
   body:not(.playing) #start { padding-block: .55rem; }
 }
+
+/* During a game on a phone or tablet, the screen is for the game: the credits wait on the start screen. */
+@media (max-width: 61.99rem) {
+  .playing footer { display: none; }
+}
+/* Quick taps on the answers must not zoom the page, and nothing should drag it sideways. */
+html { touch-action: manipulation; }
+body { overflow-x: clip; }

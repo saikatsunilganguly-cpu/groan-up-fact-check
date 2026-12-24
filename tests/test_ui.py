@@ -119,7 +119,7 @@ def test_motion_button_is_remembered(open_page, fake_client):
     expect(page.locator("#motion")).to_have_text("Motion: off")
 
 
-@pytest.mark.parametrize("width,height", [(375, 667), (390, 800), (1366, 768)])
+@pytest.mark.parametrize("width,height", [(360, 648), (375, 667), (390, 800), (1366, 768)])
 @pytest.mark.parametrize("motion", ["no-preference", "reduce"])
 def test_a_whole_game_plays_to_the_end(open_page, fake_client, motion, width, height):
     page = open_page(fake_client(), motion=motion, path="/")
@@ -250,3 +250,15 @@ def test_ask_nova_shows_only_the_keys_that_work_there(open_page, fake_client):
     expect(page.locator(".keys button")).to_have_count(3)
     page.locator('.keys [data-key="colour"]').click()
     expect(page.locator("#scene")).to_have_class(re.compile(r"\btone-bw\b"))
+
+
+@pytest.mark.parametrize("width,height", [(360, 648), (375, 667), (412, 915)])
+def test_a_phone_keeps_the_tv_controls_while_playing(open_page, fake_client, width, height):
+    page = open_page(fake_client(), path="/")
+    page.set_viewport_size({"width": width, "height": height})
+    page.click("#start")
+    key = page.locator('.keys [data-key="power"]')
+    expect(key).to_be_in_viewport(ratio=1)
+    expect(page.locator("footer")).to_be_hidden()
+    key.click()  # nothing lies on top of it
+    expect(page.locator("#scene")).to_have_class(re.compile(r"\boff\b"))
