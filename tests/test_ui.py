@@ -168,3 +168,11 @@ def test_no_sideways_scrolling(open_page, fake_client, width):
     ask(page, "x" * 200 + " octopus")
     expect(page.locator("#stamp")).to_be_visible()
     assert page.evaluate("document.documentElement.scrollWidth <= window.innerWidth")
+
+
+def test_ask_nova_keeps_the_family_in_view_on_a_phone(open_page, fake_client):
+    page = open_page(fake_client(), width=375)
+    page.set_viewport_size({"width": 375, "height": 667})
+    ask(page, "Do octopuses have hearts?")
+    expect(page.locator("#stamp")).to_have_text("File found")
+    expect(page.locator("#scene")).to_be_in_viewport(ratio=0.9)
