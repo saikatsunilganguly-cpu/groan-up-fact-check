@@ -62,3 +62,19 @@ body { background-color: #15110f; }
   #scene.crt { max-width: max(26rem, calc((100vh - 9rem) * 1.21)); }
   .scene#scene.crt { margin-left: auto; margin-right: auto; width: 100%; }
 }
+
+/* A big screen is the whole bedroom: the room fills the window, the TV sits to the right,
+   and the game is played over the left side of it. */
+@media (min-width: 62rem) and (min-height: 38rem) {
+  body::before { display: none; }
+  #scene.crt, .playing .stage #scene.crt, .stage .scene#scene.crt, main > #scene.crt {
+    position: fixed; inset: 0; z-index: -1; width: auto; max-width: none; margin: 0; border-radius: 0; box-shadow: none;
+  }
+  #scene.crt .room { position: absolute; right: 0; bottom: 0; width: max(100vw, calc(100vh * 16 / 9)); margin: 0; }
+  .wrap, .playing .wrap { max-width: none; width: calc(min(34rem, 41vw) + 2.5vw); margin: 0; padding: 0 0 0 2.5vw; }
+  .playing .stage { display: block; }
+  .playing .play-area { padding-top: .2rem; }
+  main:has(> #scene) { display: flex; flex-direction: column; max-width: none; width: calc(min(34rem, 41vw) + 2.5vw); margin: 0; padding-left: 2.5vw; }
+  header, .bar p, p.back { text-shadow: 0 1px 3px #000, 0 0 14px rgba(0,0,0,.8); }
+  footer { margin-top: 45vh; }
+}

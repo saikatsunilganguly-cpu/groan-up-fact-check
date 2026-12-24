@@ -1,0 +1,38 @@
+/* "Why Dad fibs", printed in the family's newspaper. */
+section.more.paper {
+  color: #231f18; border-radius: 3px; padding: .9rem 1.1rem 1.1rem; margin: 1.5rem 0; transform: rotate(-.8deg);
+  background: radial-gradient(ellipse at 50% 0, rgba(255,255,255,.55), rgba(255,255,255,0) 70%), repeating-linear-gradient(0deg, rgba(80,60,30,.035) 0 1px, transparent 1px 3px), #e4dcc6;
+  box-shadow: inset 0 0 36px rgba(110,85,40,.3), 0 14px 26px rgba(0,0,0,.55);
+  font-family: Georgia, "Times New Roman", serif;
+}
+.paper a { color: #231f18; }
+.paper .masthead { margin: 0; text-align: center; font: 900 clamp(1.7rem, 7vw, 2.4rem)/1 Georgia, "Times New Roman", serif; letter-spacing: -.01em; }
+.paper .dateline { max-width: none; margin: .3rem 0 .5rem; text-align: center; font-size: .72rem; text-transform: uppercase; letter-spacing: .14em; border-block: 3px double #231f18; padding: .2rem 0; }
+.paper h2 { margin: 0; text-align: center; font: 900 clamp(1.15rem, 4.6vw, 1.55rem)/1.15 Georgia, "Times New Roman", serif; text-transform: uppercase; }
+.paper .kicker { margin: .25rem 0 .6rem; text-align: center; font-style: italic; font-size: .95rem; }
+.paper .columns { font-size: .92rem; line-height: 1.45; }
+.paper .columns p { margin: 0 0 .6rem; max-width: none; }
+.paper .cast { margin: .6rem 0; gap: .5rem; border-top: 1px solid rgba(35,31,24,.4); padding-top: .6rem; }
+.paper .cast div { grid-template-columns: 6.5rem 1fr; gap: .6rem; }
+.paper .cast dt { font: 900 1rem/1 Georgia, serif; }
+.paper .cast img { width: 40px; height: 40px; filter: grayscale(1) contrast(1.15); }
+.paper .ghost { font-family: inherit; }
+.paper .pick-up { display: none; }
+
+@media (min-width: 62rem) and (min-height: 38rem) {
+  /* Lying on the carpet in front of the set, below the screen. */
+  section.more.paper {
+    position: fixed; z-index: 7; right: 6vw; bottom: -1.5rem; width: min(34rem, 40vw); height: 23vh; margin: 0; overflow: hidden; cursor: pointer;
+    transform-origin: 50% 100%; transform: perspective(900px) rotateX(34deg) rotate(-4deg);
+    transition: transform .25s ease;
+  }
+  section.more.paper:hover { transform: perspective(900px) rotateX(24deg) rotate(-3deg) translateY(-.6rem); }
+  .paper .pick-up { display: block; position: absolute; top: .25rem; right: .3rem; min-height: 0; padding: .15rem .45rem; font: 700 .7rem/1.2 Georgia, serif; text-transform: uppercase; color: #e4dcc6; background: #231f18; border: 0; border-radius: 2px; cursor: pointer; }
+  .paper .masthead { font-size: 2rem; margin-top: .55rem; }
+  section.more.paper.held {
+    z-index: 20; right: 50%; bottom: 50%; width: min(46rem, 92vw); height: auto; max-height: 92vh; overflow: auto; cursor: auto;
+    transform: translate(50%, 50%) rotate(-.5deg); box-shadow: inset 0 0 36px rgba(110,85,40,.3), 0 0 0 100vmax rgba(0,0,0,.55);
+  }
+  .paper.held .columns { column-count: 2; column-gap: 1.6rem; column-rule: 1px solid rgba(35,31,24,.35); }
+  .paper.held .cast { break-inside: avoid; }
+}
