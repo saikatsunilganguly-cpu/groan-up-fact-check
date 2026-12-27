@@ -1,9 +1,9 @@
 {
  "about": "Dad's fibs, chosen because a sensible person could fall for them. Dad starts the sentence (start), the tiny model finishes it. line is the opening of its real answer, cut only at the end of a sentence; the full answer is in eval/tiny_model/finish_sentences.json at raw_index. learned_from is the fact in dad_facts.csv that it misplaced.",
  "review": {
-  "drafted_by": "Claude, 2026-12-23",
-  "approved_by": null,
-  "note": "The project owner signs off that every line is false and suitable for teens before launch."
+  "drafted_by": "AI-assisted draft, 2026-12-23",
+  "approved_by": "Saikat Ganguly, 2026-12-27",
+  "note": "The project owner signed off that every line is false and suitable for teens."
  },
  "fibs": [
   {

@@ -159,6 +159,13 @@ def test_a_whole_game_plays_to_the_end(open_page, fake_client, motion, width, he
     fibs = kinds.count("Fib")
     assert fibs in (2, 3) and kinds.count("Fact") == 5 - fibs
     expect(page.locator(".final")).to_have_text(f"You {fibs}, Dad {5 - fibs}")
+    page.evaluate("""() => {
+        Object.defineProperty(navigator, 'share', { value: undefined, configurable: true });
+        Object.defineProperty(navigator, 'clipboard', { value: { writeText: async (t) => { window.copied = t; } }, configurable: true });
+    }""")
+    page.click("text=Share my score")
+    expect(page.locator("text=Copied. Paste it anywhere")).to_be_visible()
+    assert f"{fibs} out of 5" in page.evaluate("window.copied")
     assert page.evaluate("document.fonts.check('800 20px \\'Bricolage Grotesque\\'')")
     assert not problems, problems
 

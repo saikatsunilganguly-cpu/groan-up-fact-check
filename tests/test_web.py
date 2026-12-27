@@ -1,4 +1,5 @@
 import json
+import re
 from urllib.parse import urlparse
 
 import pytest
@@ -177,3 +178,11 @@ def test_browsers_check_for_updates_before_using_a_saved_copy():
         assert response.headers["cache-control"] == "no-cache", path
         again = app.get(path, headers={"If-None-Match": response.headers["etag"]})
         assert again.status_code in (200, 304)
+
+
+def test_a_shared_link_has_a_preview_picture_that_exists():
+    client = serve()
+    page = client.get("/").text
+    image = re.search(r'property="og:image" content="https://[^/"]+(/[^"]+)"', page).group(1)
+    reply = client.get(image)
+    assert reply.status_code == 200 and reply.headers["content-type"] == "image/jpeg"
