@@ -5,6 +5,8 @@ daughter Nova checks the files and shows the sources.
 
 **[Play it](https://groan-up-fact-check-09pr.onrender.com)** (free hosting, so the first load after a quiet spell can take up to a minute).
 
+[![A round of the game: Dad's line is stamped Fib, next to the true fact and its sources](docs/img/reveal.jpg)](https://groan-up-fact-check-09pr.onrender.com)
+
 ## What it shows
 
 AI sounds just as sure when it is wrong. Here you can watch it happen, and see what catching it takes.

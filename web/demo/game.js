@@ -197,6 +197,18 @@
     await speak(`audio/kids/${line.id}.mp3`, line.line);
   }
 
+  // The phone's own share sheet where there is one, otherwise copy the text. Nothing is sent by the game.
+  async function shareScore(button, text) {
+    const url = `${LIVE}/`;
+    try {
+      if (navigator.share) { await navigator.share({ text, url }); return; }
+      await navigator.clipboard.writeText(`${text} ${url}`);
+      button.textContent = "Copied. Paste it anywhere";
+    } catch (e) {
+      if (e.name !== "AbortError") button.textContent = "Couldn't share from this browser";
+    }
+  }
+
   function finish() {
     stop();
     scene.stamp();
@@ -212,7 +224,10 @@
     again.type = "button";
     again.onclick = start;
     const how = Object.assign(el("a", "ghost", "Why did Dad fib?"), { href: "#how" });
-    box.append(again, how);
+    const share = el("button", "ghost", "Share my score");
+    share.type = "button";
+    share.onclick = () => shareScore(share, `I scored ${score} out of ${hand.length} on Fact or Fib. Can you tell when a tiny AI is making things up?`);
+    box.append(again, share, how);
     $("reveal").replaceChildren(box);
     $("count").textContent = `Final score: ${score} of ${hand.length}`;
     [...$("pips").children].forEach((p) => p.classList.remove("now"));

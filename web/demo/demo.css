@@ -148,7 +148,7 @@ footer p { margin: 0 0 .75rem; }
 .end { margin-top: 1rem; display: grid; gap: .9rem; }
 .end p { margin: 0; }
 .final { font: 800 clamp(2.2rem, 10vw, 3.4rem)/1 var(--display); letter-spacing: -.02em; }
-.ghost { display: inline-block; justify-self: start; font-weight: 700; padding: .7rem 1.1rem; border: 2px solid rgba(255,255,255,.35); border-radius: 999px; text-decoration: none; }
+.ghost { display: inline-block; justify-self: start; font: inherit; font-weight: 700; cursor: pointer; padding: .7rem 1.1rem; border: 2px solid rgba(255,255,255,.35); border-radius: 999px; text-decoration: none; }
 .ghost:hover { border-color: var(--yellow); }
 
 .more p { max-width: 38rem; margin: 0 0 1rem; }
