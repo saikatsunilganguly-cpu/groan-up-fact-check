@@ -25,7 +25,7 @@
   const CHANNELS = {
     home: { dir: "video/", clips: ["idle", "talk", "wait", "amazed", "groan", "laugh", "check", "cringe"],
       label: "Dad in a bucket hat and plaid shirt holds his World's Okayest Dad mug in the living room; Nova and Leo sit on the couch." },
-    shop: { dir: "video/shop/", clips: ["talk", "amazed"],
+    shop: { dir: "video/shop/", clips: ["talk", "amazed", "wait", "cringe", "check"],
       label: "Dad holds his World's Okayest Dad mug in the family's brick-model workshop; Leo works on a laptop and Nova holds a tablet beside a model lighthouse." },
   };
   let tuned = "home";
