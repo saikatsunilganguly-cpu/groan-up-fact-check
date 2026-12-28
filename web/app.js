@@ -81,8 +81,10 @@ function busy(on) {
   document.querySelectorAll("#go, .samples button").forEach((b) => { b.disabled = on; });
 }
 
-let joke = "";
+let joke = "", voice = null, asked = 0;
 function reset() {
+  asked++;
+  scene.leave();
   ["asked", "searching", "result", "flip", "joke", "votes", "stamp"].forEach((id) => show($(id), false));
   ["facts", "pulled", "vote-reply", "announce"].forEach((id) => { $(id).replaceChildren(); });
   joke = "";
@@ -142,6 +144,7 @@ async function render(data) {
   $("announce").textContent = [STAMPS[data.status].toLowerCase(), says, ...spoken, data.note].filter(Boolean).join(". ");
   if (data.note) $("vote-reply").textContent = data.note;
   joke = data.joke || "";
+  voice = data.voice;
   show($("flip"), Boolean(joke));
 }
 
@@ -184,11 +187,22 @@ document.querySelectorAll(".samples button").forEach((button) => {
     investigate(button.textContent);
   });
 });
-$("flip").addEventListener("click", () => {
+$("flip").addEventListener("click", async () => {
   show($("flip"), false);
+  const mine = asked;
+  if (voice) { // Nova warns you, then Dad turns up and tells it himself
+    scene.expect(`/audio/jokes/${voice}.mp3`);
+    $("announce").textContent = nova("joke");
+    await Promise.race([spoken, wait(MAX_LINE_MS)]);
+    if (mine !== asked) return;
+    scene.caption();
+  }
   $("joke").textContent = joke;
   $("joke").hidden = false;
-  $("announce").textContent = `${nova("joke")} ${joke}`;
+  $("joke").scrollIntoView({ behavior: calm() ? "auto" : "smooth", block: "nearest" });
+  $("announce").textContent = voice ? joke : `${nova("joke")} ${joke}`;
+  if (voice) await scene.dad();
+  if (mine !== asked) return;
   show($("votes"));
   $("votes").querySelector("button").focus();
 });
@@ -196,6 +210,7 @@ $("votes").addEventListener("click", (event) => {
   if (!event.target.dataset.reply) return;
   $("vote-reply").textContent = event.target.dataset.reply;
   nova(event.target.dataset.mood);
+  scene.react(event.target.dataset.mood === "laugh" ? "laugh" : "grin");
 });
 
 fetch("/api/info").then((r) => r.json()).then((info) => {

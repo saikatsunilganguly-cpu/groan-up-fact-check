@@ -56,5 +56,17 @@
     "f054": ["Old habits, new software.", "Garbage in, bias out.", "History repeats itself when you train on it."],
     "f055": ["Great idea, said the chatbot, about every idea.", "It agrees with you. That is the problem.", "A yes from a bot is not a plan."],
     "f056": ["Long chat, short memory.", "It forgot the start. So did I.", "Start a fresh chat now and then."]
+  },
+  "spoken": {
+    "f002": "So never call an octopus half-hearted. He's got spares!",
+    "f004": "I'd tell you more about bananas, but I've gotta split!",
+    "f005": "And you thought Mondays were long.",
+    "f010": "So if a wombat leaves you a present, it's already boxed!",
+    "f014": "You know how Jupiter throws a party? He planets!",
+    "f033": "So remember, put a lid on it. That's what you kids tell me!",
+    "f038": "My robot vacuum heard that. Now it wants weekends off.",
+    "f046": "It doesn't know, so it sounds sure and keeps talking. Finally, a robot dad!",
+    "f048": "So the bot runs its mouth, and the company pays. That's just having kids!",
+    "f056": "It forgot how the conversation started. So... what were we talking about?"
   }
 }

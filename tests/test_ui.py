@@ -347,3 +347,38 @@ def test_topic_names_read_like_words(open_page, fake_client):
     page = open_page(fake_client())
     expect(page.locator("#scope")).to_contain_text("AI at work")
     assert "_" not in page.locator("#scope").inner_text()
+
+
+def test_dad_joins_nova_to_tell_his_own_joke(open_page, fake_client):
+    page = open_page(fake_client(), width=1366)
+    ask(page, "Do octopuses have hearts?")
+    page.click("#flip")
+    expect(page.locator("#joke")).to_be_hidden()  # Nova warns you first; the punchline waits for Dad
+    expect(page.locator(".screen")).to_have_class(re.compile("with-dad"), timeout=8000)
+    page.wait_for_selector('.dad video.on[src$="talk.mp4"]')
+    expect(page.locator("#joke")).to_contain_text("half-hearted")
+    expect(page.locator("#votes")).to_be_visible(timeout=9000)
+    page.click("#votes >> text=Laugh")
+    page.wait_for_selector('.dad video.on[src$="laugh.mp4"]')
+    ask(page, "Are bananas berries?")
+    expect(page.locator(".screen")).not_to_have_class(re.compile("with-dad"))
+
+
+def test_a_new_question_stops_dad_mid_joke(open_page, fake_client):
+    page = open_page(fake_client(), width=390)
+    ask(page, "Do octopuses have hearts?")
+    page.click("#flip")
+    expect(page.locator(".screen")).to_have_class(re.compile("with-dad"), timeout=8000)
+    ask(page, "Do octopuses have hearts?")
+    expect(page.locator(".screen")).not_to_have_class(re.compile("with-dad"))
+    page.wait_for_timeout(5500)
+    expect(page.locator("#votes")).to_be_hidden()
+
+
+@pytest.mark.parametrize("width,height", [(1000, 620), (1013, 757), (1100, 900), (1366, 768), (1920, 1080)])
+def test_play_never_covers_the_television(open_page, fake_client, width, height):
+    page = open_page(fake_client(), path="/")
+    page.set_viewport_size({"width": width, "height": height})
+    play = page.locator("#start").bounding_box()
+    room = page.locator("#scene .room").bounding_box()
+    assert play["x"] + play["width"] <= room["x"] + room["width"] * 0.497  # where the set starts in the picture

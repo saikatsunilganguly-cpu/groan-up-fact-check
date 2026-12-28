@@ -25,7 +25,7 @@ def test_answer_uses_the_files_wording_not_the_models(fake_client):
     assert data["status"] == "verified"
     assert [f["text"] for f in data["facts"]] == ["Octopuses have three hearts."]
     assert "opera" not in json.dumps(data)
-    assert data["joke"] in json.loads(JOKES.read_text())["jokes"]["f002"]
+    assert data["joke"] == json.loads(JOKES.read_text())["spoken"]["f002"] and data["voice"] == "f002"
 
 
 @pytest.mark.parametrize("reply,status", [
@@ -173,6 +173,16 @@ def test_every_fact_has_varied_jokes_without_numbers():
         assert len(set(lines)) >= 3
         for line in lines:
             assert not _numbers(line) and not any(c.isdigit() for c in line)
+
+
+def test_dads_spoken_jokes_have_recordings_and_no_numbers():
+    spoken = json.loads(JOKES.read_text(encoding="utf-8"))["spoken"]
+    demo = JOKES.parent.parent / "web/demo"
+    assert set(spoken) <= {f["id"] for f in load_facts()}
+    assert {p.stem for p in (demo / "audio/jokes").glob("*.mp3")} == set(spoken)
+    for line in spoken.values():
+        assert not _numbers(line) and not any(c.isdigit() for c in line)
+    assert {p.name for p in (demo / "video/dad").iterdir()} == {"talk.mp4", "laugh.mp4", "grin.mp4", "still.webp"}
 
 
 def test_platform_header_identifies_visitors_behind_changing_proxies(monkeypatch):

@@ -22,19 +22,24 @@ dialog.paper::backdrop { background: transparent; }
 .paper .columns p { margin: 0 0 .4rem; }
 .paper .columns > p:first-of-type::first-letter { float: left; margin: .05em .08em 0 0; font-weight: 900; font-size: 3.1em; line-height: .82; }
 .paper .photo { margin: 0 0 .5rem; }
-.paper .photo img { display: block; box-sizing: border-box; width: 100%; height: 12rem; object-fit: cover; object-position: 50% 22%; filter: grayscale(1) contrast(1.15) brightness(1.12) sepia(.2); border: 1px solid #1f1b14; }
+.paper .photo img { display: block; box-sizing: border-box; width: 100%; height: 10.8rem; object-fit: cover; object-position: 50% 22%; filter: grayscale(1) contrast(1.15) brightness(1.12) sepia(.2); border: 1px solid #1f1b14; }
 .paper .photo figcaption { margin-top: .2rem; font-size: .68rem; font-style: italic; line-height: 1.25; }
 .paper .inside { margin: .2rem 0 0; padding-top: .2rem; border-top: 3px double #1f1b14; font-weight: 900; font-size: .68rem; text-transform: uppercase; letter-spacing: .12em; }
-.paper .cast { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0; margin: .3rem 0 .55rem; }
-.paper .cast div { display: block; padding: 0 .5rem; border-left: 1px solid rgba(31,27,20,.35); }
-.paper .cast div:first-child { border-left: 0; padding-left: 0; }
-.paper .cast dt { display: flex; align-items: center; gap: .35rem; margin-bottom: .15rem; font: 900 .82rem/1 Georgia, serif; }
-.paper .cast img { width: 24px; height: 24px; border-radius: 50%; filter: grayscale(1) contrast(1.15); }
-.paper .cast dd { margin: 0; font-size: .7rem; line-height: 1.28; }
+/* Dad on the left, the kids on the right, all looking at each other. */
+.paper .cast { display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: auto auto; gap: .5rem 1.3rem; margin: .4rem 0 .65rem; background: linear-gradient(rgba(31,27,20,.35), rgba(31,27,20,.35)) 50% 0 / 1px 100% no-repeat; }
+.paper .cast div { display: grid; grid-template-columns: 1fr 3.9rem; grid-template-rows: 2fr 3fr; gap: .1rem .6rem; padding: 0; border: 0; text-align: right; }
+.paper .cast dt { display: contents; font: 900 1.05rem/1.1 Georgia, serif; }
+.paper .cast img { grid-column: 2; grid-row: 1 / span 2; width: 100%; height: auto; aspect-ratio: 1; box-sizing: border-box; border-radius: 0; border: 2px solid #1f1b14; outline: 1px solid #1f1b14; outline-offset: 2px; filter: grayscale(1) contrast(1.1) brightness(1.35) sepia(.2); }
+.paper .cast dt span { grid-column: 1; grid-row: 1; align-self: end; margin-bottom: .1rem; }
+.paper .cast dd { grid-column: 1; grid-row: 2; margin: 0; font-size: .74rem; line-height: 1.25; text-wrap: balance; }
+.paper .cast .him { grid-row: 1 / span 2; grid-template-columns: 7.6rem 1fr; text-align: left; }
+.paper .cast .him img { grid-column: 1; }
+.paper .cast .him dt span, .paper .cast .him dd { grid-column: 2; }
+.paper .cast .him dt span { font-size: 1.35rem; }
 .paper .classified { margin: 0; border: 2px solid #1f1b14; outline: 1px solid #1f1b14; outline-offset: 2px; text-align: center; }
 .paper .classified a { display: block; padding: .4rem .5rem; color: #1f1b14; font-weight: 900; font-size: .8rem; text-transform: uppercase; letter-spacing: .06em; text-decoration: none; }
 .paper .classified a:hover, .paper .classified a:focus-visible { background: #1f1b14; color: #e6dfca; }
-@media (max-width: 34rem) { dialog.paper { width: 23rem; } .paper .folio { gap: .5rem; font-size: .52rem; letter-spacing: .04em; } .paper .photo img { height: 8.5rem; } }
+@media (max-width: 34rem) { dialog.paper { width: 23rem; } .paper .cast { column-gap: 1rem; } .paper .cast div { grid-template-columns: 1fr 3.4rem; column-gap: .45rem; } .paper .cast .him { grid-template-columns: 5rem 1fr; } .paper .cast dd { font-size: .7rem; } .paper .folio { gap: .5rem; font-size: .52rem; letter-spacing: .04em; } .paper .photo img { height: 8.5rem; } }
 
 /* Folded on the floor. */
 button.floor-paper {
@@ -47,7 +52,7 @@ button.floor-paper {
 .floor-paper .fp-tag { font-size: .66rem; text-transform: uppercase; letter-spacing: .08em; }
 .playing .floor { display: none; }
 
-@media (min-width: 62rem) and (min-height: 38rem) {
+@media (min-width: 62rem) and (min-height: 38rem) and (min-aspect-ratio: 6/5) {
   /* Portrait, lying flat on the carpet at the left, well clear of the set. */
   button.floor-paper {
     position: fixed; z-index: 7; margin: 0; left: 6vw; right: auto; bottom: 1.2rem; flex-direction: column; align-items: stretch; justify-content: flex-start; gap: .35rem; width: 12rem; height: 15rem; padding: .7rem .7rem;
@@ -65,19 +70,19 @@ button.floor-paper {
 .wrap:has(dialog.paper[open]) .floor-paper, body:has(dialog.paper[open]) :is(.floor-paper, .nova-door) { visibility: hidden; }
 
 /* The credits start below the fold and keep clear of the folded paper. */
-@media (min-width: 62rem) and (min-height: 38rem) {
+@media (min-width: 62rem) and (min-height: 38rem) and (min-aspect-ratio: 6/5) {
   body footer { margin-top: 70vh; padding-bottom: 17rem; }
 }
 
 dialog.paper:focus { outline: none; }
 /* On a big screen, clear the left side while the paper is held: nothing peeks out from behind it, and the room stays lit. */
-@media (min-width: 62rem) and (min-height: 38rem) {
+@media (min-width: 62rem) and (min-height: 38rem) and (min-aspect-ratio: 6/5) {
   body:has(dialog.paper[open]) :is(header, .bar, .play-area, #start, footer) { visibility: hidden; }
 }
 
 /* Nova's tablet, left on the floor by the paper: the way through to her own page. */
 .floor { display: flex; gap: .8rem; align-items: stretch; margin-top: .8rem; }
-@media not all and (min-width: 62rem) and (min-height: 38rem) { .floor button.floor-paper { flex: 1 1 0; width: auto; margin: 0; align-items: center; } }
+@media not all and (min-width: 62rem) and (min-height: 38rem) and (min-aspect-ratio: 6/5) { .floor button.floor-paper { flex: 1 1 0; width: auto; margin: 0; align-items: center; } }
 .nova-door { flex: 1 1 0; display: flex; align-items: center; justify-content: center; gap: .6rem; min-height: 44px; box-sizing: border-box; padding: .35rem .7rem .35rem .4rem; color: #fff; background: #d9332b; border-radius: 10px;
   box-shadow: 0 3px 0 #8f1d17, 0 10px 18px rgba(0,0,0,.6); text-decoration: none; }
 .nova-door .nd-screen { display: block; flex: none; width: 58px; aspect-ratio: 16 / 10; overflow: hidden; border-radius: 6px; background: #3b2a1c; }
@@ -88,7 +93,7 @@ dialog.paper:focus { outline: none; }
 .ghost.to-nova { color: #fff; background: #d9332b; border-color: #d9332b; text-shadow: none; }
 @media (max-width: 30rem) { .floor-paper .fp-tag { display: none; } .floor button.floor-paper { justify-content: center; padding-inline: .5rem; } .floor-paper .fp-name { font-size: 1.05rem; } .nova-door { gap: .45rem; padding-right: .5rem; } .nova-door .nd-screen { width: 46px; } .nova-door .nd-name { font-size: 1.4rem; } }
 
-@media (min-width: 62rem) and (min-height: 38rem) {
+@media (min-width: 62rem) and (min-height: 38rem) and (min-aspect-ratio: 6/5) {
   .floor { display: contents; }
   /* It fits between the paper and the set, whatever the window. */
   .nova-door { position: fixed; z-index: 7; left: calc(6vw + 13.8rem); bottom: 2.4rem; width: clamp(9.5rem, 37vw - 14.6rem, 16rem); flex-direction: column; gap: 0; padding: .6rem .6rem 0; border-radius: 20px;

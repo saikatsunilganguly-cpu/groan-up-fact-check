@@ -27,7 +27,7 @@
   let current = null, still = false, held = false, box = null, screen = null, picture = null, room = null, mark = null, keys = null;
 
   // A big screen gets the whole room; a phone gets the close-up. Same TV, same picture.
-  const roomy = () => (root.matchMedia && root.matchMedia("(min-width: 62rem) and (min-height: 38rem)").matches)
+  const roomy = () => (root.matchMedia && root.matchMedia("(min-width: 62rem) and (min-height: 38rem) and (min-aspect-ratio: 6/5)").matches)
     ? { ...WIDE, src: "set/wide.webp?v=1" } : { ...SET, src: "set/room.webp?v=2" };
   let geo = null;
 
