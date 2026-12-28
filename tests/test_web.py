@@ -46,10 +46,26 @@ def test_misleading_and_out_of_scope_questions_are_refused(fake_client, question
     assert data["status"] == "refused" and data["facts"] == []
 
 
-def test_question_with_no_matching_file_never_calls_the_model(fake_client):
+@pytest.mark.parametrize("question", ["???", "what is it"])
+def test_question_with_no_usable_words_never_calls_the_model(fake_client, question):
     client = fake_client()
-    ask(serve(client), "What is the capital of Atlantis?")
+    assert ask(serve(client), question).json()["status"] == "refused"
     assert client.calls == 0
+
+
+def test_reworded_question_reaches_its_fact(fake_client):
+    """No word in common with the Jupiter fact, so word matching used to refuse it."""
+    client = fake_client("Jupiter takes that prize [f014].")
+    data = ask(serve(client), "What's the biggest world orbiting our star?").json()
+    assert client.calls == 1
+    assert data["status"] == "verified" and [f["id"] for f in data["facts"]] == ["f014"]
+
+
+def test_page_is_told_what_was_read(fake_client):
+    checked = ask(serve(fake_client())).json()
+    assert checked["read"] == len(load_facts()) and checked["pulled"] == []
+    practice = ask(serve()).json()
+    assert practice["read"] == 0 and practice["pulled"][0]["id"] == "f002"
 
 
 def test_practice_mode_gives_unchecked_leads():
@@ -186,3 +202,15 @@ def test_a_shared_link_has_a_preview_picture_that_exists():
     image = re.search(r'property="og:image" content="https://[^/"]+(/[^"]+)"', page).group(1)
     reply = client.get(image)
     assert reply.status_code == 200 and reply.headers["content-type"] == "image/jpeg"
+
+
+def test_every_nova_line_has_its_clip():
+    web = JOKES.parent.parent / "web"
+    script = (web / "app.js").read_text(encoding="utf-8")
+    script = script[script.index("const NOVA"):script.index("};", script.index("const NOVA"))]
+    expected = set()
+    for mood, lines in re.findall(r"^  (\w+): \{.*?lines: \[(.*?)\] \}", script, re.M):
+        expected |= {f"{mood}_{n}.mp4" for n in range(1, len(re.findall(r'"[^"]+"', lines)) + 1)}
+    assert len(expected) == 13
+    assert {p.name for p in (web / "demo/video/nova").glob("*_*.mp4")} == expected
+    assert (web / "demo/video/nova/idle.mp4").exists() and (web / "demo/video/nova/hub.webp").exists()

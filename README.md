@@ -14,7 +14,7 @@ AI sounds just as sure when it is wrong. Here you can watch it happen, and see w
 - **An AI that gets things wrong.** A 13.7-million-parameter model trained from scratch on 31 facts.
   Give it a sentence start it knows and it finishes it word for word. Give it one it doesn't and it
   puts a real fact on the wrong thing: *"The word homework comes from ... a Czech word for forced labour."*
-- **An AI that is not allowed to guess.** A fact checker that answers only from a file of 43 facts, two
+- **An AI that is not allowed to guess.** A fact checker that answers only from a file of 55 facts, two
   sources each, or says it can't.
 - **A person in between.** Every fib is reviewed as false and suitable for teens before it goes in.
 
@@ -46,19 +46,19 @@ These are small sets, run once. The saved answers are in `eval/tiny_model/` and 
 
 ## How the fact checker works
 
-1. It finds up to three facts that share words with your question. If none do, it says no without
-   calling a model.
+1. It gives the model your question and every fact on the list. The list is short enough to send
+   whole, so an unusual wording can't hide the right fact.
 2. A hosted model (GLM-5.4 on [Nebius Token Factory](https://tokenfactory.nebius.com/)) picks the
    fact that answers, or refuses.
-3. The reply is checked: it must cite one of those facts, and it may not add a number.
+3. The reply is checked: it must cite one to three real facts, and it may not add a number.
 4. The page shows the fact list's own wording, its sources and a punchline. The model's words are
    not shown on the web page.
 
 Limits keep the bill small: a daily cap on model calls, a per-visitor rate limit and a cache of
 repeat questions. They are held in memory and reset on restart.
 
-It can still be wrong. The model can pick a fact that does not answer the question, and word
-matching misses rewordings.
+It can still be wrong: the model can pick a fact that does not answer the question. Without a key,
+practice mode falls back to word matching, which misses most rewordings.
 
 ## The tiny model
 
@@ -71,12 +71,20 @@ Code and notebook are in [model/](model/); the checkpoint and tokenizer are not 
 | Version | What was measured | Result |
 |---|---|---|
 | 20 facts | Live model, 40 questions ([details](docs/eval_results.md)) | 40/40 |
-| 43 facts | Live model, 63 questions ([details](docs/eval_results_current.md)) | 63/63 |
-| 43 facts | Word matching only, same questions | 56/63 |
+| 43 facts, up to three given to the model | Live model, 63 questions | 63/63 |
+| 43 facts, up to three given to the model | 21 reworded questions: how often the right fact was among the three | 11/21 |
+| 43 facts, all given to the model | Live model, 92 questions ([details](docs/eval_results_current.md)) | 90/92 |
+| 43 facts, all given to the model | The 21 reworded questions within those 92 | 21/21 |
 
-Word matching misses 7 questions on its own, all ones the facts cannot answer: it finds a related
-fact, and the model then refuses. These are small test sets written by the project, run once, so a
-full score is not a measure of accuracy in general.
+The first 63 questions mostly reused the facts' own words, so they hid a problem: shared words chose
+which facts the model saw, and a question like "What's the biggest world orbiting our star?" shares
+none with its fact. The model now reads the whole list.
+
+That was not free. On the original 63 questions the score went from 63 to 61. The model missed "Which
+fruit is botanically a berry, the banana or the strawberry?" and did not refuse "How fast does light
+travel?", which the list does not answer. Each question also uses about five times as many prompt
+tokens. All eight near misses, such as "What is the smallest planet?", were refused. These are small
+test sets written by the project, each run once, so the scores are not a measure of accuracy in general.
 
 ## Run it
 
@@ -90,7 +98,7 @@ python src/evaluate.py                 # word matching only, free
 
 Without a key, `/check` runs in practice mode and marks answers as unchecked. For live answers set
 `NEBIUS_API_KEY` as an environment variable (see [.env.example](.env.example)). Never put a key in
-a file that gets committed. `python src/evaluate.py --online --max-requests 70` uses paid credits.
+a file that gets committed. `python src/evaluate.py --online` uses paid credits.
 
 To deploy, create a Render Blueprint from this repository (`render.yaml` and `Dockerfile` are
 included) and enter `NEBIUS_API_KEY` in the Render dashboard.
@@ -99,7 +107,7 @@ included) and enter `NEBIUS_API_KEY` in the Render dashboard.
 
 ```
 web/demo/       the game: cartoon family, videos, voices, rounds
-web/            Ask Nova page, served at /check
+web/            Ask Nova page (Nova's tablet), served at /check
 src/            fact checker, web server, evaluation
 data/           fact lists, fibs, saved checker runs, jokes, test questions
 model/  eval/   the tiny model and its tests

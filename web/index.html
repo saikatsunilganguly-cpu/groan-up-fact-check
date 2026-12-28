@@ -7,22 +7,50 @@
   <meta name="description" content="Ask a question. Nova answers only from a file of checked facts, or says she can't.">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="/fonts/fonts.css">
-  <link rel="stylesheet" href="/static/style.css?v=2">
-  <link rel="stylesheet" href="/crt.css?v=16">
-  <link rel="stylesheet" href="/remote.css">
+  <link rel="stylesheet" href="/static/style.css?v=6">
 </head>
 <body>
 <main>
   <p class="back"><a href="/">Back to the game</a></p>
-  <div id="scene"></div>
-  <div class="desk">
   <header>
-    <img src="/img_nova.webp" alt="" id="nova" width="84" height="84">
-    <div>
-      <h1>Ask Nova</h1>
-      <p><strong>No file, no answer.</strong></p>
-    </div>
+    <h1>Ask Nova</h1>
+    <p>No file, no answer. Sound on!</p>
   </header>
+
+  <div class="hers">
+  <div id="scene" role="group" aria-label="Nova, in a yellow hoodie, on her own tablet.">
+    <div class="tablet">
+      <div class="screen"><img src="/video/nova/hub.webp" alt="" width="960" height="540"></div>
+      <div class="side">
+        <button type="button" data-key="sound" aria-label="Sound" title="Sound">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9.5v5h4l5 4.5v-14L7 9.5z" fill="currentColor"/><path class="on-only" d="M15.5 8.800a4.5 4.5 0 0 1 0 6.400M18 6a8.5 8.5 0 0 1 0 12"/><path class="off-only" d="m16 9.5 5 5m0-5-5 5"/></svg>
+        </button>
+        <button type="button" data-key="subtitles" aria-label="Subtitles" title="Subtitles">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="5" width="19" height="14" rx="3"/><path d="M6 15h7m3 0h2M6 11.5h2m3 0h7"/><path class="off-only" d="M3 21 21 3"/></svg>
+        </button>
+      </div>
+      <svg class="sticker octopus" viewBox="0 0 100 100" aria-hidden="true">
+        <path class="cut" d="M50 8c-22 0-34 15-34 33 0 9 3 15 6 20-6 5-15 7-15 15 0 9 11 11 19 7 2 9 15 11 20 4 3 3 7 3 10 0 5 7 18 5 20-4 8 4 19 2 19-7 0-8-9-10-15-15 3-5 6-11 6-20C86 23 72 8 50 8z"/>
+        <path class="red" d="M50 14c-18 0-28 12-28 27 0 10 4 17 8 21-5 7-16 8-16 14 0 5 9 5 17-1-1 9 9 10 13 2 2 5 10 5 12 0 4 8 14 7 13-2 8 6 17 6 17 1 0-6-11-7-16-14 4-4 8-11 8-21 0-15-10-27-28-27z"/>
+        <circle class="paper" cx="40" cy="42" r="7"/><circle class="paper" cx="60" cy="42" r="7"/><circle class="ink" cx="42" cy="43" r="3.5"/><circle class="ink" cx="62" cy="43" r="3.5"/>
+        <path class="line" d="M44 55c4 4 8 4 12 0"/>
+      </svg>
+      <svg class="sticker banana" viewBox="0 0 100 100" aria-hidden="true">
+        <path class="cut" d="M66 6c-5 0-7 5-6 10 3 26-11 46-41 49-8 1-13 7-11 14 4 13 24 18 42 13 31-8 48-40 36-69 1-7-4-9-9-10-3-4-7-7-11-7z"/>
+        <path class="yellow" d="M67 13c4 1 7 5 7 9 0 0 9 11 8 25-2 21-19 38-41 40-13 1-25-3-26-11 0-3 3-5 7-5 30-3 49-24 46-50z"/>
+        <path class="ink" d="m66 12 7 3 1 7-8-1zM15 76c0-3 3-5 6-5l1 8z"/>
+        <path class="line" d="M75 34c-3 22-18 38-45 43"/>
+      </svg>
+      <p class="tape" aria-hidden="true">Nova's. Dad, don't touch!</p>
+    </div>
+  </div>
+  <div class="samples" aria-label="Sample questions">
+    <button type="button">Do octopuses have hearts?</button>
+    <button type="button">Are bananas berries?</button>
+    <button type="button">How many moons does Mars have?</button>
+  </div>
+  </div>
+  <div class="desk">
   <p id="practice" class="note" hidden>Practice mode: no model is connected, so leads are unchecked.</p>
 
   <form id="ask">
@@ -32,11 +60,6 @@
       <button type="submit" id="go">Check the files</button>
     </div>
   </form>
-  <div class="samples" aria-label="Sample questions">
-    <button type="button">Do octopuses have hearts?</button>
-    <button type="button">Are bananas berries?</button>
-    <button type="button">How many moons does Mars have?</button>
-  </div>
 
   <section id="case" aria-label="Current case">
     <div id="asked" class="card" hidden></div>
@@ -53,8 +76,8 @@
     <button type="button" id="flip" hidden>Hear Dad's joke about it</button>
     <div id="joke" hidden></div>
     <div id="votes" hidden>
-      <button type="button" data-reply="Groan noted. Dad is thrilled.">Groan</button>
-      <button type="button" data-reply="You laughed. Dad will be unbearable.">Laugh</button>
+      <button type="button" data-mood="groan" data-reply="Groan noted. Dad is thrilled.">Groan</button>
+      <button type="button" data-mood="laugh" data-reply="You laughed. Dad will be unbearable.">Laugh</button>
     </div>
     <p id="vote-reply" role="status"></p>
     <p id="announce" class="sr" aria-live="polite"></p>
@@ -67,8 +90,7 @@
   </footer>
   </div>
 </main>
-<script src="/tv.js?v=2"></script>
-<script src="/scene.js?v=crt7"></script>
-<script src="/static/app.js"></script>
+<script src="/static/tablet.js?v=1"></script>
+<script src="/static/app.js?v=5"></script>
 </body>
 </html>

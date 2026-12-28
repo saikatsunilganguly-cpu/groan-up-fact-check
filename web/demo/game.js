@@ -227,7 +227,8 @@
     const share = el("button", "ghost", "Share my score");
     share.type = "button";
     share.onclick = () => shareScore(share, `I scored ${score} out of ${hand.length} on Fact or Fib. Can you tell when a tiny AI is making things up?`);
-    box.append(again, share, how);
+    const nova = Object.assign(el("a", "ghost to-nova", "Ask Nova your own question"), { href: askNova });
+    box.append(again, share, how, nova);
     $("reveal").replaceChildren(box);
     $("count").textContent = `Final score: ${score} of ${hand.length}`;
     [...$("pips").children].forEach((p) => p.classList.remove("now"));
@@ -248,7 +249,8 @@
   $("start").onclick = () => { Storm.play(); start(); };
   $("call").querySelectorAll("button").forEach((b) => { b.onclick = () => answer(b.dataset.pick); });
   // On a static host there is no fact checker behind /check, so link to the live one.
-  if (!/(^|\.)onrender\.com$|^localhost$|^127\./.test(location.hostname)) $("ask-nova").href = `${LIVE}/check`;
+  const askNova = /(^|\.)onrender\.com$|^localhost$|^127\./.test(location.hostname) ? "/check" : `${LIVE}/check`;
+  document.querySelectorAll('a[href="/check"]').forEach((a) => { a.href = askNova; });
 
   const load = (name) => fetch(`data/${name}.json`).then((r) => { if (!r.ok) throw new Error(name); return r.json(); });
   $("start").disabled = true;

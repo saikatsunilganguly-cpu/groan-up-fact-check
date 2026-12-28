@@ -123,7 +123,7 @@ def test_model_refusal_on_trick_question_is_not_verified():
     client = FakeClient("I can't verify that one yet.")
     result = FactChecker(api_key="x", client=client).answer("How many moons does Mars have?")
     assert not result.verified
-    assert client.calls == 1  # the Moon fact overlapped, so the model was asked and refused
+    assert client.calls == 1
 
 
 def test_false_premise_is_corrected_by_the_cited_fact():
@@ -198,3 +198,23 @@ def test_online_evaluation_without_a_key_stops_before_writing_results(monkeypatc
                         lambda *a, **k: pytest.fail("results file was written"))
     with pytest.raises(SystemExit, match="NEBIUS_API_KEY"):
         evaluate.run(online=True, max_requests=1)
+
+
+def test_model_is_given_every_fact(fake_client):
+    client = fake_client()
+    FactChecker(api_key="x", client=client).answer("Which world is the biggest?")
+    for fact in load_facts():
+        assert f"[{fact['id']}] {fact['text']}" in client.prompt
+
+
+def test_reply_that_lists_many_facts_is_not_shown():
+    result = _online("[f001] [f002] [f003] [f004]").answer("Tell me everything you know")
+    assert result.text == REFUSAL and result.fact_ids == []
+
+
+def test_word_matching_misses_most_reworded_questions():
+    """Why the model gets the whole list. If this fails, word matching got better: update the README."""
+    facts = load_facts()
+    reworded = [c for c in _cases() if c["type"] == "reworded"]
+    found = sum(c["expected"] in [f["id"] for f in retrieve(c["question"], facts)[:1]] for c in reworded)
+    assert (found, len(reworded)) == (7, 21)

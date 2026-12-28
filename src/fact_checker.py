@@ -1,13 +1,14 @@
 """Groan-Up Fact Check: answers dad-style questions using only verified facts.
 
 Flow:
-1. Retrieve the most relevant verified facts for a question (keyword overlap).
-2. Ask a hosted model (Nebius Token Factory, OpenAI-compatible API) to answer
-   using ONLY those facts, or to say it cannot verify the answer.
+1. Give a hosted model (Nebius Token Factory, OpenAI-compatible API) every
+   verified fact and the question. The list is small enough to send whole, so a
+   question worded differently from its fact can't be lost before the model sees it.
+2. The model answers using ONLY those facts, or says it cannot verify the answer.
 3. Log token usage and enforce a request budget so free credits last.
 
-With no API key set, the app runs in offline mode: it shows the closest
-matching fact, labelled as unchecked. This keeps the demo and tests runnable.
+With no API key set, the app runs in offline mode: it shows the closest fact by
+shared words, labelled as unchecked. This keeps the demo and tests runnable.
 """
 
 from __future__ import annotations
@@ -21,6 +22,8 @@ from pathlib import Path
 DEFAULT_BASE_URL = "https://api.tokenfactory.eu-south1.nebius.com/v1/"  # copy the base_url shown in your Token Factory console
 DEFAULT_MODEL = os.environ.get("TOKEN_FACTORY_MODEL", "zai-org/GLM-5.4")
 REFUSAL = "I can't verify that one yet."
+NO_LEAD = f"{REFUSAL} Try asking about a topic in the facts list."
+MAX_CITED = 3  # a reply citing more than this is listing facts, not answering
 FACTS_PATH = Path(__file__).resolve().parent.parent / "data" / "facts.json"
 STOPWORDS = {
     "a", "an", "the", "is", "are", "was", "were", "of", "in", "on", "to", "and",
@@ -68,7 +71,10 @@ def _tokens(text: str) -> set[str]:
 
 
 def retrieve(question: str, facts: list[dict], k: int = 3) -> list[dict]:
-    """Return up to k facts ranked by keyword overlap. Empty if nothing overlaps."""
+    """Return up to k facts ranked by keyword overlap. Empty if nothing overlaps.
+
+    Only offline mode uses this. It misses questions worded differently from the fact.
+    """
     q = _tokens(question)
     scored = []
     for fact in facts:
@@ -79,20 +85,26 @@ def retrieve(question: str, facts: list[dict], k: int = 3) -> list[dict]:
     return [fact for _, fact in scored[:k]]
 
 
+def worth_asking(question: str) -> bool:
+    """False for input with no usable words ("???", "what is it"), so it costs nothing."""
+    return bool(_tokens(question))
+
+
 def _numbers(text: str) -> set[str]:
     words = re.findall(r"\b(?:\d+|[a-z]+)\b", text.lower().replace(",", ""))
     return {w if w.isdigit() else NUMBER_WORDS[w] for w in words if w.isdigit() or w in NUMBER_WORDS}
 
 
-def check_reply(reply: str, matches: list[dict]) -> Answer:
+def check_reply(reply: str, facts: list[dict]) -> Answer:
     """Decide what of a model reply is safe to show.
 
     This is a narrow guard, not a proof of truth: it checks the citations and the
-    numbers, so a wrong claim made only in words can still get through.
+    numbers, so a wrong claim made only in words can still get through. So can a
+    reply that cites a real fact which doesn't answer the question.
     """
-    by_id = {f["id"]: f for f in matches}
+    by_id = {f["id"]: f for f in facts}
     cited = list(dict.fromkeys(re.findall(r"\bf\d{3}\b", reply)))
-    if not cited or any(i not in by_id for i in cited):
+    if not cited or len(cited) > MAX_CITED or any(i not in by_id for i in cited):
         return Answer(REFUSAL, mode="model")
 
     facts_text = " ".join(by_id[i]["text"] for i in cited)
@@ -130,24 +142,30 @@ class FactChecker:
         return self._client
 
     def answer(self, question: str) -> Answer:
-        matches = retrieve(question, self.facts)
-        if not matches:
-            return Answer("I can't verify that one yet. Try asking about a topic in the facts list.")
         if not self.online:
+            matches = retrieve(question, self.facts)
+            if not matches:
+                return Answer(NO_LEAD)
             top = matches[0]
             # Keyword overlap can't tell whether a fact answers the question.
             text = ("Offline mode: I can't check whether this answers your question. "
                     f"Closest fact: {top['text']} [{top['id']}]")
             return Answer(text, [top["id"]], mode="offline")
-        return self._ask_model(question, matches)
+        if not worth_asking(question):
+            return Answer(NO_LEAD)
+        return self._ask_model(question)
 
-    def _ask_model(self, question: str, matches: list[dict]) -> Answer:
+    def _ask_model(self, question: str) -> Answer:
         if self.usage.requests >= self.max_requests:
             raise BudgetExceeded(f"Request budget of {self.max_requests} reached.")
-        context = "\n".join(f"[{f['id']}] {f['text']} (sources: {', '.join(f['sources'])})" for f in matches)
+        context = "\n".join(f"[{f['id']}] {f['text']}" for f in self.facts)
         system = (
             "You are a friendly dad-joke fact checker. Answer ONLY using the verified facts provided. "
-            "Cite the fact id in square brackets. If the facts do not answer the question, reply exactly: "
+            "You are given the whole list. People use their own words, so go by what the question means, "
+            "not by matching words. Cite the id of the fact that answers it in square brackets, "
+            "for example [f001]. Most questions need one fact, never more than three. "
+            "A fact on the same topic that does not answer the question is not an answer. "
+            "If the facts do not answer the question, reply exactly: "
             "I can't verify that one yet. Keep answers to two sentences."
         )
         resp = self._get_client().chat.completions.create(
@@ -162,7 +180,7 @@ class FactChecker:
         u = getattr(resp, "usage", None)
         self.usage.add(getattr(u, "prompt_tokens", 0) or 0, getattr(u, "completion_tokens", 0) or 0)
         text = (resp.choices[0].message.content or "").strip()
-        return check_reply(text, matches)
+        return check_reply(text, self.facts)
 
 
 def main() -> None:

@@ -1,4 +1,4 @@
-/* Buttons like the rubber keys on a late-80s remote. Used by the game and Ask Nova. */
+/* Buttons like the rubber keys on a late-80s remote.. */
 :root { --key-grey: #5d6066; --key-red: #b9342b; --key-green: #25754a; --key-amber: #f0b92e; --key-blue: #2d5f9e; }
 
 #start, .picks button, .next, .ghost, #go, #flip, .samples button, #votes button, #motion {

@@ -163,6 +163,7 @@ def test_a_whole_game_plays_to_the_end(open_page, fake_client, motion, width, he
         Object.defineProperty(navigator, 'share', { value: undefined, configurable: true });
         Object.defineProperty(navigator, 'clipboard', { value: { writeText: async (t) => { window.copied = t; } }, configurable: true });
     }""")
+    expect(page.get_by_role("link", name="Ask Nova your own question")).to_have_attribute("href", "/check")
     page.click("text=Share my score")
     expect(page.locator("text=Copied. Paste it anywhere")).to_be_visible()
     assert f"{fibs} out of 5" in page.evaluate("window.copied")
@@ -178,7 +179,7 @@ def test_no_sideways_scrolling(open_page, fake_client, width):
     assert page.evaluate("document.documentElement.scrollWidth <= window.innerWidth")
 
 
-def test_ask_nova_keeps_the_family_in_view_on_a_phone(open_page, fake_client):
+def test_nova_stays_in_view_on_a_phone(open_page, fake_client):
     page = open_page(fake_client(), width=375)
     page.set_viewport_size({"width": 375, "height": 667})
     ask(page, "Do octopuses have hearts?")
@@ -252,11 +253,18 @@ def test_the_tv_keys_really_switch_things(open_page, fake_client, width):
     expect(key("lines")).to_have_attribute("aria-pressed", "false")
 
 
-def test_ask_nova_shows_only_the_keys_that_work_there(open_page, fake_client):
+def test_ask_nova_is_her_own_tablet_not_dads_television(open_page, fake_client):
     page = open_page(fake_client(), width=1366)
-    expect(page.locator(".keys button")).to_have_count(3)
-    page.locator('.keys [data-key="colour"]').click()
-    expect(page.locator("#scene")).to_have_class(re.compile(r"\btone-bw\b"))
+    expect(page.locator("#scene .tablet")).to_be_visible()
+    expect(page.locator(".keys, .crt")).to_have_count(0)
+    subtitles = page.get_by_role("button", name="Subtitles")
+    subtitles.click()
+    expect(page.locator("#scene .caption")).to_be_hidden()
+    page.reload()  # remembered, unlike the sound
+    expect(subtitles).to_have_attribute("aria-pressed", "false")
+    expect(page.locator("#scene .caption")).to_be_hidden()
+    subtitles.click()
+    expect(page.locator("#scene .caption")).to_be_visible()
 
 
 @pytest.mark.parametrize("width,height", [(360, 648), (375, 667), (412, 915)])
@@ -269,3 +277,73 @@ def test_a_phone_keeps_the_tv_controls_while_playing(open_page, fake_client, wid
     expect(page.locator("footer")).to_be_hidden()
     key.click()  # nothing lies on top of it
     expect(page.locator("#scene")).to_have_class(re.compile(r"\boff\b"))
+
+
+def test_nova_says_each_line_on_screen(open_page, fake_client):
+    page = open_page(fake_client(), width=1366)
+    caption = page.locator("#scene .caption")
+
+    def saying(line):
+        page.wait_for_function("""(line) => { const v = document.querySelector('.talker');
+            return v && v.src.endsWith(`/video/nova/${line}.mp4`) && v.classList.contains('on') && v.currentTime > 0; }""", arg=line)
+
+    expect(caption).to_have_text("Okay, try me. No file, no answer!")
+    page.click("#question")
+    saying("hello_1")
+    ask(page, "Do octopuses have hearts?")
+    saying("check_1")
+    expect(caption).to_contain_text("Hang on!")
+    expect(page.locator("#stamp")).to_have_text("File found")
+    saying("verified_1")
+    expect(caption).to_have_text("Got one! Read it before you celebrate.")
+    page.click("#flip")
+    saying("joke_1")
+    page.click("#votes >> text=Laugh")
+    saying("laugh_1")
+    box, screen = caption.locator("span").bounding_box(), page.locator("#scene .screen").bounding_box()
+    assert box["x"] >= screen["x"] and box["x"] + box["width"] <= screen["x"] + screen["width"]
+    expect(page.locator(".talker.on")).to_have_count(0, timeout=8000)  # back to waiting when the line ends
+
+
+def test_the_sound_button_silences_nova(open_page, fake_client):
+    page = open_page(fake_client(), width=390)
+    sound = page.get_by_role("button", name="Sound")
+    sound.click()
+    ask(page, "Do octopuses have hearts?")
+    expect(page.locator("#stamp")).to_have_text("File found")
+    assert page.evaluate("document.querySelector('.talker').muted")
+    sound.click()  # still on screen, and nothing lies on top of it
+    assert not page.evaluate("document.querySelector('.talker').muted")
+
+
+def test_nova_holds_still_when_motion_is_off(open_page, fake_client):
+    page = open_page(fake_client(), motion="reduce")
+    ask(page, "Do octopuses have hearts?")
+    expect(page.locator("#scene .caption")).to_have_text("Got one! Read it before you celebrate.")
+    expect(page.locator("#scene video.on")).to_have_count(0)
+
+
+def test_nova_never_says_a_question_was_right(open_page, fake_client):
+    page = open_page(fake_client())
+    lines = page.evaluate("Object.values(NOVA).flatMap((n) => n.lines).join(' ').toLowerCase()")
+    assert "you're right" not in lines and "correct" not in lines
+
+
+@pytest.mark.parametrize("width,height", [(320, 568), (375, 667), (850, 860), (1024, 640), (1366, 768), (1920, 1080)])
+def test_novas_tablet_is_on_the_start_screen_and_covers_nothing(open_page, fake_client, width, height):
+    page = open_page(fake_client(), path="/")
+    page.set_viewport_size({"width": width, "height": height})
+    door = page.locator(".nova-door")
+    box = door.bounding_box()
+    assert box["x"] >= 0 and box["x"] + box["width"] <= width
+    for other in ("#start", "#pick-up"):
+        o = page.locator(other).bounding_box()
+        assert (box["x"] >= o["x"] + o["width"] - 6 or box["y"] >= o["y"] + o["height"] or box["y"] + box["height"] <= o["y"])
+    door.click()
+    expect(page.locator("h1")).to_have_text("Ask Nova")
+
+
+def test_topic_names_read_like_words(open_page, fake_client):
+    page = open_page(fake_client())
+    expect(page.locator("#scope")).to_contain_text("AI at work")
+    assert "_" not in page.locator("#scope").inner_text()

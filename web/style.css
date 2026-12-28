@@ -1,68 +1,135 @@
+/* Ask Nova is Nova's page: rainy-day blue with a hair-tie red tablet, printed like a two-colour
+   zine with the plates a little out of line. Yellow is kept for her hoodie and the main button. Dad's television stays in the game. */
+:root { --page: #a9d3ee; --dots: #7fb9e0; --type: #1d3272; --plate: #d9332b; --case: #d9332b; --slip: #1d3272; --hoodie: #f9bc1c; --denim: #1d3272; --tie: #d9332b; --paper: #fff; --sky: #cfe2f7; --found: #1b6440; }
 * { box-sizing: border-box; }
 [hidden] { display: none !important; }
-body { margin: 0; color: #e9f0f2; font: 1.0625rem/1.5 "Atkinson Hyperlegible", "Segoe UI", system-ui, sans-serif;
-  background: radial-gradient(circle at 1px 1px, rgba(255,255,255,.07) 1.5px, transparent 2px) 0 0 / 22px 22px, #24495a; }
-h1, #stamp, #facts p, #joke { font-family: "Bricolage Grotesque", "Trebuchet MS", system-ui, sans-serif; }
-main { max-width: 34rem; margin: 0 auto; padding: 20px 16px 40px; display: flex; flex-direction: column; gap: 14px; }
-.desk { overflow-x: clip; display: flex; flex-direction: column; gap: 14px; min-width: 0; }
-#scene { position: relative; aspect-ratio: 16 / 9; container-type: inline-size; overflow: hidden; border-radius: 14px; background: #1a1410; line-height: 0; }
-#scene img, #scene video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
-#scene video { opacity: 0; transition: opacity .22s ease; pointer-events: none; }
-#scene video.on { opacity: 1; }
-#scene .onscreen { position: absolute; z-index: 4; top: 5%; left: 58%; margin: 0; transform: translateX(-50%) rotate(-6deg);
-  font: 800 6cqw/1.1 "Bricolage Grotesque", "Trebuchet MS", system-ui, sans-serif; padding: .2em .5em; border: .8cqw solid; border-radius: 2cqw;
-  background: #fffaf0; color: #6d4a00; white-space: nowrap; box-shadow: 0 1cqw 2cqw rgba(0,0,0,.45); animation: land .4s ease-in both; }
-#scene .onscreen.verified { color: #1f5c3a; } #scene .onscreen.refused { color: #8c2316; }
-@keyframes land { 0% { opacity: 0; transform: translateX(-50%) scale(2.2) rotate(-16deg); } 70% { opacity: 1; transform: translateX(-50%) scale(.94) rotate(-6deg); } }
-@media (min-width: 62rem) {
-  main { max-width: 80rem; flex-direction: row; align-items: flex-start; gap: 24px; }
-  #scene { flex: 1.55 1 0; position: sticky; top: 16px; }
-  .desk { flex: 1 1 0; order: -1; }
-  .back { order: -2; }
-}
-header { display: flex; align-items: center; gap: 1rem; }
-h1 { margin: 0; font-size: 2.3rem; font-weight: 800; line-height: 1; letter-spacing: -.02em; }
+html { touch-action: manipulation; }
+body { margin: 0; color: var(--type); font: 1.0625rem/1.5 "Atkinson Hyperlegible", "Segoe UI", system-ui, sans-serif; background: var(--page); overflow-x: clip; }
+/* Coarse printing dots, thick in one corner and gone by the middle. */
+body::before { content: ""; position: fixed; inset: 0; z-index: -1; pointer-events: none;
+  background: radial-gradient(circle, var(--dots) 34%, transparent 37%) 0 0 / 14px 14px;
+  -webkit-mask-image: linear-gradient(to top left, #000, transparent 55%); mask-image: linear-gradient(to top left, #000, transparent 55%); }
 p { margin: 0; }
 a { color: inherit; overflow-wrap: anywhere; }
-button, input { font: inherit; color: inherit; min-height: 44px; border: 0; border-radius: 12px; background: #fffaf0; color: #2b2118; padding: 8px 14px; }
+.hers { display: contents; }
+main { max-width: 34rem; margin: 0 auto; padding: 12px 16px 40px; display: flex; flex-direction: column; gap: 14px; }
+.desk { display: flex; flex-direction: column; gap: 14px; min-width: 0; }
+h1 { margin: 0; font: 400 clamp(3.4rem, 15vw, 4.2rem)/.8 "Gochi Hand", "Comic Sans MS", cursive; text-shadow: 3px 3px 0 var(--plate); }
+header { display: flex; align-items: flex-end; flex-wrap: wrap; gap: 4px 18px; padding-top: 6px; }
+header p { font-weight: 700; }
+
+/* The tablet: a chunky rubber case with fat corners, and a printed shadow that missed its mark. */
+#scene { position: relative; line-height: 0; }
+.tablet { position: relative; z-index: 0; display: flex; gap: 6px; padding: 12px 5px 12px 12px; border-radius: 26px; container-type: inline-size; }
+.tablet::before, .tablet::after { content: ""; position: absolute; z-index: -1; inset: 0; border-radius: inherit; background: var(--case); }
+.tablet::before { inset: 10px -8px -10px 8px;
+  background: radial-gradient(circle, var(--slip) 42%, transparent 46%) 0 0 / 7px 7px; }
+.screen { position: relative; flex: 1; min-width: 0; aspect-ratio: 16 / 9; overflow: hidden; border-radius: 12px; background: #3b2a1c; container-type: inline-size; }
+.screen img, .screen video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.screen video { opacity: 0; transition: opacity .22s ease; pointer-events: none; }
+.screen video.on { opacity: 1; }
+.side { flex: none; width: 46px; display: flex; flex-direction: column; justify-content: center; gap: 6px; }
+.side button { width: 46px; height: 46px; padding: 9px; border-radius: 50%; background: none; color: var(--paper); }
+.side button:hover { background: rgba(255,255,255,.12); }
+.side svg { width: 28px; height: 28px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.side [aria-pressed="true"] .off-only, .side [aria-pressed="false"] .on-only { display: none; }
+.side [aria-pressed="false"] { color: #ffc9c4; }
+
+/* Her things on the case. */
+.sticker { position: absolute; z-index: 2; pointer-events: none; }
+.sticker .cut, .sticker .paper { fill: var(--paper); } .sticker .red { fill: var(--tie); } .sticker .yellow { fill: var(--hoodie); } .sticker .ink { fill: var(--denim); }
+.sticker .line { fill: none; stroke: var(--denim); stroke-width: 3; stroke-linecap: round; }
+.sticker .red { fill: #7a4bb0; }
+.octopus { width: 13cqw; min-width: 46px; left: -10px; bottom: -14px; transform: rotate(-14deg); }
+.banana { width: 10cqw; min-width: 38px; right: 3px; bottom: 4px; transform: rotate(12deg); }
+.tape { position: absolute; z-index: 2; left: 9%; top: -9px; padding: 3px 14px 2px; font: 400 clamp(1rem, 3.2cqw, 1.5rem)/1.15 "Gochi Hand", "Comic Sans MS", cursive; color: var(--denim); background: #fff3c4; transform: rotate(-2deg);
+  clip-path: polygon(0 0, 100% 0, 98.5% 18%, 100% 36%, 98.5% 54%, 100% 72%, 98.5% 88%, 100% 100%, 0 100%, 1.5% 84%, 0 66%, 1.5% 48%, 0 30%, 1.5% 14%); }
+
+/* Her words and the stamp, over the picture. */
+.caption { position: absolute; z-index: 4; left: 3%; right: 3%; bottom: 3.5%; text-align: center; animation: pop .3s ease-out; }
+.caption span { font: 700 max(4.2cqw, 1rem)/1.42 "Atkinson Hyperlegible", "Segoe UI", system-ui, sans-serif; color: var(--denim); background: var(--paper); padding: .1em .45em; border-radius: .3em; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
+.nosubs .caption { display: none; }
+.onscreen { position: absolute; z-index: 5; top: 5%; right: 2.5%; transform: rotate(5deg); animation: land .4s ease-in both; }
+.onscreen span { display: block; font: 800 max(5cqw, 1.05rem)/1.1 "Bricolage Grotesque", "Trebuchet MS", system-ui, sans-serif; padding: .25em .5em; border: .14em solid; border-radius: .3em; background: var(--paper); color: #6d4a00; white-space: nowrap; }
+.onscreen.verified span { color: var(--found); } .onscreen.refused span { color: #b3241d; }
+
+/* Asking. Solid blue print with the red plate showing at the edge. */
+button, input { font: inherit; min-height: 46px; border: 0; }
 button { cursor: pointer; font-weight: 700; }
-#go, #flip { background: #f3c234; color: #1d1a0f; box-shadow: 0 4px 0 #c99a12; }
-button:active:not(:disabled) { transform: translateY(2px); }
 button:disabled { opacity: .55; cursor: wait; }
-:focus-visible { outline: 3px solid #f3c234; outline-offset: 3px; }
-#nova { border-radius: 50%; }
-body.searching #nova { animation: wiggle .6s ease-in-out infinite; }
-label { display: block; font-weight: 600; margin-bottom: 4px; }
-.row { display: flex; gap: 8px; flex-wrap: wrap; }
-input { flex: 1 1 200px; min-width: 0; }
-.samples { display: flex; flex-wrap: wrap; gap: 8px; }
-.samples button, #motion { font-weight: 400; font-size: .95rem; color: #e9f0f2; background: #1b3946; }
+:focus-visible { outline: 3px solid var(--denim); outline-offset: 3px; }
+.side :focus-visible { outline-color: var(--paper); outline-offset: -3px; }
+label { display: block; font-weight: 700; margin-bottom: 4px; }
+.row { display: flex; gap: 12px; flex-wrap: wrap; }
+input { flex: 1 1 200px; min-width: 0; padding: 8px 14px; color: var(--denim); background: var(--paper); border: 3px solid var(--denim); border-radius: 4px; }
+input::placeholder { color: #5a6997; opacity: 1; }
+#go, #flip, #votes button { padding: 8px 18px; color: var(--denim); background: var(--hoodie); border: 3px solid var(--denim); border-radius: 4px; box-shadow: 4px 4px 0 var(--denim); transition: transform .06s, box-shadow .06s; }
+#go:active:not(:disabled), #flip:active, #votes button:active { transform: translate(4px, 4px); box-shadow: 0 0 0 var(--denim); }
+#motion { min-height: 44px; padding: 4px 0; color: var(--type); background: none; text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 4px; }
+/* Questions to try, on sticky notes. */
+.samples { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+.samples button { min-height: 84px; padding: 10px 8px 12px; font: 400 1.25rem/1.05 "Gochi Hand", "Comic Sans MS", cursive; color: var(--denim); background: var(--paper); box-shadow: 0 3px 0 rgba(29,50,114,.28); transition: transform .12s; }
+.samples button:nth-child(1) { transform: rotate(-1.6deg); } .samples button:nth-child(2) { background: #ffd6d0; transform: rotate(1.2deg); } .samples button:nth-child(3) { transform: rotate(-.7deg); }
+.samples button:hover:not(:disabled) { transform: rotate(0) translateY(-3px); }
+
+/* The case: index cards from her files. */
 #case { display: flex; flex-direction: column; gap: 12px; }
-.card { background: #fffaf0; color: #2b2118; border-radius: 10px; box-shadow: 0 4px 10px rgba(43,33,24,.18); padding: 14px 16px; overflow-wrap: anywhere; }
+.card { background: var(--paper); padding: 14px 18px; overflow-wrap: anywhere; }
+#asked { background: none; padding: 0; font-weight: 700; }
 #searching { position: relative; height: 124px; }
-#searching .card { position: absolute; left: calc(50% - 115px); top: 10px; width: 230px; height: 100px; display: flex; align-items: center; justify-content: center; }
-.back-card { transform: rotate(-4deg); } .back-card.two { transform: rotate(3deg); }
+#searching .card { position: absolute; left: calc(50% - 115px); top: 10px; width: 230px; height: 100px; display: flex; align-items: center; justify-content: center; border: 3px solid var(--denim); font-weight: 700; }
+.back-card { transform: rotate(-4deg); } .back-card.two { transform: rotate(3deg); background: var(--sky); }
 .riffle { animation: riffle .5s ease-in-out infinite; }
-#facts p { font-size: 1.25rem; margin-top: 14px; margin-bottom: 4px; }
-#facts small, #pulled { display: block; font-size: .92rem; margin-bottom: 8px; }
-#stamp { display: inline-block; margin-top: 6px; border: 4px solid; border-radius: 8px; padding: 6px 14px; font-weight: 800; font-size: 1.4rem; transform: rotate(-6deg); animation: stamp .45s ease-in both; }
-#stamp.verified { color: #1f5c3a; } #stamp.refused { color: #8c2316; } #stamp.partial, #stamp.lead { color: #6d4a00; }
-#joke { background: #2b2118; color: #fff3d6; border-radius: 8px; padding: 16px; font-size: 1.1rem; transform-origin: top; animation: flip .5s ease-out both; }
-#votes { display: flex; gap: 8px; } #votes button { flex: 1; }
-.note { font-size: .9rem; }
+#result { box-shadow: 5px 5px 0 var(--denim); background: linear-gradient(var(--tie), var(--tie)) 0 4.9rem / 100% 2px no-repeat, linear-gradient(transparent 5.1rem, var(--paper) 0), var(--paper); }
+#stamp { display: inline-block; height: 3.1rem; margin: .2rem 0 .7rem; border: 4px solid; border-radius: 8px; padding: .3rem .9rem; font: 800 1.4rem/1.5 "Bricolage Grotesque", "Trebuchet MS", system-ui, sans-serif; transform: rotate(-4deg); animation: stamp .45s ease-in both; }
+#stamp.verified { color: var(--found); } #stamp.refused { color: #b3241d; } #stamp.partial, #stamp.lead { color: #6d4a00; }
+#facts p { font: 500 1.35rem/1.35 "Bricolage Grotesque", "Trebuchet MS", system-ui, sans-serif; margin: 12px 0 6px; }
+#facts small, #pulled { display: block; font-size: .95rem; margin-bottom: 8px; }
 #compare { font-size: .95rem; margin-bottom: 8px; }
-footer { font-size: .95rem; color: #a9c0c8; align-items: flex-start; display: flex; flex-direction: column; gap: 6px; }
+/* Dad's joke is a note he slipped into her files. */
+#joke { padding: 16px 18px; font: 400 1.7rem/1.2 "Gochi Hand", "Comic Sans MS", cursive; color: var(--denim); background: #fff3c4; transform: rotate(-1.2deg); transform-origin: top; animation: flip .5s ease-out both; }
+#votes { display: flex; gap: 14px; } #votes button { flex: 1; }
+#vote-reply { font-weight: 700; }
+.note { font-size: .95rem; }
+footer { font-size: .95rem; display: flex; flex-direction: column; align-items: flex-start; gap: 6px; margin-top: 6px; }
+.back a { display: inline-block; padding: 8px 0; }
 .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+
 .rise { animation: rise .4s ease-out both; }
 @keyframes rise { from { opacity: 0; transform: translateY(14px); } }
-@keyframes wiggle { 30% { transform: rotate(-7deg); } 70% { transform: rotate(7deg); } }
+@keyframes pop { from { opacity: 0; transform: translateY(12%); } }
+@keyframes land { 0% { opacity: 0; transform: scale(2.2) rotate(16deg); } 70% { opacity: 1; transform: scale(.94) rotate(5deg); } }
 @keyframes riffle { 50% { transform: translateX(60px) rotate(9deg); } }
-@keyframes stamp { 0% { opacity: 0; transform: scale(2.4) rotate(-18deg); } 70% { opacity: 1; transform: scale(.92) rotate(-6deg); } }
+@keyframes stamp { 0% { opacity: 0; transform: scale(2.4) rotate(-18deg); } 70% { opacity: 1; transform: scale(.92) rotate(-4deg); } }
 @keyframes flip { from { opacity: 0; transform: rotateX(-90deg); } }
 /* One switch for both the system setting and the on-page button: app.js adds .calm. */
-body.calm *, body.calm #nova { animation: none !important; transition: none !important; }
-/* On a phone the family stays put while you read Nova's answer. */
-@media (max-width: 61.99rem) and (min-height: 34rem) {
-  #scene { position: sticky; top: 8px; z-index: 5; box-shadow: 0 0 0 8px #24495a; }
-  #asked, #result { scroll-margin-top: calc(min(56.25vw, 18rem) + 20px); }
+body.calm * { animation: none !important; transition: none !important; }
+
+@media (max-width: 61.99rem) {
+  .caption { left: 1%; right: 1%; bottom: 1%; } /* two lines of words stay clear of her mouth */
+  .caption span { font-size: max(4.2cqw, .9rem); line-height: 1.36; padding-block: 0; }
 }
+/* On a phone Nova stays put, on a solid band, while you read her answer. */
+@media (max-width: 47.99rem) and (min-height: 34rem) {
+  #scene { position: sticky; top: 0; z-index: 5; padding: 12px 0 14px; background: var(--page); box-shadow: 0 0 0 50vw var(--page); clip-path: inset(0 -50vw); }
+  #asked, #result { scroll-margin-top: calc(min(56.25vw, 19rem) + 12px); }
+}
+@media (min-width: 48rem) {
+  main { max-width: 84rem; padding: 14px 32px 40px; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); grid-template-rows: auto auto 1fr; column-gap: 40px; align-items: start; }
+  .back, header { grid-column: 1; }
+  .hers { grid-column: 1; grid-row: 3; position: sticky; top: 22px; display: flex; flex-direction: column; gap: 26px; }
+  .desk { grid-column: 2; grid-row: 2 / span 2; padding-top: 8px; }
+  h1 { font-size: 4.8rem; }
+}
+@media (min-width: 62rem) {
+  main { grid-template-columns: minmax(0, 1.65fr) minmax(0, 1fr); column-gap: 52px; }
+  #scene { max-width: calc((100vh - 20rem) * 1.78 + 70px); }
+  .hers { gap: 40px; }
+  .samples { gap: 20px; padding: 0 12px; }
+  .samples button { min-height: 96px; font-size: 1.6rem; }
+  h1 { font-size: 6rem; }
+  .tablet { padding: 20px 8px 20px 20px; gap: 9px; border-radius: 38px; transform: rotate(-1deg); }
+  .tablet::before { inset: 14px -12px -14px 12px; }
+  .screen { border-radius: 16px; }
+}
+@media (min-width: 100rem) { main { max-width: 108rem; } }
