@@ -71,17 +71,20 @@ Code and notebook are in [model/](model/); the checkpoint and tokenizer are not 
 | Version | What was measured | Result |
 |---|---|---|
 | 20 facts | Live model, 40 questions ([details](docs/eval_results.md)) | 40/40 |
-| 43 facts | Live model, 63 questions ([details](docs/eval_results_current.md)) | 63/63 |
-| 43 facts | Word matching only, same questions | 56/63 |
-| 43 facts | Word matching only, 21 reworded questions | 7/21 |
-| 43 facts | Live model given every fact, 92 questions | not run yet |
+| 43 facts, up to three given to the model | Live model, 63 questions | 63/63 |
+| 43 facts, up to three given to the model | 21 reworded questions: how often the right fact was among the three | 11/21 |
+| 43 facts, all given to the model | Live model, 92 questions ([details](docs/eval_results_current.md)) | 90/92 |
+| 43 facts, all given to the model | The 21 reworded questions within those 92 | 21/21 |
 
-Both live results are from the earlier version, where word matching picked up to three facts for the
-model. Its 63 questions mostly reused the facts' own words. The 21 reworded ones, such as "What's the
-biggest world orbiting our star?", showed the gap: the right fact came first 7 times. The model now
-reads the whole list. Eight near misses, such as "What is the smallest planet?", check that it still
-refuses. These are small test sets written by the project, run once, so a
-full score is not a measure of accuracy in general.
+The first 63 questions mostly reused the facts' own words, so they hid a problem: shared words chose
+which facts the model saw, and a question like "What's the biggest world orbiting our star?" shares
+none with its fact. The model now reads the whole list.
+
+That was not free. On the original 63 questions the score went from 63 to 61. The model missed "Which
+fruit is botanically a berry, the banana or the strawberry?" and did not refuse "How fast does light
+travel?", which the list does not answer. Each question also uses about five times as many prompt
+tokens. All eight near misses, such as "What is the smallest planet?", were refused. These are small
+test sets written by the project, each run once, so the scores are not a measure of accuracy in general.
 
 ## Run it
 

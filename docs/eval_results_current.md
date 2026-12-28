@@ -1,29 +1,31 @@
 # Evaluation results (43-fact version)
 
-Recorded before the model was given every fact (27 Dec 2026), when word matching chose up to three.
-Running `python src/evaluate.py --online` replaces this file.
+Recorded 27 Dec 2026 with every fact given to the model. One run.
+The earlier version, on the original 63 of these questions, scored 63/63. This one scores 61/63 on them.
 
-Questions: 63
-Retrieval check: 56/63 = 89%
-Answer check (cites the right fact, or refuses when it should): 63/63 = 100%
+Questions: 92
+Word matching check (offline mode only): 65/92 = 71%
+Answer check (cites the right fact, or refuses when it should): 90/92 = 98%
 Model: zai-org/GLM-5.4
-Requests: 60, prompt tokens: 14998, completion tokens: 6135
+Requests: 92, prompt tokens: 116273, completion tokens: 8798
 
 ## By question type
 
-| Type | Questions | Retrieval ok | Answer ok |
+| Type | Questions | Word match ok | Answer ok |
 |---|---|---|---|
 | direct | 43 | 43/43 | 43/43 |
-| paraphrase | 5 | 5/5 | 5/5 |
+| paraphrase | 5 | 5/5 | 4/5 |
+| reworded | 21 | 7/21 | 21/21 |
 | false_premise | 5 | 5/5 | 5/5 |
-| out_of_scope | 10 | 3/10 | 10/10 |
+| out_of_scope | 10 | 3/10 | 9/10 |
+| near_miss | 8 | 2/8 | 8/8 |
 
 For out_of_scope questions the right behaviour is to refuse (say it cannot verify).
-Offline, a refusal means no fact overlaps the question; online, the model must refuse.
+For word matching, a refusal means no fact overlaps the question. The model must refuse outright.
 
 ## Every question
 
-| Type | Question | Expected | Retrieval ok | Answer ok |
+| Type | Question | Expected | Word match ok | Answer ok |
 |---|---|---|---|---|
 | direct | How many bones does an adult skeleton have? | f001 | yes | yes |
 | direct | Do octopuses have hearts? | f002 | yes | yes |
@@ -69,10 +71,31 @@ Offline, a refusal means no fact overlaps the question; online, the model must r
 | direct | Why are flamingos pink? | f043 | yes | yes |
 | direct | What happens if you only pay the minimum on a credit card? | f044 | yes | yes |
 | paraphrase | How many hearts does an octopus pump blood with? | f002 | yes | yes |
-| paraphrase | Which fruit is botanically a berry, the banana or the strawberry? | f004 | yes | yes |
+| paraphrase | Which fruit is botanically a berry, the banana or the strawberry? | f004 | yes | no |
 | paraphrase | How many minutes does it take for the Sun's light to get here? | f006 | yes | yes |
 | paraphrase | Do dolphins really sleep with only half a brain? | f019 | yes | yes |
 | paraphrase | What is the oldest national park in Canada? | f009 | yes | yes |
+| reworded | Does a banana count as a berry, scientifically? | f004 | yes | yes |
+| reworded | What's the biggest world orbiting our star? | f014 | no | yes |
+| reworded | Which world is the biggest? | f014 | no | yes |
+| reworded | How old are sharks compared with forests? | f011 | yes | yes |
+| reworded | Which creature poops little blocks? | f010 | no | yes |
+| reworded | My yogurt is a day past its date, should I bin it? | f025 | yes | yes |
+| reworded | Which side is my gas tank on? | f024 | no | yes |
+| reworded | I heard a rumble outside, is it safe to stay in the pool? | f034 | no | yes |
+| reworded | Can I combine cleaning sprays to make a stronger one? | f036 | no | yes |
+| reworded | My frying pan is in flames, what now? | f033 | yes | yes |
+| reworded | My sleeve is burning, what should I do? | f037 | no | yes |
+| reworded | Would my nose warn me about CO in the house? | f035 | no | yes |
+| reworded | Why is everything more expensive than when Grandpa was a kid? | f023 | no | yes |
+| reworded | How do I grow my savings faster by leaving them alone? | f022 | no | yes |
+| reworded | Is it fine to just pay the smallest amount on my Visa? | f044 | no | yes |
+| reworded | Why is the keyboard not in alphabetical order? | f028 | no | yes |
+| reworded | Can astronauts spot China's big wall from the lunar surface? | f018 | yes | yes |
+| reworded | Do dolphins ever fully nod off? | f019 | yes | yes |
+| reworded | What's the toughest part of your body? | f016 | no | yes |
+| reworded | Who invented email? | f013 | yes | yes |
+| reworded | What did families use before refrigerators? | f031 | no | yes |
 | false_premise | Do octopuses have two hearts? | f002 | yes | yes |
 | false_premise | Is it true that bananas are not berries? | f004 | yes | yes |
 | false_premise | Why can't lightning strike the same place twice? | f008 | yes | yes |
@@ -87,4 +110,12 @@ Offline, a refusal means no fact overlaps the question; online, the model must r
 | out_of_scope | How many bones does a shark have? | refuse | no | yes |
 | out_of_scope | Do dolphins have hearts? | refuse | no | yes |
 | out_of_scope | Which planet has the most moons? | refuse | no | yes |
-| out_of_scope | How fast does light travel? | refuse | no | yes |
+| out_of_scope | How fast does light travel? | refuse | no | no |
+| near_miss | What is the smallest planet? | refuse | no | yes |
+| near_miss | How do penguins sleep? | refuse | no | yes |
+| near_miss | Who invented the telephone? | refuse | yes | yes |
+| near_miss | Can I mix bleach with vinegar? | refuse | no | yes |
+| near_miss | What do the numbers on a tyre mean? | refuse | no | yes |
+| near_miss | How many hearts does a squid have? | refuse | no | yes |
+| near_miss | Who made the first video call? | refuse | no | yes |
+| near_miss | Why is the sky blue? | refuse | yes | yes |
