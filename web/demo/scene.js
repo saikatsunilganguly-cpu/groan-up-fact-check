@@ -61,7 +61,7 @@
     el.classList.add("film", "crt");
     el.setAttribute("role", "group");
     el.innerHTML = `<div class="room"><div class="screen"><div class="picture"><img alt="" width="1280" height="720"></div>` +
-      `<div class="osd" aria-hidden="true"><b></b><span></span></div>` +
+      `<div class="osd" aria-hidden="true"><b></b></div><div class="bug" aria-hidden="true"></div>` +
       `<div class="static"></div><div class="tear"></div><div class="glass"></div></div>` +
       `<img class="set" alt=""></div>`;
     keys = null;
@@ -174,12 +174,20 @@
     mark.setAttribute("aria-hidden", "true"); // the card or the announcement says it too
     screen.appendChild(mark);
   }
-  // The channel in green on the screen's top-right corner, like an old set's on-screen display.
+  // Each channel's logo, the see-through "bug" a 90s station kept in a corner of the picture.
+  const BUGS = {
+    shop: `<svg viewBox="0 0 64 48"><rect x="4" y="16" width="56" height="28" rx="3"/><rect x="10" y="6" width="14" height="12" rx="3"/><rect x="40" y="6" width="14" height="12" rx="3"/></svg>` +
+      `<span><b>The Workshop</b><i>AI at work</i></span>`,
+    home: `<svg viewBox="0 0 64 48"><path d="M8 22h48v18H8z"/><path d="M4 18h10v24H4zM50 18h10v24H50z"/><path d="M14 12h36v12H14z"/><path d="M10 42h6v4h-6zM48 42h6v4h-6z"/></svg>` +
+      `<span><b>The Living Room</b><i>Classic edition</i></span>`,
+  };
+  // The channel number in green on the screen's top-right corner, like an old set's on-screen display,
+  // and the station's logo in the bottom-left.
   function osd() {
     const o = box && box.querySelector(".osd");
     if (!o || !tag) return;
     o.querySelector("b").textContent = tag[0].toUpperCase();
-    o.querySelector("span").textContent = tag[1];
+    box.querySelector(".bug").innerHTML = BUGS[tuned] || "";
   }
   function flicker() {
     if (!box) return;

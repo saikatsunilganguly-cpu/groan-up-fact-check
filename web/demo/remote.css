@@ -71,7 +71,6 @@
   transition: opacity .3s;
 }
 .crt .osd b { display: block; font-size: 78px; font-weight: 700; letter-spacing: .04em; }
-.crt .osd span { display: block; margin-top: 8px; font-size: 34px; font-weight: 700; text-transform: uppercase; letter-spacing: .06em; }
 .crt.glitch .osd { animation: osd-pop .34s steps(3) both; }
 @keyframes osd-pop { 0% { opacity: 0; } 40% { opacity: .4; } 100% { opacity: 1; } }
 /* During a game the picture is the show. */
@@ -94,3 +93,15 @@
   40% { translate: .9% -.2%; rotate: .9deg; } 70% { translate: -.4% 0; rotate: -.3deg; } 100% { translate: 0 0; rotate: 0deg; }
 }
 @media (prefers-reduced-motion: reduce) { .crt .room.smacked { animation: none; } }
+
+/* The station's logo, bottom left: white, see-through, there all the time, like a 90s channel bug. */
+.crt .bug {
+  position: absolute; z-index: 2; left: 6.5%; bottom: 11%; display: flex; align-items: center; gap: 14px;
+  color: #fff; opacity: .72; pointer-events: none; mix-blend-mode: screen;
+  filter: drop-shadow(2px 2px 0 rgba(0,0,0,.55)) drop-shadow(0 0 6px rgba(0,0,0,.45));
+}
+.crt .bug svg { width: 86px; height: auto; fill: #fff; }
+.crt .bug span { display: flex; flex-direction: column; line-height: 1; }
+.crt .bug b { font: 900 48px/1 var(--display); text-transform: uppercase; letter-spacing: .02em; font-style: italic; }
+.crt .bug i { font: 700 25px/1 var(--body); font-style: normal; text-transform: uppercase; letter-spacing: .22em; margin-top: 6px; border-top: 3px solid #fff; padding-top: 5px; }
+.crt.glitch .bug { animation: osd-pop .34s steps(3) both; }
