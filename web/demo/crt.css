@@ -1,5 +1,5 @@
 /* The living room plays on a CRT television that sits on the floor of a 90s bedroom.
-   The game and Ask Nova both use this. set/room.webp is the room with the glass cut out;
+   set/room.webp is the room with the glass cut out;
    the picture sits behind it, tilted to match. */
 #scene.crt { aspect-ratio: auto; overflow: hidden; border-radius: 18px; background: #0b0c0d; box-shadow: 0 16px 34px rgba(0,0,0,.45); }
 .crt .room { position: relative; width: 100%; }

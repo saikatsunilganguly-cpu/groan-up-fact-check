@@ -107,7 +107,7 @@ included) and enter `NEBIUS_API_KEY` in the Render dashboard.
 
 ```
 web/demo/       the game: cartoon family, videos, voices, rounds
-web/            Ask Nova page, served at /check
+web/            Ask Nova page (Nova's tablet), served at /check
 src/            fact checker, web server, evaluation
 data/           fact lists, fibs, saved checker runs, jokes, test questions
 model/  eval/   the tiny model and its tests

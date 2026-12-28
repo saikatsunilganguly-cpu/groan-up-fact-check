@@ -24,9 +24,8 @@ const NOVA = {
 const MAX_LINE_MS = 4500;
 const TIMEOUT_MS = 30000;
 
-const scene = window.GroanScene;
-scene.mount($("scene"), { dir: "/video/nova/", clips: ["idle"] });
-$("scene").setAttribute("aria-label", "Nova, in a yellow hoodie, on an old television.");
+const scene = window.NovaTablet;
+scene.mount($("scene"), "/video/nova/");
 const system = window.matchMedia("(prefers-reduced-motion: reduce)");
 let choice = null; // the visitor's own on/off choice, if they made one
 try { choice = localStorage.getItem("motion"); } catch { /* storage blocked */ }

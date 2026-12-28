@@ -178,7 +178,7 @@ def test_no_sideways_scrolling(open_page, fake_client, width):
     assert page.evaluate("document.documentElement.scrollWidth <= window.innerWidth")
 
 
-def test_ask_nova_keeps_the_family_in_view_on_a_phone(open_page, fake_client):
+def test_nova_stays_in_view_on_a_phone(open_page, fake_client):
     page = open_page(fake_client(), width=375)
     page.set_viewport_size({"width": 375, "height": 667})
     ask(page, "Do octopuses have hearts?")
@@ -252,11 +252,18 @@ def test_the_tv_keys_really_switch_things(open_page, fake_client, width):
     expect(key("lines")).to_have_attribute("aria-pressed", "false")
 
 
-def test_ask_nova_shows_only_the_keys_that_work_there(open_page, fake_client):
+def test_ask_nova_is_her_own_tablet_not_dads_television(open_page, fake_client):
     page = open_page(fake_client(), width=1366)
-    expect(page.locator(".keys button")).to_have_count(3)
-    page.locator('.keys [data-key="colour"]').click()
-    expect(page.locator("#scene")).to_have_class(re.compile(r"\btone-bw\b"))
+    expect(page.locator("#scene .tablet")).to_be_visible()
+    expect(page.locator(".keys, .crt")).to_have_count(0)
+    subtitles = page.get_by_role("button", name="Subtitles")
+    subtitles.click()
+    expect(page.locator("#scene .caption")).to_be_hidden()
+    page.reload()  # remembered, unlike the sound
+    expect(subtitles).to_have_attribute("aria-pressed", "false")
+    expect(page.locator("#scene .caption")).to_be_hidden()
+    subtitles.click()
+    expect(page.locator("#scene .caption")).to_be_visible()
 
 
 @pytest.mark.parametrize("width,height", [(360, 648), (375, 667), (412, 915)])
@@ -297,13 +304,14 @@ def test_nova_says_each_line_on_screen(open_page, fake_client):
     expect(page.locator(".talker.on")).to_have_count(0, timeout=8000)  # back to waiting when the line ends
 
 
-def test_switching_the_set_off_silences_nova(open_page, fake_client):
-    page = open_page(fake_client(), width=1366)
-    page.click('.keys [data-key="power"]')
+def test_the_sound_button_silences_nova(open_page, fake_client):
+    page = open_page(fake_client(), width=390)
+    sound = page.get_by_role("button", name="Sound")
+    sound.click()
     ask(page, "Do octopuses have hearts?")
     expect(page.locator("#stamp")).to_have_text("File found")
     assert page.evaluate("document.querySelector('.talker').muted")
-    page.click('.keys [data-key="power"]')
+    sound.click()  # still on screen, and nothing lies on top of it
     assert not page.evaluate("document.querySelector('.talker').muted")
 
 

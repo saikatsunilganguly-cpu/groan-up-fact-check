@@ -19,7 +19,7 @@ Every dataset, library and tool this project uses, with its licence. Kept up to 
 | ElevenLabs voices Emmaline (Nova) and Valf (Leo) | https://elevenlabs.io | ElevenLabs terms, free plan | Kid reaction clips on the demo page (`web/demo/audio/kids/`) and Nova's lines on Ask Nova (the sound in `web/demo/video/nova/`; the pictures are Google Flow clips) |
 | espeak-ng | https://github.com/espeak-ng/espeak-ng | GPL-3.0 (used as a tool, not shipped) | Pronunciation fallback used by Kokoro |
 | FFmpeg | https://ffmpeg.org | LGPL/GPL (used as a tool, not shipped) | WAV to MP3 conversion |
-| Bricolage Grotesque and Atkinson Hyperlegible fonts | https://fonts.google.com | SIL Open Font License | Front page type, self-hosted in `web/demo/fonts/` (from the @fontsource packages) |
+| Bricolage Grotesque, Atkinson Hyperlegible and Gochi Hand fonts | https://fonts.google.com | SIL Open Font License | Type on both pages (Gochi Hand is Nova's handwriting), self-hosted in `web/demo/fonts/` (from the @fontsource packages) |
 
 **Licences to re-check before each release.** Dataset and tool licences can change. Confirm each licence above on its project page before v0.1 and tick it here:
 

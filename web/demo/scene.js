@@ -8,8 +8,6 @@
 //   GroanScene.react(mood)       amazed | groan | cringe | laugh
 //   GroanScene.check()           Nova looks it up; returns how long to wait, in ms
 //   GroanScene.stamp(kind, text) a stamp over the window, clear of the kids; no kind removes it
-//   GroanScene.say(url)          play a talking clip with its own sound, once; resolves when it ends
-//   GroanScene.caption(text)     a subtitle along the bottom of the picture; no text removes it
 //   GroanScene.hold(on)          freeze on the still picture (the page's motion switch)
 (function (root) {
   const LEN = 8;        // every clip is 8 seconds
@@ -26,7 +24,7 @@
   const CLIPS = ["idle", "talk", "wait", "amazed", "groan", "laugh", "check", "cringe"];
 
   const vids = {};
-  let current = null, still = false, held = false, box = null, screen = null, picture = null, room = null, mark = null, words = null, keys = null;
+  let current = null, still = false, held = false, box = null, screen = null, picture = null, room = null, mark = null, keys = null;
 
   // A big screen gets the whole room; a phone gets the close-up. Same TV, same picture.
   const roomy = () => (root.matchMedia && root.matchMedia("(min-width: 62rem) and (min-height: 38rem)").matches)
@@ -47,14 +45,13 @@
     screen.style.transform = `scale(${room.clientWidth / geo.w}) matrix3d(${geo.m})`;
   }
 
-  // Ask Nova passes its own still picture, clips and folder; the game uses the family's.
-  function mount(el, { dir = "video/", clips = CLIPS } = {}) {
+  function mount(el) {
     box = el;
     still = root.matchMedia && root.matchMedia("(prefers-reduced-motion: reduce)").matches;
     el.classList.add("film", "crt");
     el.setAttribute("role", "group");
     el.setAttribute("aria-label", "Dad in a bucket hat and plaid shirt holds his World's Okayest Dad mug in the living room; Nova and Leo sit on the couch.");
-    el.innerHTML = `<div class="room"><div class="screen"><div class="picture"><img src="${dir}hub.webp${V}" alt="" width="1280" height="720"></div>` +
+    el.innerHTML = `<div class="room"><div class="screen"><div class="picture"><img src="video/hub.webp${V}" alt="" width="1280" height="720"></div>` +
       `<div class="static"></div><div class="tear"></div><div class="glass"></div></div>` +
       `<img class="set" alt=""></div>`;
     keys = null;
@@ -66,12 +63,12 @@
     fit();
     if (root.ResizeObserver) new ResizeObserver(fit).observe(room); 
     root.addEventListener("resize", fit);
-    if (!still) clips.forEach((n) => {
+    if (!still) CLIPS.forEach((n) => {
       const v = document.createElement("video");
       v.muted = true; v.defaultMuted = true; v.playsInline = true;
       v.setAttribute("muted", ""); v.setAttribute("playsinline", "");
       v.preload = "auto"; v.tabIndex = -1; v.dataset.clip = n;
-      v.src = `${dir}${n}.mp4${V}`;
+      v.src = `video/${n}.mp4${V}`;
       // A clip that finishes is already back on the hub picture, so fade to the still.
       v.addEventListener("ended", () => { if (current === n) idle(); });
       v.addEventListener("error", () => { delete vids[n]; if (current === n) idle(); });
@@ -140,47 +137,10 @@
     mark.setAttribute("aria-hidden", "true"); // the card or the announcement says it too
     screen.appendChild(mark);
   }
-  // One element for every line: phones only allow sound from an element that a tap started.
-  let talker = null, said = 0;
-  function say(url) {
-    if (!talker) {
-      talker = document.createElement("video");
-      talker.className = "talker";
-      talker.playsInline = true;
-      talker.setAttribute("playsinline", "");
-      talker.tabIndex = -1;
-      document.addEventListener("tv", (e) => { talker.muted = !e.detail.power; }); // a set that is switched off is quiet
-      picture.appendChild(talker);
-    }
-    const mine = ++said; // a newer line takes over from this one
-    talker.muted = box.classList.contains("off"); // also undoes a silent start
-    talker.src = url;
-    return new Promise((done) => {
-      const end = () => { if (mine === said) talker.classList.remove("on"); done(); };
-      talker.onplaying = () => { if (mine === said) talker.classList.toggle("on", !held); };
-      talker.onended = talker.onerror = end;
-      talker.play().catch(() => { // no sound allowed yet: she still moves, and the caption says it
-        if (mine !== said) return done();
-        talker.muted = true;
-        talker.play().catch(end);
-      });
-    });
-  }
-  function caption(text) {
-    if (words) words.remove();
-    words = null;
-    if (!text || !box) return;
-    words = document.createElement("p");
-    words.className = "caption";
-    words.appendChild(document.createElement("span")).textContent = text;
-    words.setAttribute("aria-hidden", "true"); // the page announces it
-    screen.appendChild(words);
-  }
   function hold(on) {
     held = on;
-    if (talker && on) talker.classList.remove("on"); // motion off: the picture holds still, the voice carries on
     if (on) show(null); else idle();
   }
 
-  root.GroanScene = { mount, idle, ask, answer, wait, react, check, stamp, say, caption, hold, answerStart };
+  root.GroanScene = { mount, idle, ask, answer, wait, react, check, stamp, hold, answerStart };
 })(typeof window !== "undefined" ? window : globalThis);
