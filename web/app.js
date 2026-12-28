@@ -7,10 +7,24 @@ const STAMPS = {
   refused: "Not on file",
 };
 const SEARCH_MS = 900; // long enough for the card shuffle to read as a search
+// What Nova does and says. She never says "you're right": a file on the topic can also prove you wrong.
+const NOVA = {
+  hello: { lines: ["Okay, try me. No file, no answer."] },
+  check: { lines: ["Ooh, good one. Hang on!", "Let me look. Nobody touch my tablet."] },
+  verified: { clip: "amazed", lines: ["Got one! Read it before you celebrate.", "Ha! It's in here. Two sources and everything."] },
+  partial: { clip: "wait", lines: ["I've got half of that. Half!"] },
+  lead: { clip: "wait", lines: ["Something turned up, but nobody's checked it."] },
+  refused: { clip: "wait", lines: ["Nope. Not in my files. And I don't guess. That's Dad's job.", "Nothing. Zip. Ask me something weirder."] },
+  joke: { clip: "cringe", lines: ["Dad wrote this next bit. I am so sorry."] },
+  groan: { clip: "groan", lines: ["Ugh! Don't encourage him."] },
+  laugh: { clip: "laugh", lines: ["Okay, fine. That one got me."] },
+  error: { clip: "cringe", lines: ["My tablet froze. Try that again?"] },
+};
 const TIMEOUT_MS = 30000;
 
 const scene = window.GroanScene;
 scene.mount($("scene"));
+$("scene").setAttribute("aria-label", "Nova, in a yellow hoodie, on an old television.");
 const system = window.matchMedia("(prefers-reduced-motion: reduce)");
 let choice = null; // the visitor's own on/off choice, if they made one
 try { choice = localStorage.getItem("motion"); } catch { /* storage blocked */ }
@@ -29,6 +43,16 @@ $("motion").addEventListener("click", () => {
 });
 system.addEventListener("change", applyMotion);
 applyMotion();
+
+function nova(mood) {
+  const { clip, lines } = NOVA[mood];
+  const line = lines[0];
+  lines.push(lines.shift()); // the other one next time
+  if (clip) scene.react(clip);
+  scene.caption(line);
+  return line;
+}
+nova("hello");
 
 const wait = (ms) => new Promise((done) => setTimeout(done, ms));
 const el = (tag, text) => Object.assign(document.createElement(tag), { textContent: text });
@@ -80,7 +104,7 @@ async function render(data) {
   const spoken = [];
   $("compare").hidden = true;
   if (!data.facts.length) {
-    const line = "I can\u2019t verify that one yet.";
+    const line = data.read ? `I read all ${data.read} files. None of them answers that.` : "Nothing in my files matches that.";
     spoken.push(line);
     const p = $("facts").appendChild(el("p", ""));
     await type(p, line);
@@ -109,8 +133,9 @@ async function render(data) {
   $("stamp").textContent = STAMPS[data.status];
   $("stamp").hidden = false;
   scene.stamp(data.status, STAMPS[data.status]);
+  const says = nova(data.status);
   $("compare").hidden = !data.facts.length;
-  $("announce").textContent = [STAMPS[data.status].toLowerCase(), ...spoken, data.note].filter(Boolean).join(". ");
+  $("announce").textContent = [STAMPS[data.status].toLowerCase(), says, ...spoken, data.note].filter(Boolean).join(". ");
   if (data.note) $("vote-reply").textContent = data.note;
   joke = data.joke || "";
   show($("flip"), Boolean(joke));
@@ -126,7 +151,7 @@ async function investigate(question) {
   $("asked").textContent = `You asked: ${question}`;
   show($("asked"));
   show($("searching"));
-  $("announce").textContent = "Checking the files";
+  $("announce").textContent = `${nova("check")} Checking the files`;
   $("asked").scrollIntoView({ behavior: calm() ? "auto" : "smooth", block: "start" });
   try {
     const looking = calm() ? 0 : Math.max(SEARCH_MS, scene.check());
@@ -137,6 +162,7 @@ async function investigate(question) {
     show($("searching"), false);
     const text = error.name === "Error" ? error.message : "Nova could not reach the files. Please try again.";
     $("vote-reply").textContent = text;
+    nova("error");
   } finally {
     busy(false);
     working = false;
@@ -157,12 +183,14 @@ $("flip").addEventListener("click", () => {
   show($("flip"), false);
   $("joke").textContent = joke;
   $("joke").hidden = false;
-  $("announce").textContent = joke;
+  $("announce").textContent = `${nova("joke")} ${joke}`;
   show($("votes"));
   $("votes").querySelector("button").focus();
 });
 $("votes").addEventListener("click", (event) => {
-  if (event.target.dataset.reply) $("vote-reply").textContent = event.target.dataset.reply;
+  if (!event.target.dataset.reply) return;
+  $("vote-reply").textContent = event.target.dataset.reply;
+  nova(event.target.dataset.mood);
 });
 
 fetch("/api/info").then((r) => r.json()).then((info) => {

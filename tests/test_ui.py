@@ -269,3 +269,28 @@ def test_a_phone_keeps_the_tv_controls_while_playing(open_page, fake_client, wid
     expect(page.locator("footer")).to_be_hidden()
     key.click()  # nothing lies on top of it
     expect(page.locator("#scene")).to_have_class(re.compile(r"\boff\b"))
+
+
+def test_nova_reacts_and_speaks_on_her_own_page(open_page, fake_client):
+    page = open_page(fake_client(), width=1366)
+    caption = page.locator("#scene .caption")
+    clip = page.locator("#scene video.on").first
+    expect(caption).to_have_text("Okay, try me. No file, no answer.")
+    ask(page, "Do octopuses have hearts?")
+    expect(caption).to_contain_text("Hang on!")
+    expect(clip).to_have_attribute("data-clip", "check")
+    expect(page.locator("#stamp")).to_have_text("File found")
+    expect(caption).to_have_text("Got one! Read it before you celebrate.")
+    expect(page.locator('#scene video.on[data-clip="amazed"]')).to_have_count(1)
+    page.click("#flip")
+    expect(caption).to_contain_text("I am so sorry")
+    page.click("#votes >> text=Laugh")
+    expect(page.locator('#scene video.on[data-clip="laugh"]')).to_have_count(1)
+    box, screen = caption.locator("span").bounding_box(), page.locator("#scene .screen").bounding_box()
+    assert box["x"] >= screen["x"] and box["x"] + box["width"] <= screen["x"] + screen["width"]
+
+
+def test_nova_never_says_a_question_was_right(open_page, fake_client):
+    page = open_page(fake_client())
+    lines = page.evaluate("Object.values(NOVA).flatMap((n) => n.lines).join(' ').toLowerCase()")
+    assert "you're right" not in lines and "correct" not in lines

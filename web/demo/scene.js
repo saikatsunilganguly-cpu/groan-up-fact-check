@@ -8,6 +8,7 @@
 //   GroanScene.react(mood)       amazed | groan | cringe | laugh
 //   GroanScene.check()           Nova looks it up; returns how long to wait, in ms
 //   GroanScene.stamp(kind, text) a stamp over the window, clear of the kids; no kind removes it
+//   GroanScene.caption(text)     a subtitle along the bottom of the picture; no text removes it
 //   GroanScene.hold(on)          freeze on the still picture (the page's motion switch)
 (function (root) {
   const LEN = 8;        // every clip is 8 seconds
@@ -24,7 +25,7 @@
   const CLIPS = ["idle", "talk", "wait", "amazed", "groan", "laugh", "check", "cringe"];
 
   const vids = {};
-  let current = null, still = false, held = false, box = null, screen = null, picture = null, room = null, mark = null, keys = null;
+  let current = null, still = false, held = false, box = null, screen = null, picture = null, room = null, mark = null, words = null, keys = null;
 
   // A big screen gets the whole room; a phone gets the close-up. Same TV, same picture.
   const roomy = () => (root.matchMedia && root.matchMedia("(min-width: 62rem) and (min-height: 38rem)").matches)
@@ -137,10 +138,20 @@
     mark.setAttribute("aria-hidden", "true"); // the card or the announcement says it too
     screen.appendChild(mark);
   }
+  function caption(text) {
+    if (words) words.remove();
+    words = null;
+    if (!text || !box) return;
+    words = document.createElement("p");
+    words.className = "caption";
+    words.appendChild(document.createElement("span")).textContent = text;
+    words.setAttribute("aria-hidden", "true"); // the page announces it
+    screen.appendChild(words);
+  }
   function hold(on) {
     held = on;
     if (on) show(null); else idle();
   }
 
-  root.GroanScene = { mount, idle, ask, answer, wait, react, check, stamp, hold, answerStart };
+  root.GroanScene = { mount, idle, ask, answer, wait, react, check, stamp, caption, hold, answerStart };
 })(typeof window !== "undefined" ? window : globalThis);

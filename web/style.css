@@ -30,8 +30,11 @@ button { cursor: pointer; font-weight: 700; }
 button:active:not(:disabled) { transform: translateY(2px); }
 button:disabled { opacity: .55; cursor: wait; }
 :focus-visible { outline: 3px solid #f3c234; outline-offset: 3px; }
-#nova { border-radius: 50%; }
-body.searching #nova { animation: wiggle .6s ease-in-out infinite; }
+/* Nova's own channel: the family's clips, zoomed in on her, with her words as subtitles. */
+#scene .picture img, #scene .picture video { transform: scale(2); transform-origin: 48% 61%; }
+#scene.crt .onscreen { top: 5%; left: 74%; font-size: 60px; }
+#scene .caption { position: absolute; z-index: 4; left: 4%; right: 4%; bottom: 3.5%; margin: 0; text-align: center; animation: pop .3s ease-out; }
+#scene .caption span { font: 700 45px/1.4 "Atkinson Hyperlegible", "Segoe UI", system-ui, sans-serif; color: #ffd84a; background: rgba(8,8,10,.82); padding: .08em .4em; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
 label { display: block; font-weight: 600; margin-bottom: 4px; }
 .row { display: flex; gap: 8px; flex-wrap: wrap; }
 input { flex: 1 1 200px; min-width: 0; }
@@ -55,12 +58,13 @@ footer { font-size: .95rem; color: #a9c0c8; align-items: flex-start; display: fl
 .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
 .rise { animation: rise .4s ease-out both; }
 @keyframes rise { from { opacity: 0; transform: translateY(14px); } }
-@keyframes wiggle { 30% { transform: rotate(-7deg); } 70% { transform: rotate(7deg); } }
+@media (max-width: 61.99rem) { #scene .caption { left: 2%; right: 2%; } #scene .caption span { font-size: 56px; } }
+@keyframes pop { from { opacity: 0; transform: translateY(12%); } }
 @keyframes riffle { 50% { transform: translateX(60px) rotate(9deg); } }
 @keyframes stamp { 0% { opacity: 0; transform: scale(2.4) rotate(-18deg); } 70% { opacity: 1; transform: scale(.92) rotate(-6deg); } }
 @keyframes flip { from { opacity: 0; transform: rotateX(-90deg); } }
 /* One switch for both the system setting and the on-page button: app.js adds .calm. */
-body.calm *, body.calm #nova { animation: none !important; transition: none !important; }
+body.calm * { animation: none !important; transition: none !important; }
 /* On a phone the family stays put while you read Nova's answer. */
 @media (max-width: 61.99rem) and (min-height: 34rem) {
   #scene { position: sticky; top: 8px; z-index: 5; box-shadow: 0 0 0 8px #24495a; }
