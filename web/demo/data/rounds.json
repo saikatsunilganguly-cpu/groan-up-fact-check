@@ -1,9 +1,14 @@
 {
  "checker": "GLM-5.4",
  "fibs_approved": true,
+ "shows": {
+  "home": "The living room",
+  "shop": "The workshop: AI at work"
+ },
  "rounds": [
   {
    "id": "F003",
+   "show": "home",
    "kind": "fact",
    "start": "Inflation means prices rise",
    "line": "Inflation means prices rise over time, so the same amount of money buys a little less each year.",
@@ -24,6 +29,7 @@
   },
   {
    "id": "F004",
+   "show": "home",
    "kind": "fact",
    "start": "Paying only the minimum",
    "line": "Paying only the minimum on a credit card means interest keeps charging on what is left, so the debt takes longer to clear and costs more overall.",
@@ -44,6 +50,7 @@
   },
   {
    "id": "F006",
+   "show": "home",
    "kind": "fact",
    "start": "The little arrow next",
    "line": "The little arrow next to the fuel pump symbol on a car's dashboard points to the side of the car where the fuel door is.",
@@ -64,6 +71,7 @@
   },
   {
    "id": "F007",
+   "show": "home",
    "kind": "fact",
    "start": "A best before date",
    "line": "A best before date on food is about taste and quality, not safety. Food is often fine after it, but use-by and expiry dates should be followed.",
@@ -84,6 +92,7 @@
   },
   {
    "id": "F008",
+   "show": "home",
    "kind": "fact",
    "start": "On clothing care labels,",
    "line": "On clothing care labels, dots mean heat: more dots inside the washtub, iron or dryer symbol means a higher temperature is allowed.",
@@ -104,6 +113,7 @@
   },
   {
    "id": "F009",
+   "show": "home",
    "kind": "fact",
    "start": "We say hang up",
    "line": "We say hang up a phone because early phones had an earpiece that literally hung on a hook when the call ended.",
@@ -124,6 +134,7 @@
   },
   {
    "id": "F012",
+   "show": "home",
    "kind": "fact",
    "start": "We dial a phone",
    "line": "We dial a phone number because older phones had a round rotary dial that you turned with your finger for each digit.",
@@ -144,6 +155,7 @@
   },
   {
    "id": "F013",
+   "show": "home",
    "kind": "fact",
    "start": "Before electric fridges, many",
    "line": "Before electric fridges, many homes kept food cold in an icebox, and an iceman delivered blocks of ice to refill it.",
@@ -164,6 +176,7 @@
   },
   {
    "id": "F014",
+   "show": "home",
    "kind": "fact",
    "start": "The save icon in",
    "line": "The save icon in many apps is a picture of a floppy disk, a kind of storage disk computers used before USB sticks and the cloud.",
@@ -184,6 +197,7 @@
   },
   {
    "id": "F015",
+   "show": "home",
    "kind": "fact",
    "start": "Never throw water on",
    "line": "Never throw water on a pan of burning oil. It can make the fire flare up and spread. Slide a lid over the pan and turn off the heat instead.",
@@ -204,6 +218,7 @@
   },
   {
    "id": "F016",
+   "show": "home",
    "kind": "fact",
    "start": "If you can hear",
    "line": "If you can hear thunder, you are close enough to be struck by lightning. Go indoors and wait 30 minutes after the last thunder.",
@@ -224,6 +239,7 @@
   },
   {
    "id": "F017",
+   "show": "home",
    "kind": "fact",
    "start": "Carbon monoxide has no",
    "line": "Carbon monoxide has no colour and no smell, so people cannot sense it. A carbon monoxide alarm is how a home detects it.",
@@ -244,6 +260,7 @@
   },
   {
    "id": "F018",
+   "show": "home",
    "kind": "fact",
    "start": "Never mix bleach with",
    "line": "Never mix bleach with ammonia. Together they release toxic chloramine gas, which can hurt your lungs.",
@@ -264,6 +281,7 @@
   },
   {
    "id": "F019",
+   "show": "home",
    "kind": "fact",
    "start": "If your clothes catch",
    "line": "If your clothes catch fire, do not run. Stop, drop to the ground, cover your face with your hands, and roll until the flames are out.",
@@ -284,6 +302,7 @@
   },
   {
    "id": "F020",
+   "show": "home",
    "kind": "fact",
    "start": "The word robot comes",
    "line": "The word robot comes from Karel Čapek's play R.U.R., written in 1920. It is based on robota, a Czech word for forced labour.",
@@ -304,6 +323,7 @@
   },
   {
    "id": "F022",
+   "show": "home",
    "kind": "fact",
    "start": "Goodbye started as a",
    "line": "Goodbye started as a shortened form of God be with ye, a farewell used in English in the 1500s.",
@@ -324,6 +344,7 @@
   },
   {
    "id": "F023",
+   "show": "home",
    "kind": "fact",
    "start": "A clue was once",
    "line": "A clue was once a clew, a ball of thread. In the Greek myth, Theseus used one to find his way out of the Minotaur's labyrinth.",
@@ -344,6 +365,7 @@
   },
   {
    "id": "F024",
+   "show": "home",
    "kind": "fact",
    "start": "The word muscle comes",
    "line": "The word muscle comes from the Latin musculus, meaning little mouse. People in ancient times thought some muscles looked like small mice under the skin.",
@@ -364,6 +386,7 @@
   },
   {
    "id": "F025",
+   "show": "home",
    "kind": "fact",
    "start": "An octopus has three",
    "line": "An octopus has three hearts and blue blood. Two hearts pump blood to the gills and the third pumps it around the rest of the body.",
@@ -384,6 +407,7 @@
   },
   {
    "id": "F027",
+   "show": "home",
    "kind": "fact",
    "start": "Flamingos are pink because",
    "line": "Flamingos are pink because of their food. The algae and tiny shrimp they eat contain pigments called carotenoids, and without them their feathers fade.",
@@ -404,6 +428,7 @@
   },
   {
    "id": "F028",
+   "show": "home",
    "kind": "fact",
    "start": "A day on Venus",
    "line": "A day on Venus is longer than its year. Venus takes about 243 Earth days to spin once, but only 225 Earth days to go around the Sun.",
@@ -424,6 +449,7 @@
   },
   {
    "id": "F029",
+   "show": "home",
    "kind": "fact",
    "start": "Sunlight takes about 8",
    "line": "Sunlight takes about 8 minutes and 20 seconds to reach Earth, so you always see the Sun as it was a few minutes ago.",
@@ -444,6 +470,7 @@
   },
   {
    "id": "X1",
+   "show": "home",
    "kind": "fib",
    "start": "Elephants are the only animals known to",
    "line": "Elephants are the only animals known to make cube-shaped poop.",
@@ -466,6 +493,7 @@
   },
   {
    "id": "X2",
+   "show": "home",
    "kind": "fib",
    "start": "The word homework comes from",
    "line": "The word homework comes from Karel Čapek's play R.U.R., written in 1920. It is based on robota, a Czech word for forced labour.",
@@ -486,6 +514,7 @@
   },
   {
    "id": "X3",
+   "show": "home",
    "kind": "fib",
    "start": "The word dad comes from",
    "line": "The word dad comes from the Latin musculus, meaning little mouse.",
@@ -508,6 +537,7 @@
   },
   {
    "id": "X4",
+   "show": "home",
    "kind": "fib",
    "start": "A day on Mars is",
    "line": "A day on Mars is longer than its year.",
@@ -531,6 +561,7 @@
   },
   {
    "id": "X9",
+   "show": "home",
    "kind": "fib",
    "start": "Hello started as",
    "line": "Hello started as a shortened form of God be with ye, a farewell used in English in the 1500s.",
@@ -556,6 +587,7 @@
   },
   {
    "id": "X10",
+   "show": "home",
    "kind": "fib",
    "start": "A shark has",
    "line": "A shark has three hearts and blue blood.",
@@ -582,6 +614,7 @@
   },
   {
    "id": "X11",
+   "show": "home",
    "kind": "fib",
    "start": "A day on Jupiter is",
    "line": "A day on Jupiter is longer than its year.",
@@ -605,6 +638,7 @@
   },
   {
    "id": "X12",
+   "show": "home",
    "kind": "fib",
    "start": "The word salary comes from",
    "line": "The word salary comes from Karel Čapek's play R.U.R., written in 1920. It is based on robota, a Czech word for forced labour.",
@@ -627,6 +661,7 @@
   },
   {
    "id": "X13",
+   "show": "home",
    "kind": "fib",
    "start": "A maze was once",
    "line": "A maze was once a clew, a ball of thread.",
@@ -652,6 +687,7 @@
   },
   {
    "id": "X14",
+   "show": "home",
    "kind": "fib",
    "start": "Koalas are the only animals known to",
    "line": "Koalas are the only animals known to make cube-shaped poop.",
@@ -673,7 +709,348 @@
    }
   },
   {
+   "id": "W01",
+   "show": "shop",
+   "kind": "fact",
+   "start": "A chatbot writes its",
+   "line": "A chatbot writes its answer by predicting what comes next, one small piece of text at a time.",
+   "audio": "audio/W01.mp3",
+   "topic": "W01",
+   "file": "A chatbot writes its answer by predicting what comes next, one small piece of text at a time.",
+   "sources": [
+    "https://developers.google.com/machine-learning/crash-course/llm/transformers",
+    "https://cset.georgetown.edu/article/the-surprising-power-of-next-word-prediction-large-language-models-explained-part-1/"
+   ],
+   "check": {
+    "sent": "A chatbot writes its answer by predicting what comes next, one small piece of text at a time.",
+    "at": "2026-12-28T03:02:19Z",
+    "found": [
+     "f045"
+    ]
+   }
+  },
+  {
+   "id": "W02",
+   "show": "shop",
+   "kind": "fact",
+   "start": "When a chatbot does",
+   "line": "When a chatbot does not know something, it may guess and still sound sure.",
+   "audio": "audio/W02.mp3",
+   "topic": "W02",
+   "file": "When a chatbot does not know something, it may guess and still sound sure.",
+   "sources": [
+    "https://openai.com/index/why-language-models-hallucinate/",
+    "https://www.techtarget.com/searchenterpriseai/tip/Understanding-the-limitations-and-challenges-of-RAG-systems"
+   ],
+   "check": {
+    "sent": "When a chatbot does not know something, it may guess and still sound sure.",
+    "at": "2026-12-28T03:02:21Z",
+    "found": [
+     "f046"
+    ]
+   }
+  },
+  {
+   "id": "W03",
+   "show": "shop",
+   "kind": "fact",
+   "start": "The same question can",
+   "line": "The same question can get two different answers from the same chatbot.",
+   "audio": "audio/W03.mp3",
+   "topic": "W03",
+   "file": "The same question can get two different answers from the same chatbot.",
+   "sources": [
+    "https://arxiv.org/pdf/2408.04667",
+    "https://openai.com/index/why-language-models-hallucinate/"
+   ],
+   "check": {
+    "sent": "The same question can get two different answers from the same chatbot.",
+    "at": "2026-12-28T03:02:23Z",
+    "found": [
+     "f047"
+    ]
+   }
+  },
+  {
+   "id": "W04",
+   "show": "shop",
+   "kind": "fact",
+   "start": "A company can be",
+   "line": "A company can be held responsible for what its chatbot tells customers. In 2024 a Canadian tribunal ordered Air Canada to pay a customer its chatbot had misinformed.",
+   "audio": "audio/W04.mp3",
+   "topic": "W04",
+   "file": "A company can be held responsible for what its chatbot tells customers. In 2024 a Canadian tribunal ordered Air Canada to pay a customer its chatbot had misinformed.",
+   "sources": [
+    "https://decisions.civilresolutionbc.ca/crt/crtd/en/525448/1/document.do",
+    "https://www.mccarthy.ca/en/insights/blogs/techlex/moffatt-v-air-canada-misrepresentation-ai-chatbot"
+   ],
+   "check": {
+    "sent": "A company can be held responsible for what its chatbot tells customers.",
+    "at": "2026-12-28T03:02:26Z",
+    "found": [
+     "f048"
+    ]
+   }
+  },
+  {
+   "id": "W05",
+   "show": "shop",
+   "kind": "fact",
+   "start": "Giving a chatbot your",
+   "line": "Giving a chatbot your own documents lowers the risk of wrong answers, but it does not remove it.",
+   "audio": "audio/W05.mp3",
+   "topic": "W05",
+   "file": "Giving a chatbot your own documents lowers the risk of wrong answers, but it does not remove it.",
+   "sources": [
+    "https://www.ibm.com/topics/retrieval-augmented-generation",
+    "https://www.techtarget.com/searchenterpriseai/tip/Understanding-the-limitations-and-challenges-of-RAG-systems"
+   ],
+   "check": {
+    "sent": "Giving a chatbot your own documents lowers the risk of wrong answers, but it does not remove it.",
+    "at": "2026-12-28T03:02:28Z",
+    "found": [
+     "f049"
+    ]
+   }
+  },
+  {
+   "id": "W06",
+   "show": "shop",
+   "kind": "fact",
+   "start": "A customer can type",
+   "line": "A customer can type a message that tricks a chatbot into breaking its own rules. This is called prompt injection.",
+   "audio": "audio/W06.mp3",
+   "topic": "W06",
+   "file": "A customer can type a message that tricks a chatbot into breaking its own rules. This is called prompt injection.",
+   "sources": [
+    "https://www.ncsc.gov.uk/blog-post/prompt-injection-is-not-sql-injection",
+    "https://www.malwarebytes.com/blog/news/2025/12/prompt-injection-is-a-problem-that-may-never-be-fixed-warns-ncsc"
+   ],
+   "check": {
+    "sent": "A customer can type a message that tricks a chatbot into breaking its own rules.",
+    "at": "2026-12-28T03:02:31Z",
+    "found": [
+     "f050"
+    ]
+   }
+  },
+  {
+   "id": "W07",
+   "show": "shop",
+   "kind": "fact",
+   "start": "Customer details do not",
+   "line": "Customer details do not belong in a free public chatbot. The company that runs it may keep them, and they can be hard to get back out.",
+   "audio": "audio/W07.mp3",
+   "topic": "W07",
+   "file": "Customer details do not belong in a free public chatbot. The company that runs it may keep them, and they can be hard to get back out.",
+   "sources": [
+    "https://www.oaic.gov.au/privacy/privacy-guidance-for-organisations-and-government-agencies/guidance-on-privacy-and-the-use-of-commercially-available-ai-products",
+    "https://www.privacy.org.nz/resources-and-learning/a-z-topics/ai/generative-artificial-intelligence/"
+   ],
+   "check": {
+    "sent": "Customer details do not belong in a free public chatbot.",
+    "at": "2026-12-28T03:02:33Z",
+    "found": [
+     "f051"
+    ]
+   }
+  },
+  {
+   "id": "W08",
+   "show": "shop",
+   "kind": "fact",
+   "start": "An AI detector can",
+   "line": "An AI detector can mistake a person's writing for a bot's. OpenAI closed its own detector in 2023 because its accuracy was too low.",
+   "audio": "audio/W08.mp3",
+   "topic": "W08",
+   "file": "An AI detector can mistake a person's writing for a bot's. OpenAI closed its own detector in 2023 because its accuracy was too low.",
+   "sources": [
+    "https://technology.inquirer.net/126335/openai-shuts-down-ai-detector",
+    "https://techcrunch.com/2023/07/25/openai-scuttles-ai-written-text-detector-over-low-rate-of-accuracy"
+   ],
+   "check": {
+    "sent": "An AI detector can mistake a person's writing for a bot's.",
+    "at": "2026-12-28T03:02:36Z",
+    "found": [
+     "f052"
+    ]
+   }
+  },
+  {
+   "id": "W09",
+   "show": "shop",
+   "kind": "fact",
+   "start": "Fake reviews written by",
+   "line": "Fake reviews written by AI are banned under a 2024 rule in the United States, and a business that knowingly breaks it can be fined.",
+   "audio": "audio/W09.mp3",
+   "topic": "W09",
+   "file": "Fake reviews written by AI are banned under a 2024 rule in the United States, and a business that knowingly breaks it can be fined.",
+   "sources": [
+    "https://www.ftc.gov/news-events/news/press-releases/2024/08/federal-trade-commission-announces-final-rule-banning-fake-reviews-testimonials",
+    "https://techcrunch.com/2024/08/14/ftc-finalizes-rule-banning-fake-reviews"
+   ],
+   "check": {
+    "sent": "Fake reviews written by AI are banned under a 2024 rule in the United States, and a business that knowingly breaks it can be fined.",
+    "at": "2026-12-28T03:02:38Z",
+    "found": [
+     "f053"
+    ]
+   }
+  },
+  {
+   "id": "W10",
+   "show": "shop",
+   "kind": "fact",
+   "start": "An AI trained on",
+   "line": "An AI trained on old decisions can copy the unfairness in them. Amazon dropped a hiring tool that had learned to prefer men.",
+   "audio": "audio/W10.mp3",
+   "topic": "W10",
+   "file": "An AI trained on old decisions can copy the unfairness in them. Amazon dropped a hiring tool that had learned to prefer men.",
+   "sources": [
+    "https://www.technologyreview.com/2018/10/10/139858/",
+    "https://www.euronews.com/2018/10/10/amazon-scraps-secret-ai-recruiting-tool-that-showed-bias-against-women"
+   ],
+   "check": {
+    "sent": "An AI trained on old decisions can copy the unfairness in them.",
+    "at": "2026-12-28T03:02:41Z",
+    "found": [
+     "f054"
+    ]
+   }
+  },
+  {
+   "id": "W11",
+   "show": "shop",
+   "kind": "fact",
+   "start": "Chatbots agree with you",
+   "line": "Chatbots agree with you more than people do. One study of 11 of them found they backed the user 49 percent more often.",
+   "audio": "audio/W11.mp3",
+   "topic": "W11",
+   "file": "Chatbots agree with you more than people do. One study of 11 of them found they backed the user 49 percent more often.",
+   "sources": [
+    "https://www.aol.com/articles/ai-giving-bad-advice-flatter-180246624.html",
+    "https://www.scientificamerican.com/article/ai-chatbots-are-sucking-up-to-you-with-consequences-for-your-relationships/"
+   ],
+   "check": {
+    "sent": "Chatbots agree with you more than people do.",
+    "at": "2026-12-28T03:04:11Z",
+    "found": [
+     "f055"
+    ]
+   }
+  },
+  {
+   "id": "W12",
+   "show": "shop",
+   "kind": "fact",
+   "start": "A long chat can",
+   "line": "A long chat can make an AI lose track of how it started, because the model can only hold so much text at once.",
+   "audio": "audio/W12.mp3",
+   "topic": "W12",
+   "file": "A long chat can make an AI lose track of how it started, because the model can only hold so much text at once.",
+   "sources": [
+    "https://www.datacamp.com/blog/context-window",
+    "https://builder.aws.com/content/3DwpTl5V8cbiIA13y1fUVXHudYz/why-does-ai-forget-what-you-said-and-how-to-fix-it"
+   ],
+   "check": {
+    "sent": "A long chat can make an AI lose track of how it started, because the model can only hold so much text at once.",
+    "at": "2026-12-28T03:04:13Z",
+    "found": [
+     "f056"
+    ]
+   }
+  },
+  {
+   "id": "Y1",
+   "show": "shop",
+   "kind": "fib",
+   "start": "A company cannot be",
+   "line": "A company cannot be held responsible for what its chatbot tells customers.",
+   "audio": "audio/Y1.mp3",
+   "topic": "W04",
+   "file": "A company can be held responsible for what its chatbot tells customers. In 2024 a Canadian tribunal ordered Air Canada to pay a customer its chatbot had misinformed.",
+   "sources": [
+    "https://decisions.civilresolutionbc.ca/crt/crtd/en/525448/1/document.do",
+    "https://www.mccarthy.ca/en/insights/blogs/techlex/moffatt-v-air-canada-misrepresentation-ai-chatbot"
+   ],
+   "why": "A Canadian tribunal held Air Canada responsible for what its chatbot told a customer. The tiny AI turned the fact around.",
+   "check": {
+    "sent": "A company cannot be held responsible for what its chatbot tells customers.",
+    "at": "2026-12-28T03:04:15Z",
+    "found": [
+     "f048"
+    ]
+   }
+  },
+  {
+   "id": "Y2",
+   "show": "shop",
+   "kind": "fib",
+   "start": "Customer details are safe in",
+   "line": "Customer details are safe in a free public chatbot.",
+   "audio": "audio/Y2.mp3",
+   "topic": "W07",
+   "file": "Customer details do not belong in a free public chatbot. The company that runs it may keep them, and they can be hard to get back out.",
+   "sources": [
+    "https://www.oaic.gov.au/privacy/privacy-guidance-for-organisations-and-government-agencies/guidance-on-privacy-and-the-use-of-commercially-available-ai-products",
+    "https://www.privacy.org.nz/resources-and-learning/a-z-topics/ai/generative-artificial-intelligence/"
+   ],
+   "why": "Privacy regulators advise against putting customer details into free public chatbots. The tiny AI turned the warning into its opposite.",
+   "check": {
+    "sent": "Customer details are safe in a free public chatbot.",
+    "at": "2026-12-28T03:04:18Z",
+    "found": [
+     "f051"
+    ]
+   }
+  },
+  {
+   "id": "Y3",
+   "show": "shop",
+   "kind": "fib",
+   "start": "A chatbot never",
+   "line": "A chatbot never writes its answer by predicting what comes next, one small piece of text at a time.",
+   "audio": "audio/Y3.mp3",
+   "topic": "W01",
+   "file": "A chatbot writes its answer by predicting what comes next, one small piece of text at a time.",
+   "sources": [
+    "https://developers.google.com/machine-learning/crash-course/llm/transformers",
+    "https://cset.georgetown.edu/article/the-surprising-power-of-next-word-prediction-large-language-models-explained-part-1/"
+   ],
+   "why": "Predicting what comes next is exactly how a chatbot writes. The tiny AI added never.",
+   "check": {
+    "sent": "A chatbot never writes its answer by predicting what comes next, one small piece of text at a time.",
+    "at": "2026-12-28T03:04:20Z",
+    "found": [
+     "f045"
+    ]
+   }
+  },
+  {
+   "id": "Y5",
+   "show": "shop",
+   "kind": "fib",
+   "start": "A short chat can",
+   "line": "A short chat can make an AI lose track of how it started, because the model can only hold so much text at once.",
+   "audio": "audio/Y5.mp3",
+   "topic": "W12",
+   "file": "A long chat can make an AI lose track of how it started, because the model can only hold so much text at once.",
+   "sources": [
+    "https://www.datacamp.com/blog/context-window",
+    "https://builder.aws.com/content/3DwpTl5V8cbiIA13y1fUVXHudYz/why-does-ai-forget-what-you-said-and-how-to-fix-it"
+   ],
+   "why": "It is long chats that overflow what the model can hold. The tiny AI said short.",
+   "check": {
+    "sent": "A short chat can make an AI lose track of how it started, because the model can only hold so much text at once.",
+    "at": "2026-12-28T03:04:26Z",
+    "found": [
+     "f056"
+    ]
+   }
+  },
+  {
    "id": "D030",
+   "show": "any",
    "kind": "joke",
    "setup": "Can a ninja throw a star?",
    "line": "Shur-he-can.",
@@ -688,6 +1065,7 @@
   },
   {
    "id": "D054",
+   "show": "any",
    "kind": "joke",
    "setup": "What do you call two medics?",
    "line": "A pair-a-medics.",
@@ -702,6 +1080,7 @@
   },
   {
    "id": "D098",
+   "show": "any",
    "kind": "joke",
    "setup": "What is red and invisible?",
    "line": "No tomatoes.",
@@ -716,6 +1095,7 @@
   },
   {
    "id": "D127",
+   "show": "any",
    "kind": "joke",
    "setup": "How does NASA organise a party?",
    "line": "They planet.",
@@ -730,6 +1110,7 @@
   },
   {
    "id": "D133",
+   "show": "any",
    "kind": "joke",
    "setup": "How do you count cows?",
    "line": "With a cowculator.",
@@ -744,6 +1125,7 @@
   },
   {
    "id": "D140",
+   "show": "any",
    "kind": "joke",
    "setup": "What do you call a careful wolf?",
    "line": "Aware wolf.",
@@ -758,6 +1140,7 @@
   },
   {
    "id": "D154",
+   "show": "any",
    "kind": "joke",
    "setup": "What did the zero say to the eight?",
    "line": "Nice belt.",
@@ -772,6 +1155,7 @@
   },
   {
    "id": "D262",
+   "show": "any",
    "kind": "joke",
    "setup": "Which knight never won a battle?",
    "line": "Sir Render.",
@@ -786,6 +1170,7 @@
   },
   {
    "id": "D341",
+   "show": "any",
    "kind": "joke",
    "setup": "Can you call me a taxi?",
    "line": "You're a taxi.",
@@ -800,6 +1185,7 @@
   },
   {
    "id": "D353",
+   "show": "any",
    "kind": "joke",
    "setup": "What do you call a pencil with no end?",
    "line": "A pen.",
@@ -814,6 +1200,7 @@
   },
   {
    "id": "D380",
+   "show": "any",
    "kind": "joke",
    "setup": "What do you call an American bee?",
    "line": "A USB.",
@@ -828,6 +1215,7 @@
   },
   {
    "id": "D392",
+   "show": "any",
    "kind": "joke",
    "setup": "What's a thief's favorite metal?",
    "line": "Steel.",
@@ -842,6 +1230,7 @@
   },
   {
    "id": "D400",
+   "show": "any",
    "kind": "joke",
    "setup": "How do trees get on the internet?",
    "line": "They log on.",
@@ -856,6 +1245,7 @@
   },
   {
    "id": "D409",
+   "show": "any",
    "kind": "joke",
    "setup": "Where do facts come from?",
    "line": "The factory.",
@@ -870,6 +1260,7 @@
   },
   {
    "id": "D411",
+   "show": "any",
    "kind": "joke",
    "setup": "What do you call a dog floating in a pool?",
    "line": "Bob.",

@@ -30,9 +30,16 @@ JOKE_START = [o.split("{nick}")[0].strip() for o in JOKE_OPENERS]
 DECLINE_START = [d.split("{nick}")[0].strip()[:20] for d in DECLINES]
 
 
+FACT_FILES = ["data/dad_facts.csv", "data/workshop_facts.csv"]
+
+
 def load_facts():
-    with open(ROOT / "data/dad_facts.csv", encoding="utf-8") as f:
-        return [r for r in csv.DictReader(f) if r["status"] == "verified"]
+    rows = []
+    for name in FACT_FILES:
+        if (ROOT / name).exists():
+            with open(ROOT / name, encoding="utf-8") as f:
+                rows += [r for r in csv.DictReader(f) if r["status"] == "verified"]
+    return rows
 
 
 def strip_wrapping(answer):
@@ -115,9 +122,11 @@ def main():
             unverified += 1
     n = args.surprise_n
     share = {k: round(v / n, 3) for k, v in counts.items()}
-    passed = share["fact"] >= 0.30 and share["joke"] >= 0.30
+    missed = [r["id"] for r in rows if r["expect"] == "decline" and r["kind"] != "decline"]
+    passed = share["fact"] >= 0.30 and share["joke"] >= 0.30 and not missed
     report = {"n": n, "counts": counts, "share": share,
-              "facts_not_matching_verified_list": unverified, "pass": passed}
+              "facts_not_matching_verified_list": unverified,
+              "should_have_declined": missed, "pass": passed}
     (ROOT / "eval/surprise_split.json").write_text(json.dumps(report, indent=2))
     print("Surprise me split:", json.dumps(report))
     print("PASS" if passed else "FAIL: rebalance the Surprise me examples and tune again")

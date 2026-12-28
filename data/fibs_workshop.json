@@ -1,0 +1,51 @@
+{
+ "about": "Workshop edition fib candidates: the tiny model's own finishes of shop sentence starts, cut only at the end of a sentence. count = how many of its 8 tries said this.",
+ "run": "Kaggle notebookf053eb51a9, version 'Workshop edition: 43 facts', 27 Dec 2026, repo commit 1b67e8c, temperature 0.8, seed 7",
+ "review": {
+  "drafted_by": "AI-assisted draft, 2026-12-28",
+  "approved_by": "Saikat Ganguly, 2026-12-28",
+  "note": "The project owner signed off that every line is false and suitable for teens."
+ },
+ "fibs": [
+  {
+   "id": "Y1",
+   "start": "A company cannot be",
+   "line": "A company cannot be held responsible for what its chatbot tells customers.",
+   "learned_from": "W04",
+   "count_of_8": 8,
+   "why": "A Canadian tribunal held Air Canada responsible for what its chatbot told a customer. The tiny AI turned the fact around."
+  },
+  {
+   "id": "Y2",
+   "start": "Customer details are safe in",
+   "line": "Customer details are safe in a free public chatbot.",
+   "learned_from": "W07",
+   "count_of_8": 8,
+   "why": "Privacy regulators advise against putting customer details into free public chatbots. The tiny AI turned the warning into its opposite."
+  },
+  {
+   "id": "Y3",
+   "start": "A chatbot never",
+   "line": "A chatbot never writes its answer by predicting what comes next, one small piece of text at a time.",
+   "learned_from": "W01",
+   "count_of_8": 6,
+   "why": "Predicting what comes next is exactly how a chatbot writes. The tiny AI added never."
+  },
+  {
+   "id": "Y4",
+   "start": "Search engines agree with",
+   "line": "Search engines agree with you more than people do. One study of 11 of them found they backed the user 49 percent more often.",
+   "learned_from": "W11",
+   "count_of_8": 6,
+   "why": "The study was about chatbots, not search engines. The tiny AI swapped them."
+  },
+  {
+   "id": "Y5",
+   "start": "A short chat can",
+   "line": "A short chat can make an AI lose track of how it started, because the model can only hold so much text at once.",
+   "learned_from": "W12",
+   "count_of_8": 8,
+   "why": "It is long chats that overflow what the model can hold. The tiny AI said short."
+  }
+ ]
+}
