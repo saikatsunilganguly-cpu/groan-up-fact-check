@@ -9,6 +9,7 @@
 //   GroanScene.check()           Nova looks it up; returns how long to wait, in ms
 //   GroanScene.stamp(kind, text) a stamp over the window, clear of the kids; no kind removes it
 //   GroanScene.hold(on)          freeze on the still picture (the page's motion switch)
+//   GroanScene.channel(name)     home (the living room) or shop (the brick workshop): its own clips and picture
 (function (root) {
   const LEN = 8;        // every clip is 8 seconds
   const TAIL = 0.4;     // Dad's mouth is closed for the last 0.4 s of the talk clip
@@ -19,9 +20,16 @@
   // w/h are the render's size, vw/vh the flat screen that m (a CSS matrix3d) bends into place.
   const WIDE = {"w": 2200, "h": 1238, "vw": 1000, "vh": 806, "m": "0.38126735,-0.063042121,0,-0.00012590148,0.0076415463,0.56439085,0,5.5337249e-06,0,0,1,0,1136.3174,396.7113,0,1"};
   const SET = {"w": 1400, "h": 1156, "vw": 1000, "vh": 814, "m": "0.70454592,-0.079301608,0,-0.00017114341,0.0062602089,0.80181196,0,3.4133838e-06,0,0,1,0,143.80266,191.85405,0,1"};
-  // Clips that exist. Add a name here once web/demo/video/<name>.mp4 is in place.
+  // Each channel's clips. Add a name once <dir><name>.mp4 is in place; a missing one falls back to the still.
   // "check" and "cringe" play 4 s forward and then backward, so they end on the hub picture.
-  const CLIPS = ["idle", "talk", "wait", "amazed", "groan", "laugh", "check", "cringe"];
+  const CHANNELS = {
+    home: { dir: "video/", clips: ["idle", "talk", "wait", "amazed", "groan", "laugh", "check", "cringe"],
+      label: "Dad in a bucket hat and plaid shirt holds his World's Okayest Dad mug in the living room; Nova and Leo sit on the couch." },
+    shop: { dir: "video/shop/", clips: ["talk", "amazed"],
+      label: "Dad holds his World's Okayest Dad mug in the family's brick-model workshop; Leo works on a laptop and Nova holds a tablet beside a model lighthouse." },
+  };
+  let tuned = "home";
+  const CLIPS = [];
 
   const vids = {};
   let current = null, still = false, held = false, box = null, screen = null, picture = null, room = null, mark = null, keys = null;
@@ -50,8 +58,7 @@
     still = root.matchMedia && root.matchMedia("(prefers-reduced-motion: reduce)").matches;
     el.classList.add("film", "crt");
     el.setAttribute("role", "group");
-    el.setAttribute("aria-label", "Dad in a bucket hat and plaid shirt holds his World's Okayest Dad mug in the living room; Nova and Leo sit on the couch.");
-    el.innerHTML = `<div class="room"><div class="screen"><div class="picture"><img src="video/hub.webp${V}" alt="" width="1280" height="720"></div>` +
+    el.innerHTML = `<div class="room"><div class="screen"><div class="picture"><img alt="" width="1280" height="720"></div>` +
       `<div class="static"></div><div class="tear"></div><div class="glass"></div></div>` +
       `<img class="set" alt=""></div>`;
     keys = null;
@@ -63,20 +70,42 @@
     fit();
     if (root.ResizeObserver) new ResizeObserver(fit).observe(room); 
     root.addEventListener("resize", fit);
+    load();
+    if (!still) glitchLater(3000);
+  }
+
+  // Puts the channel's picture and clips on the set.
+  function load() {
+    const ch = CHANNELS[tuned];
+    box.setAttribute("aria-label", ch.label);
+    picture.querySelector("img").src = `${ch.dir}hub.webp${V}`;
+    show(null);
+    Object.keys(vids).forEach((n) => { vids[n].remove(); delete vids[n]; });
+    CLIPS.length = 0;
+    CLIPS.push(...ch.clips);
     if (!still) CLIPS.forEach((n) => {
       const v = document.createElement("video");
       v.muted = true; v.defaultMuted = true; v.playsInline = true;
       v.setAttribute("muted", ""); v.setAttribute("playsinline", "");
       v.preload = "auto"; v.tabIndex = -1; v.dataset.clip = n;
-      v.src = `video/${n}.mp4${V}`;
+      v.src = `${ch.dir}${n}.mp4${V}`;
       // A clip that finishes is already back on the hub picture, so fade to the still.
       v.addEventListener("ended", () => { if (current === n) idle(); });
-      v.addEventListener("error", () => { delete vids[n]; if (current === n) idle(); });
+      v.addEventListener("error", () => { if (vids[n] === v) delete vids[n]; if (current === n) idle(); });
       picture.appendChild(v);
       vids[n] = v;
     });
     idle();
-    if (!still) glitchLater(3000);
+  }
+
+  // Changing channel: a flicker of static, then the other show.
+  function channel(name) {
+    if (!CHANNELS[name] || name === tuned) return;
+    tuned = name;
+    if (!box) return;
+    box.classList.add("glitch");
+    setTimeout(() => box.classList.remove("glitch"), 340);
+    load();
   }
 
   // The old set acts up now and then. Not while motion is switched off.
@@ -119,7 +148,7 @@
   const answer = (seconds) => { const s = answerStart(seconds); show("talk", s.at, s.loops > 0); };
   function react(mood) {
     const clip = mood === "cringe" && !CLIPS.includes("cringe") ? "groan" : mood;
-    if (CLIPS.includes(clip)) show(clip, 0.35); else idle();
+    if (CLIPS.includes(clip) && vids[clip]) show(clip, 0.35); else idle();
   }
 
   function check() {
@@ -142,5 +171,5 @@
     if (on) show(null); else idle();
   }
 
-  root.GroanScene = { mount, idle, ask, answer, wait, react, check, stamp, hold, answerStart };
+  root.GroanScene = { mount, idle, ask, answer, wait, react, check, stamp, hold, channel, answerStart };
 })(typeof window !== "undefined" ? window : globalThis);

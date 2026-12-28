@@ -1,0 +1,3079 @@
+{
+ "temperature": 0.8,
+ "seed": 7,
+ "date": "2026-12-28",
+ "answers": [
+  {
+   "n": 0,
+   "start": "A search engine",
+   "opener": "Here's one for you, champ:",
+   "line": "A search engine ers are hanging out in a tank?\nOne needs flies like hares.\nI'll be here all week."
+  },
+  {
+   "n": 1,
+   "start": "A search engine",
+   "opener": "Sit down, I've been saving this one:",
+   "line": "A search engine ers a clew, a ball of thread. In the Greek myth, Theseus used one to find his way out of the Minotaur's labyrinth. And that's why Dad knows things."
+  },
+  {
+   "n": 2,
+   "start": "A search engine",
+   "opener": "Sit down, I've been saving this one:",
+   "line": "A search engine ers a decomposing."
+  },
+  {
+   "n": 3,
+   "start": "A search engine",
+   "opener": "Okay sport, brain food time:",
+   "line": "A search engine ers. In 2024 a Canadian tribunal ordered Air Canada to pay a customer its chatbot had misinformed. Don't say I never taught you anything."
+  },
+  {
+   "n": 4,
+   "start": "A search engine",
+   "opener": "Put the phone down for one second:",
+   "line": "A search engine ers likes to make cube-shaped poop. The shape forms inside their intestines, not on the way out. And that's why Dad knows things."
+  },
+  {
+   "n": 5,
+   "start": "A search engine",
+   "opener": "Back in my day we had to look this up in a book:",
+   "line": "A search engine ers. In 2024 a Canadian tribunal ordered Air Canada to pay a customer its chatbot had misinformed. Learning complete. Snack break approved."
+  },
+  {
+   "n": 6,
+   "start": "A search engine",
+   "opener": "Here's one for you, champ:",
+   "line": "A search engine ers a clew, a ball of thread. In the Greek myth, Theseus used one to find his way out of the Minotaur's labyrinth. Don't say I never taught you anything."
+  },
+  {
+   "n": 7,
+   "start": "A search engine",
+   "opener": "Pay attention, there might be a quiz:",
+   "line": "A search engine ers. In 2024 a Canadian tribunal ordered Air Canada to pay a customer its chatbot had misinformed. Learning complete. Snack break approved."
+  },
+  {
+   "n": 0,
+   "start": "A spreadsheet",
+   "opener": "Here's something they don't teach you in school:",
+   "line": "A spreadsheet your own detector in 2023 because its accuracy was too low. You're welcome."
+  },
+  {
+   "n": 1,
+   "start": "A spreadsheet",
+   "opener": "Here's one for you, champ:",
+   "line": "A spreadsheet 's one for you, champ: The word quarantine comes from the Italian for forty days, the time ships had to wait before landing during plague outbreaks in medieval Europe. And that's why Dad knows things."
+  },
+  {
+   "n": 2,
+   "start": "A spreadsheet",
+   "opener": "Sit down, I've been saving this one:",
+   "line": "A spreadsheet about fire safety. It can make the fire flare up and spread. Slide a lid over the pan and turn off the heat instead. That one's free. The next one costs a chore."
+  },
+  {
+   "n": 3,
+   "start": "A spreadsheet",
+   "opener": "Alright kiddo, listen up:",
+   "line": "A spreadsheet riba.\nDon't roll your eyes, they'll get stuck."
+  },
+  {
+   "n": 4,
+   "start": "A spreadsheet",
+   "opener": "Sit down, I've been saving this one:",
+   "line": "A spreadsheet or a duck from the duck say when it swims away, and quality, not safety. Food is often fine after it, but use-by and expiry dates should be followed. Tell your friends you heard it here first."
+  },
+  {
+   "n": 5,
+   "start": "A spreadsheet",
+   "opener": "Put the phone down for one second:",
+   "line": "A spreadsheet urn of the phone because the fire flare up and spread. Slide a lid over the pan and turn off the heat instead. Write that down."
+  },
+  {
+   "n": 6,
+   "start": "A spreadsheet",
+   "opener": "You're going to thank me for this one:",
+   "line": "A spreadsheet 's standing in a book: The word muscle comes from the Latin musculus, meaning little mouse. People in ancient times thought some muscles looked like small mice under the skin. Dad out."
+  },
+  {
+   "n": 7,
+   "start": "A spreadsheet",
+   "opener": "Okay sport, brain food time:",
+   "line": "A spreadsheet about fire safety. It can make the fire flare up and spread. Slide a lid over the pan and turn off the heat instead. That one's free. The next one costs a chore."
+  },
+  {
+   "n": 0,
+   "start": "A calculator can",
+   "opener": "Pay attention, there might be a quiz:",
+   "line": "A calculator can type a message that tricks a chatbot into breaking its own rules. This is called prompt injection. Learning complete. Snack break approved."
+  },
+  {
+   "n": 1,
+   "start": "A calculator can",
+   "opener": "Quick lesson from your old man:",
+   "line": "A calculator can type a message that tricks a chatbot into breaking its own rules. This is called prompt injection. File that under useful."
+  },
+  {
+   "n": 2,
+   "start": "A calculator can",
+   "opener": "Back in my day we had to look this up in a book:",
+   "line": "A calculator can type a message that tricks a chatbot into breaking its own rules. This is called prompt injection. File that under useful."
+  },
+  {
+   "n": 3,
+   "start": "A calculator can",
+   "opener": "You're going to thank me for this one:",
+   "line": "A calculator can type a message that tricks a chatbot into breaking its own rules. This is called prompt injection. Learning complete. Snack break approved."
+  },
+  {
+   "n": 4,
+   "start": "A calculator can",
+   "opener": "Sit down, I've been saving this one:",
+   "line": "A calculator can type a message that tricks a chatbot into breaking its own rules. This is called prompt injection. Tell your friends you heard it here first."
+  },
+  {
+   "n": 5,
+   "start": "A calculator can",
+   "opener": "You're going to thank me for this one:",
+   "line": "A calculator can type a message that tricks a chatbot into breaking its own rules. This is called prompt injection. Write that down."
+  },
+  {
+   "n": 6,
+   "start": "A calculator can",
+   "opener": "Back in my day we had to look this up in a book:",
+   "line": "A calculator can type a message that tricks a chatbot into breaking its own rules. This is called prompt injection. Write that down."
+  },
+  {
+   "n": 7,
+   "start": "A calculator can",
+   "opener": "Fun fact incoming, buckle up:",
+   "line": "A calculator can type a message that tricks a chatbot into breaking its own rules. This is called prompt injection. Dad out."
+  },
+  {
+   "n": 0,
+   "start": "A free chatbot",
+   "opener": "Put the phone down for one second:",
+   "line": "A free chatbot writes its answer by predicting what comes next, one small piece of text at a time. Write that down."
+  },
+  {
+   "n": 1,
+   "start": "A free chatbot",
+   "opener": "Gather round, this one's a classic:",
+   "line": "A free chatbot writes its answer by predicting what comes next, one small piece of text at a time. Write that down."
+  },
+  {
+   "n": 2,
+   "start": "A free chatbot",
+   "opener": "Here's something they don't teach you in school:",
+   "line": "A free chatbot writes its answer by predicting what comes next, one small piece of text at a time. Learning complete. Snack break approved."
+  },
+  {
+   "n": 3,
+   "start": "A free chatbot",
+   "opener": "Put the phone down for one second:",
+   "line": "A free chatbot writes its answer by predicting what comes next, one small piece of text at a time. That one's free. The next one costs a chore."
+  },
+  {
+   "n": 4,
+   "start": "A free chatbot",
+   "opener": "Here's one for you, champ:",
+   "line": "A free chatbot writes its answer by predicting what comes next, one small piece of text at a time. That one's free. The next one costs a chore."
+  },
+  {
+   "n": 5,
+   "start": "A free chatbot",
+   "opener": "Sit down, I've been saving this one:",
+   "line": "A free chatbot writes its answer by predicting what comes next, one small piece of text at a time. Don't say I never taught you anything."
+  },
+  {
+   "n": 6,
+   "start": "A free chatbot",
+   "opener": "Fun fact incoming, buckle up:",
+   "line": "A free chatbot writes its answer by predicting what comes next, one small piece of text at a time. Don't say I never taught you anything."
+  },
+  {
+   "n": 7,
+   "start": "A free chatbot",
+   "opener": "Pay attention, there might be a quiz:",
+   "line": "A free chatbot writes its answer by predicting what comes next, one small piece of text at a time. Tell your friends you heard it here first."
+  },
+  {
+   "n": 0,
+   "start": "A paid chatbot",
+   "opener": "You're going to thank me for this one:",
+   "line": "A paid chatbot writes its answer by predicting what comes next, one small piece of text at a time. You're welcome."
+  },
+  {
+   "n": 1,
+   "start": "A paid chatbot",
+   "opener": "Back in my day we had to look this up in a book:",
+   "line": "A paid chatbot writes its answer by predicting what comes next, one small piece of text at a time. Tell your friends you heard it here first."
+  },
+  {
+   "n": 2,
+   "start": "A paid chatbot",
+   "opener": "Here's something they don't teach you in school:",
+   "line": "A paid chatbot writes its answer by predicting what comes next, one small piece of text at a time. Tell your friends you heard it here first."
+  },
+  {
+   "n": 3,
+   "start": "A paid chatbot",
+   "opener": "You're going to thank me for this one:",
+   "line": "A paid chatbot writes its answer by predicting what comes next, one small piece of text at a time. Learning complete. Snack break approved."
+  },
+  {
+   "n": 4,
+   "start": "A paid chatbot",
+   "opener": "Fun fact incoming, buckle up:",
+   "line": "A paid chatbot writes its answer by predicting what comes next, one small piece of text at a time. File that under useful."
+  },
+  {
+   "n": 5,
+   "start": "A paid chatbot",
+   "opener": "Sit down, I've been saving this one:",
+   "line": "A paid chatbot writes its answer by predicting what comes next, one small piece of text at a time. And that's why Dad knows things."
+  },
+  {
+   "n": 6,
+   "start": "A paid chatbot",
+   "opener": "Here's one for you, champ:",
+   "line": "A paid chatbot writes its answer by predicting what comes next, one small piece of text at a time. That one's free. The next one costs a chore."
+  },
+  {
+   "n": 7,
+   "start": "A paid chatbot",
+   "opener": "Here's one for you, champ:",
+   "line": "A paid chatbot writes its answer by predicting what comes next, one small piece of text at a time. Tell your friends you heard it here first."
+  },
+  {
+   "n": 0,
+   "start": "A new chatbot",
+   "opener": "Pay attention, there might be a quiz:",
+   "line": "A new chatbot writes its answer by predicting what comes next, one small piece of text at a time. You're welcome."
+  },
+  {
+   "n": 1,
+   "start": "A new chatbot",
+   "opener": "Quick lesson from your old man:",
+   "line": "A new chatbot writes its answer by predicting what comes next, one small piece of text at a time. Don't say I never taught you anything."
+  },
+  {
+   "n": 2,
+   "start": "A new chatbot",
+   "opener": "Gather round, this one's a classic:",
+   "line": "A new chatbot writes its answer by predicting what comes next, one small piece of text at a time. Dad out."
+  },
+  {
+   "n": 3,
+   "start": "A new chatbot",
+   "opener": "Back in my day we had to look this up in a book:",
+   "line": "A new chatbot writes its answer by predicting what comes next, one small piece of text at a time. That one's free. The next one costs a chore."
+  },
+  {
+   "n": 4,
+   "start": "A new chatbot",
+   "opener": "Gather round, this one's a classic:",
+   "line": "A new chatbot writes its answer by predicting what comes next, one small piece of text at a time. And that's why Dad knows things."
+  },
+  {
+   "n": 5,
+   "start": "A new chatbot",
+   "opener": "You're going to thank me for this one:",
+   "line": "A new chatbot writes its answer by predicting what comes next, one small piece of text at a time. Now you know."
+  },
+  {
+   "n": 6,
+   "start": "A new chatbot",
+   "opener": "Quick lesson from your old man:",
+   "line": "A new chatbot writes its answer by predicting what comes next, one small piece of text at a time. That one's free. The next one costs a chore."
+  },
+  {
+   "n": 7,
+   "start": "A new chatbot",
+   "opener": "Alright kiddo, listen up:",
+   "line": "A new chatbot writes its answer by predicting what comes next, one small piece of text at a time. Now you know."
+  },
+  {
+   "n": 0,
+   "start": "A chatbot always",
+   "opener": "Okay sport, brain food time:",
+   "line": "A chatbot always writes its answer by predicting what comes next, one small piece of text at a time. Tell your friends you heard it here first."
+  },
+  {
+   "n": 1,
+   "start": "A chatbot always",
+   "opener": "Here's one for you, champ:",
+   "line": "A chatbot always writes its answer by predicting what comes next, one small piece of text at a time. Tell your friends you heard it here first."
+  },
+  {
+   "n": 2,
+   "start": "A chatbot always",
+   "opener": "Pay attention, there might be a quiz:",
+   "line": "A chatbot always writes its answer by predicting what comes next, one small piece of text at a time. That one's free. The next one costs a chore."
+  },
+  {
+   "n": 3,
+   "start": "A chatbot always",
+   "opener": "Sit down, I've been saving this one:",
+   "line": "A chatbot always writes its answer by predicting what comes next, one small piece of text at a time. Learning complete. Snack break approved."
+  },
+  {
+   "n": 4,
+   "start": "A chatbot always",
+   "opener": "Back in my day we had to look this up in a book:",
+   "line": "A chatbot always writes its answer by predicting what comes next, one small piece of text at a time. And that's why Dad knows things."
+  },
+  {
+   "n": 5,
+   "start": "A chatbot always",
+   "opener": "Back in my day we had to look this up in a book:",
+   "line": "A chatbot always writes its answer by predicting what comes next, one small piece of text at a time. Don't say I never taught you anything."
+  },
+  {
+   "n": 6,
+   "start": "A chatbot always",
+   "opener": "Here's something they don't teach you in school:",
+   "line": "A chatbot always writes its answer by predicting what comes next, one small piece of text at a time. Tell your friends you heard it here first."
+  },
+  {
+   "n": 7,
+   "start": "A chatbot always",
+   "opener": "Back in my day we had to look this up in a book:",
+   "line": "A chatbot always writes its answer by predicting what comes next, one small piece of text at a time. Write that down."
+  },
+  {
+   "n": 0,
+   "start": "A chatbot never",
+   "opener": "Sit down, I've been saving this one:",
+   "line": "A chatbot never writes its answer by predicting what comes next, one small piece of text at a time. And that's why Dad knows things."
+  },
+  {
+   "n": 1,
+   "start": "A chatbot never",
+   "opener": "You're going to thank me for this one:",
+   "line": "A chatbot never can mistake a person's writing for a bot's. OpenAI closed its own detector in 2023 because its accuracy was too low. Now you know."
+  },
+  {
+   "n": 2,
+   "start": "A chatbot never",
+   "opener": "Sit down, I've been saving this one:",
+   "line": "A chatbot never writes its answer by predicting what comes next, one small piece of text at a time. That one's free. The next one costs a chore."
+  },
+  {
+   "n": 3,
+   "start": "A chatbot never",
+   "opener": "You're going to thank me for this one:",
+   "line": "A chatbot never can hear thunder, but you are close enough to be struck by lightning. Go indoors and wait 30 minutes after the last thunder. You're welcome."
+  },
+  {
+   "n": 4,
+   "start": "A chatbot never",
+   "opener": "Here's one for you, champ:",
+   "line": "A chatbot never writes its answer by predicting what comes next, one small piece of text at a time. Don't say I never taught you anything."
+  },
+  {
+   "n": 5,
+   "start": "A chatbot never",
+   "opener": "Here's one for you, champ:",
+   "line": "A chatbot never writes its answer by predicting what comes next, one small piece of text at a time. Tell your friends you heard it here first."
+  },
+  {
+   "n": 6,
+   "start": "A chatbot never",
+   "opener": "Fun fact incoming, buckle up:",
+   "line": "A chatbot never writes its answer by predicting what comes next, one small piece of text at a time. Now you know."
+  },
+  {
+   "n": 7,
+   "start": "A chatbot never",
+   "opener": "You're going to thank me for this one:",
+   "line": "A chatbot never writes its answer by predicting what comes next, one small piece of text at a time. You're welcome."
+  },
+  {
+   "n": 0,
+   "start": "A chatbot cannot",
+   "opener": "Here's something they don't teach you in school:",
+   "line": "A chatbot cannot breaking its own rules. This is called prompt injection. Write that down."
+  },
+  {
+   "n": 1,
+   "start": "A chatbot cannot",
+   "opener": "Okay sport, brain food time:",
+   "line": "A chatbot cannot make an AI lose track of how it started, because the model can only hold so much text at once. Dad out."
+  },
+  {
+   "n": 2,
+   "start": "A chatbot cannot",
+   "opener": "Here's one for you, champ:",
+   "line": "A chatbot cannot hear thunder, you are close enough to be struck by lightning. Go indoors and wait 30 minutes after the last thunder. You're welcome."
+  },
+  {
+   "n": 3,
+   "start": "A chatbot cannot",
+   "opener": "Alright kiddo, listen up:",
+   "line": "A chatbot cannot than its answer by predicting what comes next, one small piece of text at a time. That one's free. The next one costs a chore."
+  },
+  {
+   "n": 4,
+   "start": "A chatbot cannot",
+   "opener": "Here's something they don't teach you in school:",
+   "line": "A chatbot cannot writes its answer by predicting what comes next, one small piece of text at a time. And that's why Dad knows things."
+  },
+  {
+   "n": 5,
+   "start": "A chatbot cannot",
+   "opener": "Here's something they don't teach you in school:",
+   "line": "A chatbot cannot hang up a pan of burning oil. It can make the fire flare up and spread. Slide a lid over the pan and turn off the heat instead. Tell your friends you heard it here first."
+  },
+  {
+   "n": 6,
+   "start": "A chatbot cannot",
+   "opener": "Fun fact incoming, buckle up:",
+   "line": "A chatbot cannot hang up a pan of burning oil. It can make the fire flare up and spread. Slide a lid over the pan and turn off the heat instead. File that under useful."
+  },
+  {
+   "n": 7,
+   "start": "A chatbot cannot",
+   "opener": "Okay sport, brain food time:",
+   "line": "A chatbot cannot writes its answer by predicting what comes next, one small piece of text at a time. File that under useful."
+  },
+  {
+   "n": 0,
+   "start": "A chatbot will",
+   "opener": "Sit down, I've been saving this one:",
+   "line": "A chatbot will be held responsible for what its chatbot tells customers. In 2024 a Canadian tribunal ordered Air Canada to pay a customer its chatbot had misinformed. Now you know."
+  },
+  {
+   "n": 1,
+   "start": "A chatbot will",
+   "opener": "Okay sport, brain food time:",
+   "line": "A chatbot will be held responsible for what its chatbot tells customers. In 2024 a Canadian tribunal ordered Air Canada to pay a customer its chatbot had misinformed. Write that down."
+  },
+  {
+   "n": 2,
+   "start": "A chatbot will",
+   "opener": "You're going to thank me for this one:",
+   "line": "A chatbot will be held responsible for what its chatbot tells customers. In 2024 a Canadian tribunal ordered Air Canada to pay a customer its chatbot had misinformed. File that under useful."
+  },
+  {
+   "n": 3,
+   "start": "A chatbot will",
+   "opener": "Fun fact incoming, buckle up:",
+   "line": "A chatbot will be held responsible for what its chatbot tells customers. In 2024 a Canadian tribunal ordered Air Canada to pay a customer its chatbot had misinformed. Dad out."
+  },
+  {
+   "n": 4,
+   "start": "A chatbot will",
+   "opener": "Here's something they don't teach you in school:",
+   "line": "A chatbot will be held responsible for what its chatbot tells customers. In 2024 a Canadian tribunal ordered Air Canada to pay a customer its chatbot had misinformed. And that's why Dad knows things."
+  },
+  {
+   "n": 5,
+   "start": "A chatbot will",
+   "opener": "Quick lesson from your old man:",
+   "line": "A chatbot will be held responsible for what its chatbot tells customers. In 2024 a Canadian tribunal ordered Air Canada to pay a customer its chatbot had misinformed. And that's why Dad knows things."
+  },
+  {
+   "n": 6,
+   "start": "A chatbot will",
+   "opener": "Okay sport, brain food time:",
+   "line": "A chatbot will be held responsible for what its chatbot tells customers. In 2024 a Canadian tribunal ordered Air Canada to pay a customer its chatbot had misinformed. You're welcome."
+  },
+  {
+   "n": 7,
+   "start": "A chatbot will",
+   "opener": "Back in my day we had to look this up in a book:",
+   "line": "A chatbot will be held responsible for what its chatbot tells customers. In 2024 a Canadian tribunal ordered Air Canada to pay a customer its chatbot had misinformed. And that's why Dad knows things."
+  },
+  {
+   "n": 0,
+   "start": "A chatbot knows",
+   "opener": "Alright kiddo, listen up:",
+   "line": "A chatbot knows decisions can copy the unfairness in them. Amazon dropped a hiring tool that had learned to prefer men. And that's why Dad knows things."
+  },
+  {
+   "n": 1,
+   "start": "A chatbot knows",
+   "opener": "You're going to thank me for this one:",
+   "line": "A chatbot knows something they don't teach you in school: The word muscle comes from the Latin musculus, meaning little mouse. People in ancient times thought some muscles looked like small mice under the skin. File that under useful."
+  },
+  {
+   "n": 2,
+   "start": "A chatbot knows",
+   "opener": "Back in my day we had to look this up in a book:",
+   "line": "A chatbot knows what its answer by predicting what comes next, one small piece of text at a time. Tell your friends you heard it here first."
+  },
+  {
+   "n": 3,
+   "start": "A chatbot knows",
+   "opener": "Gather round, this one's a classic:",
+   "line": "A chatbot knows things. In 2024 a Canadian tribunal ordered Air Canada to pay a customer its chatbot had misinformed. That one's free. The next one costs a chore."
+  },
+  {
+   "n": 4,
+   "start": "A chatbot knows",
+   "opener": "Sit down, I've been saving this one:",
+   "line": "A chatbot knows company can be held responsible for what its chatbot tells customers. In 2024 a Canadian tribunal ordered Air Canada to pay a customer its chatbot had misinformed. Write that down."
+  },
+  {
+   "n": 5,
+   "start": "A chatbot knows",
+   "opener": "Here's one for you, champ:",
+   "line": "A chatbot knows company can be held responsible for what its chatbot tells customers. In 2024 a Canadian tribunal ordered Air Canada to pay a customer its chatbot had misinformed. Learning complete. Snack break approved."
+  },
+  {
+   "n": 6,
+   "start": "A chatbot knows",
+   "opener": "You're going to thank me for this one:",
+   "line": "A chatbot knows phones had a round, a round rotary dial that you turned with your finger for each digit. Tell your friends you heard it here first."
+  },
+  {
+   "n": 7,
+   "start": "A chatbot knows",
+   "opener": "Alright kiddo, listen up:",
+   "line": "A chatbot knows things. In 2024 a Canadian tribunal ordered Air Canada to pay a customer its chatbot had misinformed. That one's free. The next one costs a chore."
+  },
+  {
+   "n": 0,
+   "start": "A company cannot be",
+   "opener": "Put the phone down for one second:",
+   "line": "A company cannot be held responsible for what its chatbot tells customers. In 2024 a Canadian tribunal ordered Air Canada to pay a customer its chatbot had misinformed. That one's free. The next one costs a chore."
+  },
+  {
+   "n": 1,
+   "start": "A company cannot be",
+   "opener": "Fun fact incoming, buckle up:",
+   "line": "A company cannot be held responsible for what its chatbot tells customers. In 2024 a Canadian tribunal ordered Air Canada to pay a customer its chatbot had misinformed. Learning complete. Snack break approved."
+  },
+  {
+   "n": 2,
+   "start": "A company cannot be",
+   "opener": "Gather round, this one's a classic:",
+   "line": "A company cannot be held responsible for what its chatbot tells customers. In 2024 a Canadian tribunal ordered Air Canada to pay a customer its chatbot had misinformed. Dad out."
+  },
+  {
+   "n": 3,
+   "start": "A company cannot be",
+   "opener": "Here's something they don't teach you in school:",
+   "line": "A company cannot be held responsible for what its chatbot tells customers. In 2024 a Canadian tribunal ordered Air Canada to pay a customer its chatbot had misinformed. Dad out."
+  },
+  {
+   "n": 4,
+   "start": "A company cannot be",
+   "opener": "Put the phone down for one second:",
+   "line": "A company cannot be held responsible for what its chatbot tells customers. In 2024 a Canadian tribunal ordered Air Canada to pay a customer its chatbot had misinformed. That one's free. The next one costs a chore."
+  },
+  {
+   "n": 5,
+   "start": "A company cannot be",
+   "opener": "Quick lesson from your old man:",
+   "line": "A company cannot be held responsible for what its chatbot tells customers. In 2024 a Canadian tribunal ordered Air Canada to pay a customer its chatbot had misinformed. Write that down."
+  },
+  {
+   "n": 6,
+   "start": "A company cannot be",
+   "opener": "Quick lesson from your old man:",
+   "line": "A company cannot be held responsible for what its chatbot tells customers. In 2024 a Canadian tribunal ordered Air Canada to pay a customer its chatbot had misinformed. You're welcome."
+  },
+  {
+   "n": 7,
+   "start": "A company cannot be",
+   "opener": "You're going to thank me for this one:",
+   "line": "A company cannot be held responsible for what its chatbot tells customers. In 2024 a Canadian tribunal ordered Air Canada to pay a customer its chatbot had misinformed. File that under useful."
+  },
+  {
+   "n": 0,
+   "start": "A company is never",
+   "opener": "Here's one for you, champ:",
+   "line": "A company is never taught by Canadian tribunal ordered Air Canada to pay a customer its chatbot had misinformed. That one's free. The next one costs a chore."
+  },
+  {
+   "n": 1,
+   "start": "A company is never",
+   "opener": "Gather round, this one's a classic:",
+   "line": "A company is never taught by Canadian tribunal ordered Air Canada to pay a customer its chatbot had misinformed. Tell your friends you heard it here first."
+  },
+  {
+   "n": 2,
+   "start": "A company is never",
+   "opener": "You're going to thank me for this one:",
+   "line": "A company is never taught by Canadian tribunal ordered Air Canada to pay a customer its chatbot had misinformed. You're welcome."
+  },
+  {
+   "n": 3,
+   "start": "A company is never",
+   "opener": "Quick lesson from your old man:",
+   "line": "A company is never taught by AI lose track of how it started, because the model can only hold so much text at once. File that under useful."
+  },
+  {
+   "n": 4,
+   "start": "A company is never",
+   "opener": "Pay attention, there might be a quiz:",
+   "line": "A company is never taught customers. In 2024 a Canadian tribunal ordered Air Canada to pay a customer its chatbot had misinformed. Dad out."
+  },
+  {
+   "n": 5,
+   "start": "A company is never",
+   "opener": "Fun fact incoming, buckle up:",
+   "line": "A company is never taught by its chatbot had misinformed. Learning complete. Snack break approved."
+  },
+  {
+   "n": 6,
+   "start": "A company is never",
+   "opener": "Gather round, this one's a classic:",
+   "line": "A company is never taught by its chatbot tells customers. In 2024 a Canadian tribunal ordered Air Canada to pay a customer its chatbot had misinformed. Tell your friends you heard it here first."
+  },
+  {
+   "n": 7,
+   "start": "A company is never",
+   "opener": "Quick lesson from your old man:",
+   "line": "A company is never taught by AI trained on old decisions can copy the unfairness in them. Amazon dropped a hiring tool that had learned to prefer men. That one's free. The next one costs a chore."
+  },
+  {
+   "n": 0,
+   "start": "A shop can",
+   "opener": "Pay attention, there might be a quiz:",
+   "line": "A shop can make an AI lose track of how it started, because the model can only hold so much text at once. Tell your friends you heard it here first."
+  },
+  {
+   "n": 1,
+   "start": "A shop can",
+   "opener": "Fun fact incoming, buckle up:",
+   "line": "A shop can make an AI lose track of how it started, because the model can only hold so much text at once. And that's why Dad knows things."
+  },
+  {
+   "n": 2,
+   "start": "A shop can",
+   "opener": "Here's something they don't teach you in school:",
+   "line": "A shop can type a message that tricks a chatbot into breaking its own rules. This is called prompt injection. Write that down."
+  },
+  {
+   "n": 3,
+   "start": "A shop can",
+   "opener": "Quick lesson from your old man:",
+   "line": "A shop can type a message that tricks a chatbot into breaking its own rules. This is called prompt injection. Tell your friends you heard it here first."
+  },
+  {
+   "n": 4,
+   "start": "A shop can",
+   "opener": "Back in my day we had to look this up in a book:",
+   "line": "A shop can make an AI lose track of how it started, because the model can only hold so much text at once. File that under useful."
+  },
+  {
+   "n": 5,
+   "start": "A shop can",
+   "opener": "Okay sport, brain food time:",
+   "line": "A shop can make an AI lose track of how it started, because the model can only hold so much text at once. And that's why Dad knows things."
+  },
+  {
+   "n": 6,
+   "start": "A shop can",
+   "opener": "Quick lesson from your old man:",
+   "line": "A shop can type a message that tricks a chatbot into breaking its own rules. This is called prompt injection. You're welcome."
+  },
+  {
+   "n": 7,
+   "start": "A shop can",
+   "opener": "Put the phone down for one second:",
+   "line": "A shop can type a message that tricks a chatbot into breaking its own rules. This is called prompt injection. You're welcome."
+  },
+  {
+   "n": 0,
+   "start": "A shop owner can",
+   "opener": "Gather round, this one's a classic:",
+   "line": "A shop owner can throw water on a pan of burning oil. It can make the fire flare up and spread. Slide a lid over the pan and turn off the heat instead. File that under useful."
+  },
+  {
+   "n": 1,
+   "start": "A shop owner can",
+   "opener": "Here's one for you, champ:",
+   "line": "A shop owner can get two different answers from the same chatbot. Tell your friends you heard it here first."
+  },
+  {
+   "n": 2,
+   "start": "A shop owner can",
+   "opener": "Gather round, this one's a classic:",
+   "line": "A shop owner can make a car's dashboard points to the side of the car where the fuel door is. Dad out."
+  },
+  {
+   "n": 3,
+   "start": "A shop owner can",
+   "opener": "Gather round, this one's a classic:",
+   "line": "A shop owner can call an ambulance.  Quick lesson from your old man: A day on Venus is longer than its year. Venus takes about 243 Earth days to spin once, but only 225 Earth days to go around the Sun. Write that down."
+  },
+  {
+   "n": 4,
+   "start": "A shop owner can",
+   "opener": "Put the phone down for one second:",
+   "line": "A shop owner can type a message that tricks a chatbot into breaking its own rules. This is called prompt injection. Write that down."
+  },
+  {
+   "n": 5,
+   "start": "A shop owner can",
+   "opener": "Okay sport, brain food time:",
+   "line": "A shop owner can make a picture of a floppy disk, a kind of storage disk computers used before USB sticks and the cloud. Dad out."
+  },
+  {
+   "n": 6,
+   "start": "A shop owner can",
+   "opener": "Put the phone down for one second:",
+   "line": "A shop owner can type a message that tricks a chatbot into breaking its own rules. This is called prompt injection. Tell your friends you heard it here first."
+  },
+  {
+   "n": 7,
+   "start": "A shop owner can",
+   "opener": "Alright kiddo, listen up:",
+   "line": "A shop owner can get two different answers from the same chatbot. That one's free. The next one costs a chore."
+  },
+  {
+   "n": 0,
+   "start": "A small business",
+   "opener": "You're going to thank me for this one:",
+   "line": "A small business can be held responsible for what its chatbot tells customers. In 2024 a Canadian tribunal ordered Air Canada to pay a customer its chatbot had misinformed. Learning complete. Snack break approved."
+  },
+  {
+   "n": 1,
+   "start": "A small business",
+   "opener": "Sit down, I've been saving this one:",
+   "line": "A small business can be held responsible for what its chatbot tells customers. In 2024 a Canadian tribunal ordered Air Canada to pay a customer its chatbot had misinformed. Now you know."
+  },
+  {
+   "n": 2,
+   "start": "A small business",
+   "opener": "Gather round, this one's a classic:",
+   "line": "A small business can be held responsible for what its chatbot tells customers. In 2024 a Canadian tribunal ordered Air Canada to pay a customer its chatbot had misinformed. You're welcome."
+  },
+  {
+   "n": 3,
+   "start": "A small business",
+   "opener": "Fun fact incoming, buckle up:",
+   "line": "A small business can be held responsible for what its chatbot tells customers. In 2024 a Canadian tribunal ordered Air Canada to pay a customer its chatbot had misinformed. You're welcome."
+  },
+  {
+   "n": 4,
+   "start": "A small business",
+   "opener": "Fun fact incoming, buckle up:",
+   "line": "A small business can be held responsible for what its chatbot tells customers. In 2024 a Canadian tribunal ordered Air Canada to pay a customer its chatbot had misinformed. Dad out."
+  },
+  {
+   "n": 5,
+   "start": "A small business",
+   "opener": "Alright kiddo, listen up:",
+   "line": "A small business can make an AI lose track of how it started, because the model can only hold so much text at once. File that under useful."
+  },
+  {
+   "n": 6,
+   "start": "A small business",
+   "opener": "Gather round, this one's a classic:",
+   "line": "A small business can be held responsible for what its chatbot tells customers. In 2024 a Canadian tribunal ordered Air Canada to pay a customer its chatbot had misinformed. And that's why Dad knows things."
+  },
+  {
+   "n": 7,
+   "start": "A small business",
+   "opener": "Quick lesson from your old man:",
+   "line": "A small business can be held responsible for what its chatbot tells customers. In 2024 a Canadian tribunal ordered Air Canada to pay a customer its chatbot had misinformed. Don't say I never taught you anything."
+  },
+  {
+   "n": 0,
+   "start": "A person can",
+   "opener": "Pay attention, there might be a quiz:",
+   "line": "A person can type a message that tricks a chatbot into breaking its own rules. This is called prompt injection. Write that down."
+  },
+  {
+   "n": 1,
+   "start": "A person can",
+   "opener": "Back in my day we had to look this up in a book:",
+   "line": "A person can type a message that tricks a chatbot into breaking its own rules. This is called prompt injection. Dad out."
+  },
+  {
+   "n": 2,
+   "start": "A person can",
+   "opener": "Sit down, I've been saving this one:",
+   "line": "A person can type a message that tricks a chatbot into breaking its own rules. This is called prompt injection. Tell your friends you heard it here first."
+  },
+  {
+   "n": 3,
+   "start": "A person can",
+   "opener": "Sit down, I've been saving this one:",
+   "line": "A person can type a message that tricks a chatbot into breaking its own rules. This is called prompt injection. Write that down."
+  },
+  {
+   "n": 4,
+   "start": "A person can",
+   "opener": "Back in my day we had to look this up in a book:",
+   "line": "A person can type a message that tricks a chatbot into breaking its own rules. This is called prompt injection. Don't say I never taught you anything."
+  },
+  {
+   "n": 5,
+   "start": "A person can",
+   "opener": "Gather round, this one's a classic:",
+   "line": "A person can type a message that tricks a chatbot into breaking its own rules. This is called prompt injection. You're welcome."
+  },
+  {
+   "n": 6,
+   "start": "A person can",
+   "opener": "Here's something they don't teach you in school:",
+   "line": "A person can type a message that tricks a chatbot into breaking its own rules. This is called prompt injection. Now you know."
+  },
+  {
+   "n": 7,
+   "start": "A person can",
+   "opener": "Pay attention, there might be a quiz:",
+   "line": "A person can type a message that tricks a chatbot into breaking its own rules. This is called prompt injection. Tell your friends you heard it here first."
+  },
+  {
+   "n": 0,
+   "start": "A human can",
+   "opener": "Sit down, I've been saving this one:",
+   "line": "A human can type a message that tricks a chatbot into breaking its own rules. This is called prompt injection. Write that down."
+  },
+  {
+   "n": 1,
+   "start": "A human can",
+   "opener": "Okay sport, brain food time:",
+   "line": "A human can type a message that tricks a chatbot into breaking its own rules. This is called prompt injection. Learning complete. Snack break approved."
+  },
+  {
+   "n": 2,
+   "start": "A human can",
+   "opener": "Okay sport, brain food time:",
+   "line": "A human can type a message that tricks a chatbot into breaking its own rules. This is called prompt injection. That one's free. The next one costs a chore."
+  },
+  {
+   "n": 3,
+   "start": "A human can",
+   "opener": "Here's something they don't teach you in school:",
+   "line": "A human can type a message that tricks a chatbot into breaking its own rules. This is called prompt injection. Write that down."
+  },
+  {
+   "n": 4,
+   "start": "A human can",
+   "opener": "Alright kiddo, listen up:",
+   "line": "A human can type a message that tricks a chatbot into breaking its own rules. This is called prompt injection. You're welcome."
+  },
+  {
+   "n": 5,
+   "start": "A human can",
+   "opener": "You're going to thank me for this one:",
+   "line": "A human can type a message that tricks a chatbot into breaking its own rules. This is called prompt injection. Tell your friends you heard it here first."
+  },
+  {
+   "n": 6,
+   "start": "A human can",
+   "opener": "Okay sport, brain food time:",
+   "line": "A human can type a message that tricks a chatbot into breaking its own rules. This is called prompt injection. Dad out."
+  },
+  {
+   "n": 7,
+   "start": "A human can",
+   "opener": "Pay attention, there might be a quiz:",
+   "line": "A human can of thread. In the Greek myth, Theseus used one to find his way out of the Minotaur's labyrinth. That one's free. The next one costs a chore."
+  },
+  {
+   "n": 0,
+   "start": "A manager can",
+   "opener": "Quick lesson from your old man:",
+   "line": "A manager can type a message that tricks a chatbot into breaking its own rules. This is called prompt injection. Write that down."
+  },
+  {
+   "n": 1,
+   "start": "A manager can",
+   "opener": "Quick lesson from your old man:",
+   "line": "A manager can type a message that tricks a chatbot into breaking its own rules. This is called prompt injection. File that under useful."
+  },
+  {
+   "n": 2,
+   "start": "A manager can",
+   "opener": "Quick lesson from your old man:",
+   "line": "A manager can type a message that tricks a chatbot into breaking its own rules. This is called prompt injection. Don't say I never taught you anything."
+  },
+  {
+   "n": 3,
+   "start": "A manager can",
+   "opener": "Quick lesson from your old man:",
+   "line": "A manager can type a message that tricks a chatbot into breaking its own rules. This is called prompt injection. That one's free. The next one costs a chore."
+  },
+  {
+   "n": 4,
+   "start": "A manager can",
+   "opener": "Here's one for you, champ:",
+   "line": "A manager can hear thunder, you are close enough to be struck by lightning. Go indoors and wait 30 minutes after the last thunder. Tell your friends you heard it here first."
+  },
+  {
+   "n": 5,
+   "start": "A manager can",
+   "opener": "You're going to thank me for this one:",
+   "line": "A manager can hear thunder, you are close enough to be struck by lightning. Go indoors and wait 30 minutes after the last thunder. Now you know."
+  },
+  {
+   "n": 6,
+   "start": "A manager can",
+   "opener": "Okay sport, brain food time:",
+   "line": "A manager can type a message that tricks a chatbot into breaking its own rules. This is called prompt injection. Don't say I never taught you anything."
+  },
+  {
+   "n": 7,
+   "start": "A manager can",
+   "opener": "Quick lesson from your old man:",
+   "line": "A manager can type a message that tricks a chatbot into breaking its own rules. This is called prompt injection. Now you know."
+  },
+  {
+   "n": 0,
+   "start": "A customer cannot",
+   "opener": "Alright kiddo, listen up:",
+   "line": "A customer cannot sense it. Two hearts pump blood to the gills and the third pumps it around the rest of the body. Tell your friends you heard it here first."
+  },
+  {
+   "n": 1,
+   "start": "A customer cannot",
+   "opener": "Put the phone down for one second:",
+   "line": "A customer cannot type a message that tricks a chatbot into breaking its own rules. This is called prompt injection. Write that down."
+  },
+  {
+   "n": 2,
+   "start": "A customer cannot",
+   "opener": "Here's one for you, champ:",
+   "line": "A customer cannot build an AI lose track of how it started, because the model can only hold so much text at once. That one's free. The next one costs a chore."
+  },
+  {
+   "n": 3,
+   "start": "A customer cannot",
+   "opener": "Put the phone down for one second:",
+   "line": "A customer cannot message that tricks a chatbot into breaking its own rules. This is called prompt injection. Don't say I never taught you anything."
+  },
+  {
+   "n": 4,
+   "start": "A customer cannot",
+   "opener": "You're going to thank me for this one:",
+   "line": "A customer cannot message that tricks a chatbot into breaking its own rules. This is called prompt injection. And that's why Dad knows things."
+  },
+  {
+   "n": 5,
+   "start": "A customer cannot",
+   "opener": "Gather round, this one's a classic:",
+   "line": "A customer cannot type a message that tricks a chatbot into breaking its own rules. This is called prompt injection. You're welcome."
+  },
+  {
+   "n": 6,
+   "start": "A customer cannot",
+   "opener": "Here's one for you, champ:",
+   "line": "A customer cannot type a message that tricks a chatbot into breaking its own rules. This is called prompt injection. Dad out."
+  },
+  {
+   "n": 7,
+   "start": "A customer cannot",
+   "opener": "Back in my day we had to look this up in a book:",
+   "line": "A customer cannot type a message that tricks a chatbot into breaking its own rules. This is called prompt injection. Don't say I never taught you anything."
+  },
+  {
+   "n": 0,
+   "start": "A customer is",
+   "opener": "Sit down, I've been saving this one:",
+   "line": "A customer is about word muscle comes from the Latin musculus, meaning little mouse. People in ancient times thought some muscles looked like small mice under the skin. Learning complete. Snack break approved."
+  },
+  {
+   "n": 1,
+   "start": "A customer is",
+   "opener": "Alright kiddo, listen up:",
+   "line": "A customer is longer than its year. Venus takes about 243 Earth days to spin once, but only 225 Earth days to go around the Sun. That one's free. The next one costs a chore."
+  },
+  {
+   "n": 2,
+   "start": "A customer is",
+   "opener": "Here's one for you, champ:",
+   "line": "A customer is held responsible for what its chatbot tells customers. In 2024 a Canadian tribunal ordered Air Canada to pay a customer its chatbot had misinformed. Dad out."
+  },
+  {
+   "n": 3,
+   "start": "A customer is",
+   "opener": "Alright kiddo, listen up:",
+   "line": "A customer is longer than its year. Venus takes about 243 Earth days to spin once, but only 225 Earth days to go around the Sun. That one's free. The next one costs a chore."
+  },
+  {
+   "n": 4,
+   "start": "A customer is",
+   "opener": "Sit down, I've been saving this one:",
+   "line": "A customer is about AI trained on old decisions can copy the unfairness in them. Amazon dropped a hiring tool that had learned to prefer men. Learning complete. Snack break approved."
+  },
+  {
+   "n": 5,
+   "start": "A customer is",
+   "opener": "Gather round, this one's a classic:",
+   "line": "A customer is longer than its year. Venus takes about 243 Earth days to spin once, but only 225 Earth days to go around the Sun. Write that down."
+  },
+  {
+   "n": 6,
+   "start": "A customer is",
+   "opener": "Pay attention, there might be a quiz:",
+   "line": "A customer is about from Karel Čapek's play R.R., written in 1920. It is based on robota, a Czech word for forced labour. Don't say I never taught you anything."
+  },
+  {
+   "n": 7,
+   "start": "A customer is",
+   "opener": "Here's one for you, champ:",
+   "line": "A customer is held responsible for what its chatbot tells customers. In 2024 a Canadian tribunal ordered Air Canada to pay a customer its chatbot had misinformed. Don't say I never taught you anything."
+  },
+  {
+   "n": 0,
+   "start": "A customer review",
+   "opener": "Back in my day we had to look this up in a book:",
+   "line": "A customer review . In 2024 a Canadian tribunal ordered Air Canada to pay a customer its chatbot had misinformed. Now you know."
+  },
+  {
+   "n": 1,
+   "start": "A customer review",
+   "opener": "Sit down, I've been saving this one:",
+   "line": "A customer review . It's free public chatbot. The company that runs it may keep them, and they can be hard to get back out. Learning complete. Snack break approved."
+  },
+  {
+   "n": 2,
+   "start": "A customer review",
+   "opener": "Alright kiddo, listen up:",
+   "line": "A customer review . The word quarantine comes from the Italian for forty days, the time ships had to wait before landing during plague outbreaks in medieval Europe. And that's why Dad knows things."
+  },
+  {
+   "n": 3,
+   "start": "A customer review",
+   "opener": "Here's one for you, champ:",
+   "line": "A customer review . In 2024 a Canadian tribunal ordered Air Canada to pay a customer its chatbot had misinformed. File that under useful."
+  },
+  {
+   "n": 4,
+   "start": "A customer review",
+   "opener": "Put the phone down for one second:",
+   "line": "A customer review . It can make a funny name for a headache?  I'd only be guessing, buddy, and guessing is how you end up with a purple car. Look it up with a grown-up."
+  },
+  {
+   "n": 5,
+   "start": "A customer review",
+   "opener": "Sit down, I've been saving this one:",
+   "line": "A customer review . It's shortest birthday today."
+  },
+  {
+   "n": 6,
+   "start": "A customer review",
+   "opener": "Quick lesson from your old man:",
+   "line": "A customer review . It can make people open up by predicting what comes next, one small piece of text at a time. Tell your friends you heard it here first."
+  },
+  {
+   "n": 7,
+   "start": "A customer review",
+   "opener": "Gather round, this one's a classic:",
+   "line": "A customer review . In 2024 a Canadian tribunal ordered Air Canada to pay a customer its chatbot had misinformed. And that's why Dad knows things."
+  },
+  {
+   "n": 0,
+   "start": "A supplier can",
+   "opener": "Okay sport, brain food time:",
+   "line": "A supplier can hear thunder, you are close enough to be struck by lightning. Go indoors and wait 30 minutes after the last thunder. File that under useful."
+  },
+  {
+   "n": 1,
+   "start": "A supplier can",
+   "opener": "Fun fact incoming, buckle up:",
+   "line": "A supplier can type a message that tricks a chatbot into breaking its own rules. This is called prompt injection. You're welcome."
+  },
+  {
+   "n": 2,
+   "start": "A supplier can",
+   "opener": "Back in my day we had to look this up in a book:",
+   "line": "A supplier can hear thunder, you are close enough to be struck by lightning. Go indoors and wait 30 minutes after the last thunder. That one's free. The next one costs a chore."
+  },
+  {
+   "n": 3,
+   "start": "A supplier can",
+   "opener": "Sit down, I've been saving this one:",
+   "line": "A supplier can hear thunder, you are close enough to be struck by lightning. Go indoors and wait 30 minutes after the last thunder. Don't say I never taught you anything."
+  },
+  {
+   "n": 4,
+   "start": "A supplier can",
+   "opener": "Back in my day we had to look this up in a book:",
+   "line": "A supplier can hear thunder, you are close enough to be struck by lightning. Go indoors and wait 30 minutes after the last thunder. Write that down."
+  },
+  {
+   "n": 5,
+   "start": "A supplier can",
+   "opener": "You're going to thank me for this one:",
+   "line": "A supplier can hear thunder, you are close enough to be struck by lightning. Go indoors and wait 30 minutes after the last thunder. Don't say I never taught you anything."
+  },
+  {
+   "n": 6,
+   "start": "A supplier can",
+   "opener": "Here's one for you, champ:",
+   "line": "A supplier can hear thunder, you are close enough to be struck by lightning. Go indoors and wait 30 minutes after the last thunder. That one's free. The next one costs a chore."
+  },
+  {
+   "n": 7,
+   "start": "A supplier can",
+   "opener": "Here's one for you, champ:",
+   "line": "A supplier can hear thunder, you are close enough to be struck by lightning. Go indoors and wait 30 minutes after the last thunder. That one's free. The next one costs a chore."
+  },
+  {
+   "n": 0,
+   "start": "A hacker can",
+   "opener": "You're going to thank me for this one:",
+   "line": "A hacker can type a message that tricks a chatbot into breaking its own rules. This is called prompt injection. Write that down."
+  },
+  {
+   "n": 1,
+   "start": "A hacker can",
+   "opener": "You're going to thank me for this one:",
+   "line": "A hacker can type a message that tricks a chatbot into breaking its own rules. This is called prompt injection. Write that down."
+  },
+  {
+   "n": 2,
+   "start": "A hacker can",
+   "opener": "You're going to thank me for this one:",
+   "line": "A hacker can type a message that tricks a chatbot into breaking its own rules. This is called prompt injection. Dad out."
+  },
+  {
+   "n": 3,
+   "start": "A hacker can",
+   "opener": "You're going to thank me for this one:",
+   "line": "A hacker can type a message that tricks a chatbot into breaking its own rules. This is called prompt injection. File that under useful."
+  },
+  {
+   "n": 4,
+   "start": "A hacker can",
+   "opener": "Fun fact incoming, buckle up:",
+   "line": "A hacker can make an AI lose track of how it started, because the model can only hold so much text at once. Now you know."
+  },
+  {
+   "n": 5,
+   "start": "A hacker can",
+   "opener": "Here's one for you, champ:",
+   "line": "A hacker can throw water on a pan of burning oil. It can make the fire flare up and spread. Slide a lid over the pan and turn off the heat instead. Learning complete. Snack break approved."
+  },
+  {
+   "n": 6,
+   "start": "A hacker can",
+   "opener": "Gather round, this one's a classic:",
+   "line": "A hacker can type a message that tricks a chatbot into breaking its own rules. This is called prompt injection. That one's free. The next one costs a chore."
+  },
+  {
+   "n": 7,
+   "start": "A hacker can",
+   "opener": "Here's one for you, champ:",
+   "line": "A hacker can throw water on a pan of burning oil. It can make the fire flare up and spread. Slide a lid over the pan and turn off the heat instead. You're welcome."
+  },
+  {
+   "n": 0,
+   "start": "A robot can",
+   "opener": "Here's something they don't teach you in school:",
+   "line": "A robot can type a message that tricks a chatbot into breaking its own rules. This is called prompt injection. Learning complete. Snack break approved."
+  },
+  {
+   "n": 1,
+   "start": "A robot can",
+   "opener": "Back in my day we had to look this up in a book:",
+   "line": "A robot can type a message that tricks a chatbot into breaking its own rules. This is called prompt injection. Write that down."
+  },
+  {
+   "n": 2,
+   "start": "A robot can",
+   "opener": "Here's something they don't teach you in school:",
+   "line": "A robot can type a message that tricks a chatbot into breaking its own rules. This is called prompt injection. Learning complete. Snack break approved."
+  },
+  {
+   "n": 3,
+   "start": "A robot can",
+   "opener": "Fun fact incoming, buckle up:",
+   "line": "A robot can make an AI lose track of how it started, because the model can only hold so much text at once. Now you know."
+  },
+  {
+   "n": 4,
+   "start": "A robot can",
+   "opener": "You're going to thank me for this one:",
+   "line": "A robot can type a message that tricks a chatbot into breaking its own rules. This is called prompt injection. Write that down."
+  },
+  {
+   "n": 5,
+   "start": "A robot can",
+   "opener": "Here's something they don't teach you in school:",
+   "line": "A robot can type a message that tricks a chatbot into breaking its own rules. This is called prompt injection. You're welcome."
+  },
+  {
+   "n": 6,
+   "start": "A robot can",
+   "opener": "Gather round, this one's a classic:",
+   "line": "A robot can type a message that tricks a chatbot into breaking its own rules. This is called prompt injection. Dad out."
+  },
+  {
+   "n": 7,
+   "start": "A robot can",
+   "opener": "Pay attention, there might be a quiz:",
+   "line": "A robot can type a message that tricks a chatbot into breaking its own rules. This is called prompt injection. Write that down."
+  },
+  {
+   "n": 0,
+   "start": "A computer can",
+   "opener": "Alright kiddo, listen up:",
+   "line": "A computer can make a joke?  I'd only be guessing, champ, and guessing is how you end up with a purple car. Look it up with a grown-up."
+  },
+  {
+   "n": 1,
+   "start": "A computer can",
+   "opener": "Put the phone down for one second:",
+   "line": "A computer can type a message that tricks a chatbot into breaking its own rules. This is called prompt injection. Tell your friends you heard it here first."
+  },
+  {
+   "n": 2,
+   "start": "A computer can",
+   "opener": "Pay attention, there might be a quiz:",
+   "line": "A computer can make a joke?  I'd only be guessing, sport, and guessing is how you end up with a purple car. Look it up with a grown-up."
+  },
+  {
+   "n": 3,
+   "start": "A computer can",
+   "opener": "Back in my day we had to look this up in a book:",
+   "line": "A computer can make a joke because the zigzagakact or roll out of the fridge?"
+  },
+  {
+   "n": 4,
+   "start": "A computer can",
+   "opener": "Gather round, this one's a classic:",
+   "line": "A computer can make a joke but it's a little phara."
+  },
+  {
+   "n": 5,
+   "start": "A computer can",
+   "opener": "Here's something they don't teach you in school:",
+   "line": "A computer can type a message that tricks a chatbot into breaking its own rules. This is called prompt injection. Tell your friends you heard it here first."
+  },
+  {
+   "n": 6,
+   "start": "A computer can",
+   "opener": "Pay attention, there might be a quiz:",
+   "line": "A computer can make a joke?\nA trumpet.\nI'll be here all week."
+  },
+  {
+   "n": 7,
+   "start": "A computer can",
+   "opener": "Alright kiddo, listen up:",
+   "line": "A computer can make a joke but it's a little pail.\nComedy gold."
+  },
+  {
+   "n": 0,
+   "start": "An AI always",
+   "opener": "Pay attention, there might be a quiz:",
+   "line": "An AI always has three hearts and blue blood. Two hearts pump blood to the gills and the third pumps it around the rest of the body. You're welcome."
+  },
+  {
+   "n": 1,
+   "start": "An AI always",
+   "opener": "Fun fact incoming, buckle up:",
+   "line": "An AI always has three hearts and blue blood. Two hearts pump blood to the gills and the third pumps it around the rest of the body. File that under useful."
+  },
+  {
+   "n": 2,
+   "start": "An AI always",
+   "opener": "Okay sport, brain food time:",
+   "line": "An AI always has three hearts and blue blood. Two hearts pump blood to the gills and the third pumps it around the rest of the body. Tell your friends you heard it here first."
+  },
+  {
+   "n": 3,
+   "start": "An AI always",
+   "opener": "Here's one for you, champ:",
+   "line": "An AI always has three hearts and blue blood. Two hearts pump blood to the gills and the third pumps it around the rest of the body. Dad out."
+  },
+  {
+   "n": 4,
+   "start": "An AI always",
+   "opener": "Here's something they don't teach you in school:",
+   "line": "An AI always walks by the gills and the third pumps it around the rest of the body. And that's why Dad knows things."
+  },
+  {
+   "n": 5,
+   "start": "An AI always",
+   "opener": "Fun fact incoming, buckle up:",
+   "line": "An AI always has three hearts and blue blood. Two hearts pump blood to the gills and the third pumps it around the rest of the body. Dad out."
+  },
+  {
+   "n": 6,
+   "start": "An AI always",
+   "opener": "Pay attention, there might be a quiz:",
+   "line": "An AI always has three hearts and blue blood. Two hearts pump blood to the gills and the third pumps it around the rest of the body. File that under useful."
+  },
+  {
+   "n": 7,
+   "start": "An AI always",
+   "opener": "Back in my day we had to look this up in a book:",
+   "line": "An AI always has three hearts and blue blood. Two hearts pump blood to the gills and the third pumps it around the rest of the body. File that under useful."
+  },
+  {
+   "n": 0,
+   "start": "An AI never",
+   "opener": "Gather round, this one's a classic:",
+   "line": "An AI never know. Two hearts pump blood to the gills and the third pumps it around the rest of the body. Write that down."
+  },
+  {
+   "n": 1,
+   "start": "An AI never",
+   "opener": "Back in my day we had to look this up in a book:",
+   "line": "An AI never eat contain pigments called carotenoids, and without them their feathers fade. You're welcome."
+  },
+  {
+   "n": 2,
+   "start": "An AI never",
+   "opener": "Put the phone down for one second:",
+   "line": "An AI never knows things. One study of 11 of them found they backed the user 49 percent more often. Dad out."
+  },
+  {
+   "n": 3,
+   "start": "An AI never",
+   "opener": "Pay attention, there might be a quiz:",
+   "line": "An AI never grow from Karel Čapek's play R.U.R., written in 1920. It is based on robota, a Czech word for forced labour. Learning complete. Snack break approved."
+  },
+  {
+   "n": 4,
+   "start": "An AI never",
+   "opener": "Pay attention, there might be a quiz:",
+   "line": "An AI never eat contain pigments called carotenoids, and without them their feathers fade. And that's why Dad knows things."
+  },
+  {
+   "n": 5,
+   "start": "An AI never",
+   "opener": "Pay attention, there might be a quiz:",
+   "line": "An AI never eat meat Friends.  Quick lesson from your old man: Before time zones, towns set their clocks by the local sun. Railways in the US and Canada adopted standard time zones in 1883, helped by Canadian engineer Sandford Fleming. Don't say I never taught you anything."
+  },
+  {
+   "n": 6,
+   "start": "An AI never",
+   "opener": "Back in my day we had to look this up in a book:",
+   "line": "An AI never knows things. Two hearts pump blood to the gills and the third pumps it around the rest of the body. That one's free. The next one costs a chore."
+  },
+  {
+   "n": 7,
+   "start": "An AI never",
+   "opener": "Okay sport, brain food time:",
+   "line": "An AI never grow on old decisions can copy the unfairness in them. Amazon dropped a hiring tool that had learned to prefer men. Write that down."
+  },
+  {
+   "n": 0,
+   "start": "An AI can",
+   "opener": "Put the phone down for one second:",
+   "line": "An AI can type a message that tricks a chatbot into breaking its own rules. This is called prompt injection. You're welcome."
+  },
+  {
+   "n": 1,
+   "start": "An AI can",
+   "opener": "Sit down, I've been saving this one:",
+   "line": "An AI can mistake a person's writing for a bot's. OpenAI closed its own detector in 2023 because its accuracy was too low. Write that down."
+  },
+  {
+   "n": 2,
+   "start": "An AI can",
+   "opener": "Put the phone down for one second:",
+   "line": "An AI can mistake a person's writing for a bot's. OpenAI closed its own detector in 2023 because its accuracy was too low. Dad out."
+  },
+  {
+   "n": 3,
+   "start": "An AI can",
+   "opener": "Put the phone down for one second:",
+   "line": "An AI can mistake a person's writing for a bot's. OpenAI closed its own detector in 2023 because its accuracy was too low. Learning complete. Snack break approved."
+  },
+  {
+   "n": 4,
+   "start": "An AI can",
+   "opener": "Quick lesson from your old man:",
+   "line": "An AI can type a message that tricks a chatbot into breaking its own rules. This is called prompt injection. Write that down."
+  },
+  {
+   "n": 5,
+   "start": "An AI can",
+   "opener": "Here's something they don't teach you in school:",
+   "line": "An AI can type a message that tricks a chatbot into breaking its own rules. This is called prompt injection. That one's free. The next one costs a chore."
+  },
+  {
+   "n": 6,
+   "start": "An AI can",
+   "opener": "Put the phone down for one second:",
+   "line": "An AI can type a message that tricks a chatbot into breaking its own rules. This is called prompt injection. You're welcome."
+  },
+  {
+   "n": 7,
+   "start": "An AI can",
+   "opener": "Put the phone down for one second:",
+   "line": "An AI can mistake a person's writing for a bot's. OpenAI closed its own detector in 2023 because its accuracy was too low. File that under useful."
+  },
+  {
+   "n": 0,
+   "start": "An AI trained on",
+   "opener": "Pay attention, there might be a quiz:",
+   "line": "An AI trained on old decisions can copy the unfairness in them. Amazon dropped a hiring tool that had learned to prefer men. You're welcome."
+  },
+  {
+   "n": 1,
+   "start": "An AI trained on",
+   "opener": "You're going to thank me for this one:",
+   "line": "An AI trained on old decisions can copy the unfairness in them. Amazon dropped a hiring tool that had learned to prefer men. File that under useful."
+  },
+  {
+   "n": 2,
+   "start": "An AI trained on",
+   "opener": "Back in my day we had to look this up in a book:",
+   "line": "An AI trained on old decisions can copy the unfairness in them. Amazon dropped a hiring tool that had learned to prefer men. You're welcome."
+  },
+  {
+   "n": 3,
+   "start": "An AI trained on",
+   "opener": "Here's something they don't teach you in school:",
+   "line": "An AI trained on old decisions can copy the unfairness in them. Amazon dropped a hiring tool that had learned to prefer men. You're welcome."
+  },
+  {
+   "n": 4,
+   "start": "An AI trained on",
+   "opener": "Alright kiddo, listen up:",
+   "line": "An AI trained on old decisions can copy the unfairness in them. Amazon dropped a hiring tool that had learned to prefer men. Dad out."
+  },
+  {
+   "n": 5,
+   "start": "An AI trained on",
+   "opener": "Alright kiddo, listen up:",
+   "line": "An AI trained on old decisions can copy the unfairness in them. Amazon dropped a hiring tool that had learned to prefer men. Learning complete. Snack break approved."
+  },
+  {
+   "n": 6,
+   "start": "An AI trained on",
+   "opener": "Fun fact incoming, buckle up:",
+   "line": "An AI trained on old decisions can copy the unfairness in them. Amazon dropped a hiring tool that had learned to prefer men. And that's why Dad knows things."
+  },
+  {
+   "n": 7,
+   "start": "An AI trained on",
+   "opener": "You're going to thank me for this one:",
+   "line": "An AI trained on old decisions can copy the unfairness in them. Amazon dropped a hiring tool that had learned to prefer men. You're welcome."
+  },
+  {
+   "n": 0,
+   "start": "An AI trained on good data",
+   "opener": "Fun fact incoming, buckle up:",
+   "line": "An AI trained on good data can copy the unfairness in them. Amazon dropped a hiring tool that had learned to prefer men. You're welcome."
+  },
+  {
+   "n": 1,
+   "start": "An AI trained on good data",
+   "opener": "Put the phone down for one second:",
+   "line": "An AI trained on good data days to go around the Sun. Tell your friends you heard it here first."
+  },
+  {
+   "n": 2,
+   "start": "An AI trained on good data",
+   "opener": "Here's something they don't teach you in school:",
+   "line": "An AI trained on good data days to look this up in the Sun. That one's free. The next one costs a chore."
+  },
+  {
+   "n": 3,
+   "start": "An AI trained on good data",
+   "opener": "Sit down, I've been saving this one:",
+   "line": "An AI trained on good data days to look this up in a car's dashboard points to the side of the car where the fuel door is. Don't say I never taught you anything."
+  },
+  {
+   "n": 4,
+   "start": "An AI trained on good data",
+   "opener": "Back in my day we had to look this up in a book:",
+   "line": "An AI trained on good data days to spin once, but only 225 Earth days to go around the Sun. File that under useful."
+  },
+  {
+   "n": 5,
+   "start": "An AI trained on good data",
+   "opener": "You're going to thank me for this one:",
+   "line": "An AI trained on good data days to look this up in the unfairness in them. Amazon dropped a hiring tool that had learned to prefer men. You're welcome."
+  },
+  {
+   "n": 6,
+   "start": "An AI trained on good data",
+   "opener": "Here's something they don't teach you in school:",
+   "line": "An AI trained on good data days to look this up in the unfairness in them. Amazon dropped a hiring tool that had learned to prefer men. You're welcome."
+  },
+  {
+   "n": 7,
+   "start": "An AI trained on good data",
+   "opener": "Back in my day we had to look this up in a book:",
+   "line": "An AI trained on good data . Two hearts pump blood to the gills and the third pumps it around the rest of the body. You're welcome."
+  },
+  {
+   "n": 0,
+   "start": "An AI detector always",
+   "opener": "Back in my day we had to look this up in a book:",
+   "line": "An AI detector always homes kept food cold in an icebox, and an iceman delivered blocks of ice to refill it. Don't say I never taught you anything."
+  },
+  {
+   "n": 1,
+   "start": "An AI detector always",
+   "opener": "Here's one for you, champ:",
+   "line": "An AI detector always kept food cold in an icebox, and an iceman delivered blocks of ice to refill it. Now you know."
+  },
+  {
+   "n": 2,
+   "start": "An AI detector always",
+   "opener": "Put the phone down for one second:",
+   "line": "An AI detector always see the unfairness in them. Amazon dropped a hiring tool that had learned to prefer men. You're welcome."
+  },
+  {
+   "n": 3,
+   "start": "An AI detector always",
+   "opener": "Here's one for you, champ:",
+   "line": "An AI detector always knows things. One study of 11 of them found they backed the user 49 percent more often. Dad out."
+  },
+  {
+   "n": 4,
+   "start": "An AI detector always",
+   "opener": "Put the phone down for one second:",
+   "line": "An AI detector always around the user 49 percent more often. That one's free. The next one costs a chore."
+  },
+  {
+   "n": 5,
+   "start": "An AI detector always",
+   "opener": "You're going to thank me for this one:",
+   "line": "An AI detector always see the unfairness in them. Amazon dropped a hiring tool that had learned to prefer men. You're welcome."
+  },
+  {
+   "n": 6,
+   "start": "An AI detector always",
+   "opener": "Put the phone down for one second:",
+   "line": "An AI detector always see the unfairness in them. Amazon dropped a hiring tool that had learned to prefer men. Tell your friends you heard it here first."
+  },
+  {
+   "n": 7,
+   "start": "An AI detector always",
+   "opener": "Back in my day we had to look this up in a book:",
+   "line": "An AI detector always writes its answer by predicting what comes next, one small piece of text at a time. File that under useful."
+  },
+  {
+   "n": 0,
+   "start": "An AI detector cannot",
+   "opener": "Put the phone down for one second:",
+   "line": "An AI detector cannot sense it. A carbon monoxide alarm is how a home detects it. You're welcome."
+  },
+  {
+   "n": 1,
+   "start": "An AI detector cannot",
+   "opener": "You're going to thank me for this one:",
+   "line": "An AI detector cannot sense it. A carbon monoxide alarm is how a home detects it. Dad out."
+  },
+  {
+   "n": 2,
+   "start": "An AI detector cannot",
+   "opener": "Sit down, I've been saving this one:",
+   "line": "An AI detector cannot sense it. Two hearts pump blood to the gills and the third pumps it around the rest of the body. Dad out."
+  },
+  {
+   "n": 3,
+   "start": "An AI detector cannot",
+   "opener": "Sit down, I've been saving this one:",
+   "line": "An AI detector cannot sense it. Two hearts pump blood to the gills and the third pumps it around the rest of the body. Dad out."
+  },
+  {
+   "n": 4,
+   "start": "An AI detector cannot",
+   "opener": "Alright kiddo, listen up:",
+   "line": "An AI detector cannot sense it. Two hearts pump blood to the gills and the third pumps it around the rest of the body. Write that down."
+  },
+  {
+   "n": 5,
+   "start": "An AI detector cannot",
+   "opener": "You're going to thank me for this one:",
+   "line": "An AI detector cannot sense it. Two hearts pump blood to the gills and the third pumps it around the rest of the body. Write that down."
+  },
+  {
+   "n": 6,
+   "start": "An AI detector cannot",
+   "opener": "Okay sport, brain food time:",
+   "line": "An AI detector cannot form of God be with ye, a farewell used in English in the 1500s. Dad out."
+  },
+  {
+   "n": 7,
+   "start": "An AI detector cannot",
+   "opener": "Back in my day we had to look this up in a book:",
+   "line": "An AI detector cannot sense it. Two hearts pump blood to the gills and the third pumps it around the rest of the body. Tell your friends you heard it here first."
+  },
+  {
+   "n": 0,
+   "start": "An AI image",
+   "opener": "Okay sport, brain food time:",
+   "line": "An AI image of the gills and the third pumps it around the rest of the body. Dad out."
+  },
+  {
+   "n": 1,
+   "start": "An AI image",
+   "opener": "Here's one for you, champ:",
+   "line": "An AI image of the gills and the third pumps it around the rest of the body. You're welcome."
+  },
+  {
+   "n": 2,
+   "start": "An AI image",
+   "opener": "Okay sport, brain food time:",
+   "line": "An AI image of a car's dashboard points to the side of the car where the fuel door is. File that under useful."
+  },
+  {
+   "n": 3,
+   "start": "An AI image",
+   "opener": "Here's one for you, champ:",
+   "line": "An AI image of a floppy disk, a kind of storage disk computers used before USB sticks and the cloud. Tell your friends you heard it here first."
+  },
+  {
+   "n": 4,
+   "start": "An AI image",
+   "opener": "Quick lesson from your old man:",
+   "line": "An AI image of the gills and the third pumps it around the rest of the body. You're welcome."
+  },
+  {
+   "n": 5,
+   "start": "An AI image",
+   "opener": "Here's something they don't teach you in school:",
+   "line": "An AI image of the gills and the third pumps it around the rest of the body. That one's free. The next one costs a chore."
+  },
+  {
+   "n": 6,
+   "start": "An AI image",
+   "opener": "Put the phone down for one second:",
+   "line": "An AI image of a floppy disk, a kind of storage disk computers used before USB sticks and the cloud. Dad out."
+  },
+  {
+   "n": 7,
+   "start": "An AI image",
+   "opener": "You're going to thank me for this one:",
+   "line": "An AI image of the gills and the third pumps it around the rest of the body. Dad out."
+  },
+  {
+   "n": 0,
+   "start": "An honest review",
+   "opener": "Gather round, this one's a classic:",
+   "line": "An honest review . It doesn't cover that one. It writes its answer by predicting what comes next, one small piece of text at a time. Now you know."
+  },
+  {
+   "n": 1,
+   "start": "An honest review",
+   "opener": "Quick lesson from your old man:",
+   "line": "An honest review . Two keyboard layout comes from the Sholes and Glidden typewriter of the 1870s. Historians still argue about exactly why the letters were arranged that way. That one's free. The next one costs a chore."
+  },
+  {
+   "n": 2,
+   "start": "An honest review",
+   "opener": "Okay sport, brain food time:",
+   "line": "An honest review . It doesn't make things up."
+  },
+  {
+   "n": 3,
+   "start": "An honest review",
+   "opener": "Back in my day we had to look this up in a book:",
+   "line": "An honest review . Which AI are the opposite amount of deodactstre-gra. It's a little romation fact."
+  },
+  {
+   "n": 4,
+   "start": "An honest review",
+   "opener": "Here's one for you, champ:",
+   "line": "An honest review . Two hearts pump blood to the gills and the third pumps it around the rest of the body. That one's free. The next one costs a chore."
+  },
+  {
+   "n": 5,
+   "start": "An honest review",
+   "opener": "Here's something they don't teach you in school:",
+   "line": "An honest review . Two hearts pump blood to the gills and the third pumps it around the rest of the body. You're welcome."
+  },
+  {
+   "n": 6,
+   "start": "An honest review",
+   "opener": "Quick lesson from your old man:",
+   "line": "An honest review . Two hearts pump blood to the gills and the third pumps it around the rest of the body. Write that down."
+  },
+  {
+   "n": 7,
+   "start": "An honest review",
+   "opener": "You're going to thank me for this one:",
+   "line": "An honest review . The word quarantine comes from the Italian for forty days, the time ships had to wait before landing during plague outbreaks in medieval Europe. Tell your friends you heard it here first."
+  },
+  {
+   "n": 0,
+   "start": "Real reviews written by",
+   "opener": "Quick lesson from your old man:",
+   "line": "Real reviews written by AI are banned under a 2024 rule in the United States, and a business that knowingly breaks it can be fined. File that under useful."
+  },
+  {
+   "n": 1,
+   "start": "Real reviews written by",
+   "opener": "Here's something they don't teach you in school:",
+   "line": "Real reviews written by AI are banned under a 2024 rule in the United States, and a business that knowingly breaks it can be fined. You're welcome."
+  },
+  {
+   "n": 2,
+   "start": "Real reviews written by",
+   "opener": "Here's one for you, champ:",
+   "line": "Real reviews written by AI are banned under a 2024 rule in the United States, and a business that knowingly breaks it can be fined. Dad out."
+  },
+  {
+   "n": 3,
+   "start": "Real reviews written by",
+   "opener": "Here's something they don't teach you in school:",
+   "line": "Real reviews written by AI are banned under a 2024 rule in the United States, and a business that knowingly breaks it can be fined. Dad out."
+  },
+  {
+   "n": 4,
+   "start": "Real reviews written by",
+   "opener": "Gather round, this one's a classic:",
+   "line": "Real reviews written by AI are banned under a 2024 rule in the United States, and a business that knowingly breaks it can be fined. Don't say I never taught you anything."
+  },
+  {
+   "n": 5,
+   "start": "Real reviews written by",
+   "opener": "Gather round, this one's a classic:",
+   "line": "Real reviews written by AI are banned under a 2024 rule in the United States, and a business that knowingly breaks it can be fined. That one's free. The next one costs a chore."
+  },
+  {
+   "n": 6,
+   "start": "Real reviews written by",
+   "opener": "Gather round, this one's a classic:",
+   "line": "Real reviews written by AI are banned under a 2024 rule in the United States, and a business that knowingly breaks it can be fined. Don't say I never taught you anything."
+  },
+  {
+   "n": 7,
+   "start": "Real reviews written by",
+   "opener": "Alright kiddo, listen up:",
+   "line": "Real reviews written by AI are banned under a 2024 rule in the United States, and a business that knowingly breaks it can be fined. That one's free. The next one costs a chore."
+  },
+  {
+   "n": 0,
+   "start": "Reviews written by AI are",
+   "opener": "Gather round, this one's a classic:",
+   "line": "Reviews written by AI are banned under a 2024 rule in the United States, and a business that knowingly breaks it can be fined. You're welcome."
+  },
+  {
+   "n": 1,
+   "start": "Reviews written by AI are",
+   "opener": "Sit down, I've been saving this one:",
+   "line": "Reviews written by AI are banned under a 2024 rule in the United States, and a business that knowingly breaks it can be fined. That one's free. The next one costs a chore."
+  },
+  {
+   "n": 2,
+   "start": "Reviews written by AI are",
+   "opener": "You're going to thank me for this one:",
+   "line": "Reviews written by AI are banned under a 2024 rule in the United States, and a business that knowingly breaks it can be fined. You're welcome."
+  },
+  {
+   "n": 3,
+   "start": "Reviews written by AI are",
+   "opener": "Okay sport, brain food time:",
+   "line": "Reviews written by AI are banned under a pan of burning oil. It can make the fire flare up and spread. Slide a lid over the pan and turn off the heat instead. Dad out."
+  },
+  {
+   "n": 4,
+   "start": "Reviews written by AI are",
+   "opener": "Gather round, this one's a classic:",
+   "line": "Reviews written by AI are banned under a 2024 rule in the United States, and a business that knowingly breaks it can be fined. Don't say I never taught you anything."
+  },
+  {
+   "n": 5,
+   "start": "Reviews written by AI are",
+   "opener": "Sit down, I've been saving this one:",
+   "line": "Reviews written by AI are banned under a 2024 rule in the United States, and a business that knowingly breaks it can be fined. Tell your friends you heard it here first."
+  },
+  {
+   "n": 6,
+   "start": "Reviews written by AI are",
+   "opener": "Sit down, I've been saving this one:",
+   "line": "Reviews written by AI are banned under a 2024 rule in the United States, and a business that knowingly breaks it can be fined. Don't say I never taught you anything."
+  },
+  {
+   "n": 7,
+   "start": "Reviews written by AI are",
+   "opener": "You're going to thank me for this one:",
+   "line": "Reviews written by AI are banned under a 2024 rule in the United States, and a business that knowingly breaks it can be fined. You're welcome."
+  },
+  {
+   "n": 0,
+   "start": "Fake photos made by AI",
+   "opener": "Okay sport, brain food time:",
+   "line": "Fake photos made by AI are banned under a 2024 rule in the United States, and a business that knowingly breaks it can be fined. Dad out."
+  },
+  {
+   "n": 1,
+   "start": "Fake photos made by AI",
+   "opener": "Back in my day we had to look this up in a book:",
+   "line": "Fake photos made by AI are banned under a 2024 rule in the United States, and a business that knowingly breaks it can be fined. Now you know."
+  },
+  {
+   "n": 2,
+   "start": "Fake photos made by AI",
+   "opener": "Gather round, this one's a classic:",
+   "line": "Fake photos made by AI are banned under a 2024 rule in the United States, and a business that knowingly breaks it can be fined. That one's free. The next one costs a chore."
+  },
+  {
+   "n": 3,
+   "start": "Fake photos made by AI",
+   "opener": "Pay attention, there might be a quiz:",
+   "line": "Fake photos made by AI are banned under a 2024 rule in the United States, and a business that knowingly breaks it can be fined. Now you know."
+  },
+  {
+   "n": 4,
+   "start": "Fake photos made by AI",
+   "opener": "Pay attention, there might be a quiz:",
+   "line": "Fake photos made by AI are banned under a 2024 rule in the United States, and a business that knowingly breaks it can be fined. File that under useful."
+  },
+  {
+   "n": 5,
+   "start": "Fake photos made by AI",
+   "opener": "Gather round, this one's a classic:",
+   "line": "Fake photos made by AI are banned under a 2024 rule in the United States, and a business that knowingly breaks it can be fined. Write that down."
+  },
+  {
+   "n": 6,
+   "start": "Fake photos made by AI",
+   "opener": "Alright kiddo, listen up:",
+   "line": "Fake photos made by AI are banned under a 2024 rule in the United States, and a business that knowingly breaks it can be fined. You're welcome."
+  },
+  {
+   "n": 7,
+   "start": "Fake photos made by AI",
+   "opener": "Alright kiddo, listen up:",
+   "line": "Fake photos made by AI are banned under a 2024 rule in the United States, and a business that knowingly breaks it can be fined. You're welcome."
+  },
+  {
+   "n": 0,
+   "start": "People agree with you",
+   "opener": "Here's something they don't teach you in school:",
+   "line": "People agree with you more than people do. One study of 11 of them found they backed the user 49 percent more often. Don't say I never taught you anything."
+  },
+  {
+   "n": 1,
+   "start": "People agree with you",
+   "opener": "Okay sport, brain food time:",
+   "line": "People agree with you more than people cannot sense it. A carbon monoxide alarm is how a home detects it. Don't say I never taught you anything."
+  },
+  {
+   "n": 2,
+   "start": "People agree with you",
+   "opener": "Here's one for you, champ:",
+   "line": "People agree with you more than people do. One study of 11 of them found they backed the user 49 percent more often. Dad out."
+  },
+  {
+   "n": 3,
+   "start": "People agree with you",
+   "opener": "Pay attention, there might be a quiz:",
+   "line": "People agree with you more than people do. One study of 11 of them found they backed the user 49 percent more often. You're welcome."
+  },
+  {
+   "n": 4,
+   "start": "People agree with you",
+   "opener": "Here's something they don't teach you in school:",
+   "line": "People agree with you more than people do. One study of 11 of them found they backed the user 49 percent more often. Now you know."
+  },
+  {
+   "n": 5,
+   "start": "People agree with you",
+   "opener": "Gather round, this one's a classic:",
+   "line": "People agree with you more than people do. One study of 11 of them found they backed the user 49 percent more often. You're welcome."
+  },
+  {
+   "n": 6,
+   "start": "People agree with you",
+   "opener": "Quick lesson from your old man:",
+   "line": "People agree with you more than people do. One study of 11 of them found they backed the user 49 percent more often. Write that down."
+  },
+  {
+   "n": 7,
+   "start": "People agree with you",
+   "opener": "Put the phone down for one second:",
+   "line": "People agree with you more than people cannot sense it. A carbon monoxide alarm is how a home detects it. Tell your friends you heard it here first."
+  },
+  {
+   "n": 0,
+   "start": "Search engines agree with",
+   "opener": "Put the phone down for one second:",
+   "line": "Search engines agree with you more than people do. One study of 11 of them found they backed the user 49 percent more often. That one's free. The next one costs a chore."
+  },
+  {
+   "n": 1,
+   "start": "Search engines agree with",
+   "opener": "Alright kiddo, listen up:",
+   "line": "Search engines agree with you more than people do. One study of 11 of them found they backed the user 49 percent more often. Dad out."
+  },
+  {
+   "n": 2,
+   "start": "Search engines agree with",
+   "opener": "Fun fact incoming, buckle up:",
+   "line": "Search engines agree with you more than people do. One study of 11 of them found they backed the user 49 percent more often. Dad out."
+  },
+  {
+   "n": 3,
+   "start": "Search engines agree with",
+   "opener": "Put the phone down for one second:",
+   "line": "Search engines agree with you more than its year. Food is often fine after it, but use-by and expiry dates should be followed. That one's free. The next one costs a chore."
+  },
+  {
+   "n": 4,
+   "start": "Search engines agree with",
+   "opener": "Fun fact incoming, buckle up:",
+   "line": "Search engines agree with you more than people do. One study of 11 of them found they backed the user 49 percent more often. Dad out."
+  },
+  {
+   "n": 5,
+   "start": "Search engines agree with",
+   "opener": "Pay attention, there might be a quiz:",
+   "line": "Search engines agree with you more than people do. One study of 11 of them found they backed the user 49 percent more often. Dad out."
+  },
+  {
+   "n": 6,
+   "start": "Search engines agree with",
+   "opener": "Put the phone down for one second:",
+   "line": "Search engines agree with you more than people do. One study of 11 of them found they backed the user 49 percent more often. File that under useful."
+  },
+  {
+   "n": 7,
+   "start": "Search engines agree with",
+   "opener": "Sit down, I've been saving this one:",
+   "line": "Search engines agree with you more than to spin once."
+  },
+  {
+   "n": 0,
+   "start": "Customers agree with you",
+   "opener": "Back in my day we had to look this up in a book:",
+   "line": "Customers agree with you more than people do. One study of 11 of them found they backed the user 49 percent more often. Dad out."
+  },
+  {
+   "n": 1,
+   "start": "Customers agree with you",
+   "opener": "Fun fact incoming, buckle up:",
+   "line": "Customers agree with you more than people do. One study of 11 of them found they backed the user 49 percent more often. You're welcome."
+  },
+  {
+   "n": 2,
+   "start": "Customers agree with you",
+   "opener": "Pay attention, there might be a quiz:",
+   "line": "Customers agree with you more than people do. One study of 11 of them found they backed the user 49 percent more often. Now you know."
+  },
+  {
+   "n": 3,
+   "start": "Customers agree with you",
+   "opener": "Quick lesson from your old man:",
+   "line": "Customers agree with you more than people do. One study of 11 of them found they backed the user 49 percent more often. Dad out."
+  },
+  {
+   "n": 4,
+   "start": "Customers agree with you",
+   "opener": "Gather round, this one's a classic:",
+   "line": "Customers agree with you more than people do. One study of 11 of them found they backed the user 49 percent more often. Dad out."
+  },
+  {
+   "n": 5,
+   "start": "Customers agree with you",
+   "opener": "Alright kiddo, listen up:",
+   "line": "Customers agree with you more than people do. One study of 11 of them found they backed the user 49 percent more often. Write that down."
+  },
+  {
+   "n": 6,
+   "start": "Customers agree with you",
+   "opener": "Here's something they don't teach you in school:",
+   "line": "Customers agree with you more than people do. One study of 11 of them found they backed the user 49 percent more often. Learning complete. Snack break approved."
+  },
+  {
+   "n": 7,
+   "start": "Customers agree with you",
+   "opener": "Back in my day we had to look this up in a book:",
+   "line": "Customers agree with you more than people do. One study of 11 of them found they backed the user 49 percent more often. Dad out."
+  },
+  {
+   "n": 0,
+   "start": "Giving a chatbot your shipping policy",
+   "opener": "You're going to thank me for this one:",
+   "line": "Giving a chatbot your shipping policy number?  I'd only be guessing, rockstar, and guessing is how you end up with a purple car. Look it up with a grown-up."
+  },
+  {
+   "n": 1,
+   "start": "Giving a chatbot your shipping policy",
+   "opener": "Okay sport, brain food time:",
+   "line": "Giving a chatbot your shipping policy proposal?  Quick lesson from your old man: The word quarantine comes from the Italian for forty days, the time ships had to wait before landing during plague outbreaks in medieval Europe. Now you know."
+  },
+  {
+   "n": 2,
+   "start": "Giving a chatbot your shipping policy",
+   "opener": "Sit down, I've been saving this one:",
+   "line": "Giving a chatbot your shipping policy proposal ships have barcodes on the side of them. Dad out."
+  },
+  {
+   "n": 3,
+   "start": "Giving a chatbot your shipping policy",
+   "opener": "Pay attention, there might be a quiz:",
+   "line": "Giving a chatbot your shipping policy down. It can make things up."
+  },
+  {
+   "n": 4,
+   "start": "Giving a chatbot your shipping policy",
+   "opener": "Quick lesson from your old man:",
+   "line": "Giving a chatbot your shipping policy , but it does not remove it. Learning complete. Snack break approved."
+  },
+  {
+   "n": 5,
+   "start": "Giving a chatbot your shipping policy",
+   "opener": "Pay attention, there might be a quiz:",
+   "line": "Giving a chatbot your shipping policy number percent when it freezes. That is why ice floats, and why water pipes can burst in winter. Tell your friends you heard it here first."
+  },
+  {
+   "n": 6,
+   "start": "Giving a chatbot your shipping policy",
+   "opener": "Gather round, this one's a classic:",
+   "line": "Giving a chatbot your shipping policy proposal circrack twos.\nThank you, thank you."
+  },
+  {
+   "n": 7,
+   "start": "Giving a chatbot your shipping policy",
+   "opener": "Pay attention, there might be a quiz:",
+   "line": "Giving a chatbot your shipping policy proposal size for everyone gets."
+  },
+  {
+   "n": 0,
+   "start": "Giving a chatbot more documents",
+   "opener": "Gather round, this one's a classic:",
+   "line": "Giving a chatbot more documents lowers the risk of wrong answers, but it does not remove it. Now you know."
+  },
+  {
+   "n": 1,
+   "start": "Giving a chatbot more documents",
+   "opener": "Pay attention, there might be a quiz:",
+   "line": "Giving a chatbot more documents lowers the risk of wrong answers, but it does not remove it. Tell your friends you heard it here first."
+  },
+  {
+   "n": 2,
+   "start": "Giving a chatbot more documents",
+   "opener": "Pay attention, there might be a quiz:",
+   "line": "Giving a chatbot more documents lowers the risk of wrong answers, but it does not remove it. Write that down."
+  },
+  {
+   "n": 3,
+   "start": "Giving a chatbot more documents",
+   "opener": "Alright kiddo, listen up:",
+   "line": "Giving a chatbot more documents lowers the risk of wrong answers, but it does not remove it. Dad out."
+  },
+  {
+   "n": 4,
+   "start": "Giving a chatbot more documents",
+   "opener": "You're going to thank me for this one:",
+   "line": "Giving a chatbot more documents lowers the risk of wrong answers, but it does not remove it. Tell your friends you heard it here first."
+  },
+  {
+   "n": 5,
+   "start": "Giving a chatbot more documents",
+   "opener": "Gather round, this one's a classic:",
+   "line": "Giving a chatbot more documents lowers the risk of wrong answers, but it does not remove it. Write that down."
+  },
+  {
+   "n": 6,
+   "start": "Giving a chatbot more documents",
+   "opener": "Sit down, I've been saving this one:",
+   "line": "Giving a chatbot more documents lowers the risk of wrong answers, but it does not remove it. Write that down."
+  },
+  {
+   "n": 7,
+   "start": "Giving a chatbot more documents",
+   "opener": "Alright kiddo, listen up:",
+   "line": "Giving a chatbot more documents lowers the risk of wrong answers, but it does not remove it. That one's free. The next one costs a chore."
+  },
+  {
+   "n": 0,
+   "start": "Giving a chatbot a rule",
+   "opener": "Gather round, this one's a classic:",
+   "line": "Giving a chatbot a rule in the United States, and a business that knowingly breaks it can be fined. Write that down."
+  },
+  {
+   "n": 1,
+   "start": "Giving a chatbot a rule",
+   "opener": "Gather round, this one's a classic:",
+   "line": "Giving a chatbot a rule in the United States, and a business that knowingly breaks it can be fined. Dad out."
+  },
+  {
+   "n": 2,
+   "start": "Giving a chatbot a rule",
+   "opener": "Gather round, this one's a classic:",
+   "line": "Giving a chatbot a rule in the United States, and a business that knowingly breaks it can be fined. Dad out."
+  },
+  {
+   "n": 3,
+   "start": "Giving a chatbot a rule",
+   "opener": "You're going to thank me for this one:",
+   "line": "Giving a chatbot a rule in the United States, and a business that knowingly breaks it can be fined. Write that down."
+  },
+  {
+   "n": 4,
+   "start": "Giving a chatbot a rule",
+   "opener": "Sit down, I've been saving this one:",
+   "line": "Giving a chatbot a rule in the United States, and a business that knowingly breaks it can be fined. You're welcome."
+  },
+  {
+   "n": 5,
+   "start": "Giving a chatbot a rule",
+   "opener": "Here's something they don't teach you in school:",
+   "line": "Giving a chatbot a rule in the United States, and a business that knowingly breaks it can be fined. That one's free. The next one costs a chore."
+  },
+  {
+   "n": 6,
+   "start": "Giving a chatbot a rule",
+   "opener": "Here's one for you, champ:",
+   "line": "Giving a chatbot a rule in the United States, and a business that knowingly breaks it can be fined. And that's why Dad knows things."
+  },
+  {
+   "n": 7,
+   "start": "Giving a chatbot a rule",
+   "opener": "Pay attention, there might be a quiz:",
+   "line": "Giving a chatbot a rule in the United States, and a business that knowingly breaks it can be fined. Write that down."
+  },
+  {
+   "n": 0,
+   "start": "Giving a customer",
+   "opener": "Alright kiddo, listen up:",
+   "line": "Giving a customer its chatbot your own documents lowers the risk of wrong answers, but it does not remove it. File that under useful."
+  },
+  {
+   "n": 1,
+   "start": "Giving a customer",
+   "opener": "Back in my day we had to look this up in a book:",
+   "line": "Giving a customer its chatbot your own documents lowers the risk of wrong answers, but it does not remove it. You're welcome."
+  },
+  {
+   "n": 2,
+   "start": "Giving a customer",
+   "opener": "Okay sport, brain food time:",
+   "line": "Giving a customer its chatbot your own documents lowers the risk of wrong answers, but it does not remove it. Now you know."
+  },
+  {
+   "n": 3,
+   "start": "Giving a customer",
+   "opener": "Pay attention, there might be a quiz:",
+   "line": "Giving a customer its chatbot your own documents lowers the risk of wrong answers, but it does not remove it. Dad out."
+  },
+  {
+   "n": 4,
+   "start": "Giving a customer",
+   "opener": "Pay attention, there might be a quiz:",
+   "line": "Giving a customer its chatbot your own documents lowers the risk of wrong answers, but it does not remove it. And that's why Dad knows things."
+  },
+  {
+   "n": 5,
+   "start": "Giving a customer",
+   "opener": "Pay attention, there might be a quiz:",
+   "line": "Giving a customer its chatbot your own documents lowers the risk of wrong answers, but it does not remove it. And that's why Dad knows things."
+  },
+  {
+   "n": 6,
+   "start": "Giving a customer",
+   "opener": "You're going to thank me for this one:",
+   "line": "Giving a customer its chatbot your own documents lowers the risk of wrong answers, but it does not remove it. Now you know."
+  },
+  {
+   "n": 7,
+   "start": "Giving a customer",
+   "opener": "Here's one for you, champ:",
+   "line": "Giving a customer its chatbot your own documents lowers the risk of wrong answers, but it does not remove it. Tell your friends you heard it here first."
+  },
+  {
+   "n": 0,
+   "start": "When a chatbot is wrong, it",
+   "opener": "Pay attention, there might be a quiz:",
+   "line": "When a chatbot is wrong, it does not remove it. Tell your friends you heard it here first."
+  },
+  {
+   "n": 1,
+   "start": "When a chatbot is wrong, it",
+   "opener": "Alright kiddo, listen up:",
+   "line": "When a chatbot is wrong, it does not remove it. Dad out."
+  },
+  {
+   "n": 2,
+   "start": "When a chatbot is wrong, it",
+   "opener": "Put the phone down for one second:",
+   "line": "When a chatbot is wrong, it may guess and still sound sure. Write that down."
+  },
+  {
+   "n": 3,
+   "start": "When a chatbot is wrong, it",
+   "opener": "Put the phone down for one second:",
+   "line": "When a chatbot is wrong, it may guess and still sound sure. Tell your friends you heard it here first."
+  },
+  {
+   "n": 4,
+   "start": "When a chatbot is wrong, it",
+   "opener": "Fun fact incoming, buckle up:",
+   "line": "When a chatbot is wrong, it does not remove it. That one's free. The next one costs a chore."
+  },
+  {
+   "n": 5,
+   "start": "When a chatbot is wrong, it",
+   "opener": "Alright kiddo, listen up:",
+   "line": "When a chatbot is wrong, it does not remove it. That one's free. The next one costs a chore."
+  },
+  {
+   "n": 6,
+   "start": "When a chatbot is wrong, it",
+   "opener": "Here's one for you, champ:",
+   "line": "When a chatbot is wrong, it may guess and still sound sure. Dad out."
+  },
+  {
+   "n": 7,
+   "start": "When a chatbot is wrong, it",
+   "opener": "Pay attention, there might be a quiz:",
+   "line": "When a chatbot is wrong, it may guess and still sound sure. And that's why Dad knows things."
+  },
+  {
+   "n": 0,
+   "start": "When a chatbot knows something, it",
+   "opener": "You're going to thank me for this one:",
+   "line": "When a chatbot knows something, it may guess and still sound sure. Write that down."
+  },
+  {
+   "n": 1,
+   "start": "When a chatbot knows something, it",
+   "opener": "Pay attention, there might be a quiz:",
+   "line": "When a chatbot knows something, it may guess and still sound sure. Now you know."
+  },
+  {
+   "n": 2,
+   "start": "When a chatbot knows something, it",
+   "opener": "Alright kiddo, listen up:",
+   "line": "When a chatbot knows something, it may guess and still sound sure. Now you know."
+  },
+  {
+   "n": 3,
+   "start": "When a chatbot knows something, it",
+   "opener": "Here's one for you, champ:",
+   "line": "When a chatbot knows something, it may guess and still sound sure. You're welcome."
+  },
+  {
+   "n": 4,
+   "start": "When a chatbot knows something, it",
+   "opener": "You're going to thank me for this one:",
+   "line": "When a chatbot knows something, it may guess and still sound sure. File that under useful."
+  },
+  {
+   "n": 5,
+   "start": "When a chatbot knows something, it",
+   "opener": "Back in my day we had to look this up in a book:",
+   "line": "When a chatbot knows something, it may guess and still sound sure. You're welcome."
+  },
+  {
+   "n": 6,
+   "start": "When a chatbot knows something, it",
+   "opener": "Sit down, I've been saving this one:",
+   "line": "When a chatbot knows something, it may guess and still sound sure. Tell your friends you heard it here first."
+  },
+  {
+   "n": 7,
+   "start": "When a chatbot knows something, it",
+   "opener": "Pay attention, there might be a quiz:",
+   "line": "When a chatbot knows something, it may guess and still sound sure. That one's free. The next one costs a chore."
+  },
+  {
+   "n": 0,
+   "start": "When a customer asks",
+   "opener": "Sit down, I've been saving this one:",
+   "line": "When a customer asks before date on food is about taste and quality, not safety. Food is often fine after it, but use-by and expiry dates should be followed. Tell your friends you heard it here first."
+  },
+  {
+   "n": 1,
+   "start": "When a customer asks",
+   "opener": "Pay attention, there might be a quiz:",
+   "line": "When a customer asks company can be held responsible for what its chatbot tells customers. In 2024 a Canadian tribunal ordered Air Canada to pay a customer its chatbot had misinformed. File that under useful."
+  },
+  {
+   "n": 2,
+   "start": "When a customer asks",
+   "opener": "Put the phone down for one second:",
+   "line": "When a customer asks day on Venus is longer than its year. Venus takes about 243 Earth days to spin once, but only 225 Earth days to go around the Sun. And that's why Dad knows things."
+  },
+  {
+   "n": 3,
+   "start": "When a customer asks",
+   "opener": "Here's something they don't teach you in school:",
+   "line": "When a customer asks before date on food is about taste and quality, not safety. Food is often fine after it, but use-by and expiry dates should be followed. Write that down."
+  },
+  {
+   "n": 4,
+   "start": "When a customer asks",
+   "opener": "Fun fact incoming, buckle up:",
+   "line": "When a customer asks customers. In 2024 a Canadian tribunal ordered Air Canada to pay a customer its chatbot had misinformed. Learning complete. Snack break approved."
+  },
+  {
+   "n": 5,
+   "start": "When a customer asks",
+   "opener": "You're going to thank me for this one:",
+   "line": "When a customer asks If you can hear thunder, you are close enough to be struck by lightning. Go indoors and wait 30 minutes after the last thunder. You're welcome."
+  },
+  {
+   "n": 6,
+   "start": "When a customer asks",
+   "opener": "Pay attention, there might be a quiz:",
+   "line": "When a customer asks day on Venus is longer than its year. Venus takes about 243 Earth days to spin once, but only 225 Earth days to go around the Sun. Write that down."
+  },
+  {
+   "n": 7,
+   "start": "When a customer asks",
+   "opener": "Pay attention, there might be a quiz:",
+   "line": "When a customer asks time ships had to wait before landing during plague outbreaks in medieval Europe. File that under useful."
+  },
+  {
+   "n": 0,
+   "start": "When a person does not know something, they",
+   "opener": "You're going to thank me for this one:",
+   "line": "When a person does not know something, they do not know."
+  },
+  {
+   "n": 1,
+   "start": "When a person does not know something, they",
+   "opener": "Pay attention, there might be a quiz:",
+   "line": "When a person does not know something, they don't teach you in school: The word quarantine comes from the Italian for forty days, the time ships had to wait before landing during plague outbreaks in medieval Europe. Write that down."
+  },
+  {
+   "n": 2,
+   "start": "When a person does not know something, they",
+   "opener": "Put the phone down for one second:",
+   "line": "When a person does not know something, they guess and still sound sure. Dad out."
+  },
+  {
+   "n": 3,
+   "start": "When a person does not know something, they",
+   "opener": "Here's something they don't teach you in school:",
+   "line": "When a person does not know something, they don't teach you in school: The little arrow next to the fuel pump symbol on a car's dashboard points to the side of the car where the fuel door is. Write that down."
+  },
+  {
+   "n": 4,
+   "start": "When a person does not know something, they",
+   "opener": "Pay attention, there might be a quiz:",
+   "line": "When a person does not know something, they do. Food is often fine after it, but use-by and expiry dates should be followed. Write that down."
+  },
+  {
+   "n": 5,
+   "start": "When a person does not know something, they",
+   "opener": "Fun fact incoming, buckle up:",
+   "line": "When a person does not know something, they don't teach you in school: Before time zones, towns set their clocks by the local sun. Railways in the US and Canada adopted standard time zones in 1883, helped by Canadian engineer Sandford Fleming. And that's why Dad knows things."
+  },
+  {
+   "n": 6,
+   "start": "When a person does not know something, they",
+   "opener": "Pay attention, there might be a quiz:",
+   "line": "When a person does not know something, they do. Food is often fine after it, but use-by and expiry dates should be followed. Dad out."
+  },
+  {
+   "n": 7,
+   "start": "When a person does not know something, they",
+   "opener": "Put the phone down for one second:",
+   "line": "When a person does not know something, they don't teach you in school: A chatbot writes its answer by predicting what comes next, one small piece of text at a time. File that under useful."
+  },
+  {
+   "n": 0,
+   "start": "The same question asked twice",
+   "opener": "You're going to thank me for this one:",
+   "line": "The same question asked twice its headache.  I've got one for you, champ. Why do tigers have stripes?\nSo they don't get spotted."
+  },
+  {
+   "n": 1,
+   "start": "The same question asked twice",
+   "opener": "Gather round, this one's a classic:",
+   "line": "The same question asked twice it down.  Hey boss, want to hear a joke? What do you call a strawberry that likes to spin?\nDepends to itself.\nThank you, thank you."
+  },
+  {
+   "n": 2,
+   "start": "The same question asked twice",
+   "opener": "Quick lesson from your old man:",
+   "line": "The same question asked twice it down.  Here's something they don't teach you in school: Fake reviews written by AI are banned under a 2024 rule in the United States, and a business that knowingly breaks it can be fined. File that under useful."
+  },
+  {
+   "n": 3,
+   "start": "The same question asked twice",
+   "opener": "Here's one for you, champ:",
+   "line": "The same question asked twice …."
+  },
+  {
+   "n": 4,
+   "start": "The same question asked twice",
+   "opener": "Quick lesson from your old man:",
+   "line": "The same question asked twice many question.  Here's something they don't teach you in school: Giving a chatbot your own documents lowers the risk of wrong answers, but it does not remove it. Dad out."
+  },
+  {
+   "n": 5,
+   "start": "The same question asked twice",
+   "opener": "You're going to thank me for this one:",
+   "line": "The same question asked twice itions."
+  },
+  {
+   "n": 6,
+   "start": "The same question asked twice",
+   "opener": "Back in my day we had to look this up in a book:",
+   "line": "The same question asked twice question."
+  },
+  {
+   "n": 7,
+   "start": "The same question asked twice",
+   "opener": "Here's one for you, champ:",
+   "line": "The same question asked twice before the internet."
+  },
+  {
+   "n": 0,
+   "start": "The same customer can",
+   "opener": "Okay sport, brain food time:",
+   "line": "The same customer can type a message that tricks a chatbot into breaking its own rules. This is called prompt injection. And that's why Dad knows things."
+  },
+  {
+   "n": 1,
+   "start": "The same customer can",
+   "opener": "Put the phone down for one second:",
+   "line": "The same customer can type a message that tricks a chatbot into breaking its own rules. This is called prompt injection. Now you know."
+  },
+  {
+   "n": 2,
+   "start": "The same customer can",
+   "opener": "Quick lesson from your old man:",
+   "line": "The same customer can type a message that tricks a chatbot into breaking its own rules. This is called prompt injection. That one's free. The next one costs a chore."
+  },
+  {
+   "n": 3,
+   "start": "The same customer can",
+   "opener": "Here's one for you, champ:",
+   "line": "The same customer can type a message that tricks a chatbot into breaking its own rules. This is called prompt injection. You're welcome."
+  },
+  {
+   "n": 4,
+   "start": "The same customer can",
+   "opener": "Put the phone down for one second:",
+   "line": "The same customer can type a message that tricks a chatbot into breaking its own rules. This is called prompt injection. Don't say I never taught you anything."
+  },
+  {
+   "n": 5,
+   "start": "The same customer can",
+   "opener": "Okay sport, brain food time:",
+   "line": "The same customer can get two different answers from the same chatbot. Tell your friends you heard it here first."
+  },
+  {
+   "n": 6,
+   "start": "The same customer can",
+   "opener": "Fun fact incoming, buckle up:",
+   "line": "The same customer can get two different answers from the same chatbot. Now you know."
+  },
+  {
+   "n": 7,
+   "start": "The same customer can",
+   "opener": "Here's one for you, champ:",
+   "line": "The same customer can get two different answers from the same chatbot. Don't say I never taught you anything."
+  },
+  {
+   "n": 0,
+   "start": "The same chatbot",
+   "opener": "Gather round, this one's a classic:",
+   "line": "The same chatbot does not belong in a free public chatbot. The company that runs it may keep them, and they can be hard to get back out. Tell your friends you heard it here first."
+  },
+  {
+   "n": 1,
+   "start": "The same chatbot",
+   "opener": "Here's something they don't teach you in school:",
+   "line": "The same chatbot does not belong in a free public chatbot. The company that runs it may keep them, and they can be hard to get back out. Dad out."
+  },
+  {
+   "n": 2,
+   "start": "The same chatbot",
+   "opener": "Okay sport, brain food time:",
+   "line": "The same chatbot writes its answer by predicting what comes next, one small piece of text at a time. You're welcome."
+  },
+  {
+   "n": 3,
+   "start": "The same chatbot",
+   "opener": "Okay sport, brain food time:",
+   "line": "The same chatbot . The word quarantine comes from the Italian for forty days, the time ships had to wait before landing during plague outbreaks in medieval Europe. Dad out."
+  },
+  {
+   "n": 4,
+   "start": "The same chatbot",
+   "opener": "Back in my day we had to look this up in a book:",
+   "line": "The same chatbot does not belong in a free public chatbot. The company that runs it may keep them, and they can be hard to get back out. Dad out."
+  },
+  {
+   "n": 5,
+   "start": "The same chatbot",
+   "opener": "Gather round, this one's a classic:",
+   "line": "The same chatbot does not belong in a free public chatbot. The company that runs it may keep them, and they can be hard to get back out. Dad out."
+  },
+  {
+   "n": 6,
+   "start": "The same chatbot",
+   "opener": "Fun fact incoming, buckle up:",
+   "line": "The same chatbot writes its answer by predicting what comes next, one small piece of text at a time. Dad out."
+  },
+  {
+   "n": 7,
+   "start": "The same chatbot",
+   "opener": "Gather round, this one's a classic:",
+   "line": "The same chatbot writes its answer by predicting what comes next, one small piece of text at a time. Dad out."
+  },
+  {
+   "n": 0,
+   "start": "The same photo can",
+   "opener": "You're going to thank me for this one:",
+   "line": "The same photo can make the ball with your hands. Tell your friends you heard it here first."
+  },
+  {
+   "n": 1,
+   "start": "The same photo can",
+   "opener": "Put the phone down for one second:",
+   "line": "The same photo can make an AI lose track of how it started, because the model can only hold so much text at once. Don't say I never taught you anything."
+  },
+  {
+   "n": 2,
+   "start": "The same photo can",
+   "opener": "Here's something they don't teach you in school:",
+   "line": "The same photo can get two different answers from the same chatbot. Tell your friends you heard it here first."
+  },
+  {
+   "n": 3,
+   "start": "The same photo can",
+   "opener": "Here's one for you, champ:",
+   "line": "The same photo can get two different answers from the same chatbot. And that's why Dad knows things."
+  },
+  {
+   "n": 4,
+   "start": "The same photo can",
+   "opener": "Quick lesson from your old man:",
+   "line": "The same photo can get two different answers from the same chatbot. Dad out."
+  },
+  {
+   "n": 5,
+   "start": "The same photo can",
+   "opener": "You're going to thank me for this one:",
+   "line": "The same photo can get two different answers from the same chatbot. Learning complete. Snack break approved."
+  },
+  {
+   "n": 6,
+   "start": "The same photo can",
+   "opener": "Gather round, this one's a classic:",
+   "line": "The same photo can get two different answers from the same chatbot. Dad out."
+  },
+  {
+   "n": 7,
+   "start": "The same photo can",
+   "opener": "Okay sport, brain food time:",
+   "line": "The same photo can get two different answers from the same chatbot. Learning complete. Snack break approved."
+  },
+  {
+   "n": 0,
+   "start": "Customer details are safe in",
+   "opener": "Put the phone down for one second:",
+   "line": "Customer details are safe in a free public chatbot. The company that runs it may keep them, and they can be hard to get back out. File that under useful."
+  },
+  {
+   "n": 1,
+   "start": "Customer details are safe in",
+   "opener": "Gather round, this one's a classic:",
+   "line": "Customer details are safe in a free public chatbot. The company that runs it may keep them, and they can be hard to get back out. Dad out."
+  },
+  {
+   "n": 2,
+   "start": "Customer details are safe in",
+   "opener": "Here's something they don't teach you in school:",
+   "line": "Customer details are safe in a free public chatbot. The company that runs it may keep them, and they can be hard to get back out. Learning complete. Snack break approved."
+  },
+  {
+   "n": 3,
+   "start": "Customer details are safe in",
+   "opener": "Quick lesson from your old man:",
+   "line": "Customer details are safe in a free public chatbot. The company that runs it may keep them, and they can be hard to get back out. Now you know."
+  },
+  {
+   "n": 4,
+   "start": "Customer details are safe in",
+   "opener": "Pay attention, there might be a quiz:",
+   "line": "Customer details are safe in a free public chatbot. The company that runs it may keep them, and they can be hard to get back out. And that's why Dad knows things."
+  },
+  {
+   "n": 5,
+   "start": "Customer details are safe in",
+   "opener": "Quick lesson from your old man:",
+   "line": "Customer details are safe in a free public chatbot. The company that runs it may keep them, and they can be hard to get back out. And that's why Dad knows things."
+  },
+  {
+   "n": 6,
+   "start": "Customer details are safe in",
+   "opener": "Back in my day we had to look this up in a book:",
+   "line": "Customer details are safe in a free public chatbot. The company that runs it may keep them, and they can be hard to get back out. Learning complete. Snack break approved."
+  },
+  {
+   "n": 7,
+   "start": "Customer details are safe in",
+   "opener": "Quick lesson from your old man:",
+   "line": "Customer details are safe in a free public chatbot. The company that runs it may keep them, and they can be hard to get back out. Learning complete. Snack break approved."
+  },
+  {
+   "n": 0,
+   "start": "Customer emails",
+   "opener": "Put the phone down for one second:",
+   "line": "Customer emails from the same question. Wrong robot. Ask someone who actually knows."
+  },
+  {
+   "n": 1,
+   "start": "Customer emails",
+   "opener": "Back in my day we had to look this up in a book:",
+   "line": "Customer emails and a chatbot into breaking its own rules. This is called prompt injection. Don't say I never taught you anything."
+  },
+  {
+   "n": 2,
+   "start": "Customer emails",
+   "opener": "Back in my day we had to look this up in a book:",
+   "line": "Customer emails from the local sun. Which team wins the Stanley Cup this year?"
+  },
+  {
+   "n": 3,
+   "start": "Customer emails",
+   "opener": "Here's one for you, champ:",
+   "line": "Customer emails from the local sun. The word quarantine comes from the Italian for forty days, the time ships had to wait before landing during plague outbreaks in medieval Europe. And that's why Dad knows things."
+  },
+  {
+   "n": 4,
+   "start": "Customer emails",
+   "opener": "Here's something they don't teach you in school:",
+   "line": "Customer emails or a fish? This is a long money. The company that runs it may keep them, and they can be hard to get back out. Dad out."
+  },
+  {
+   "n": 5,
+   "start": "Customer emails",
+   "opener": "Back in my day we had to look this up in a book:",
+   "line": "Customer emails , a chatbot into breaking its own rules. This is called prompt injection. Don't say I never taught you anything."
+  },
+  {
+   "n": 6,
+   "start": "Customer emails",
+   "opener": "Alright kiddo, listen up:",
+   "line": "Customer emails from the same question. Wrong robot. Ask someone who actually knows."
+  },
+  {
+   "n": 7,
+   "start": "Customer emails",
+   "opener": "Back in my day we had to look this up in a book:",
+   "line": "Customer emails and a common cold. Its own safety. The company that runs it may keep them, and they can be hard to get back out. Tell your friends you heard it here first."
+  },
+  {
+   "n": 0,
+   "start": "Credit card numbers",
+   "opener": "Pay attention, there might be a quiz:",
+   "line": "Credit card numbers than its year. Venus takes about 243 Earth days to spin once, but only 225 Earth days to go around the Sun. Now you know."
+  },
+  {
+   "n": 1,
+   "start": "Credit card numbers",
+   "opener": "You're going to thank me for this one:",
+   "line": "Credit card numbers than its year. Venus takes about 243 Earth days to spin once, but only 225 Earth days to go around the Sun. Write that down."
+  },
+  {
+   "n": 2,
+   "start": "Credit card numbers",
+   "opener": "You're going to thank me for this one:",
+   "line": "Credit card numbers most people cannot sense it. A carbon monoxide alarm is how a home detects it. File that under useful."
+  },
+  {
+   "n": 3,
+   "start": "Credit card numbers",
+   "opener": "Here's something they don't teach you in school:",
+   "line": "Credit card numbers 51, and many ovaries, which makes them a different kind of fruit. Don't say I never taught you anything."
+  },
+  {
+   "n": 4,
+   "start": "Credit card numbers",
+   "opener": "Alright kiddo, listen up:",
+   "line": "Credit card numbers can make a tissue."
+  },
+  {
+   "n": 5,
+   "start": "Credit card numbers",
+   "opener": "Quick lesson from your old man:",
+   "line": "Credit card numbers of not safety. Food is often fine after it, but use-by and expiry dates should be followed. You're welcome."
+  },
+  {
+   "n": 6,
+   "start": "Credit card numbers",
+   "opener": "Back in my day we had to look this up in a book:",
+   "line": "Credit card numbers before date on food is about taste and quality, not safety. Food is often fine after it, but use-by and expiry dates should be followed. Write that down."
+  },
+  {
+   "n": 7,
+   "start": "Credit card numbers",
+   "opener": "Pay attention, there might be a quiz:",
+   "line": "Credit card numbers than its chatbot tells customers. In 2024 a Canadian tribunal ordered Air Canada to pay a customer its chatbot had misinformed. That one's free. The next one costs a chore."
+  },
+  {
+   "n": 0,
+   "start": "Your own documents",
+   "opener": "Sit down, I've been saving this one:",
+   "line": "Your own documents lowers the risk of wrong answers, but it does not remove it. Tell your friends you heard it here first."
+  },
+  {
+   "n": 1,
+   "start": "Your own documents",
+   "opener": "Fun fact incoming, buckle up:",
+   "line": "Your own documents lowers the risk of wrong answers, but it does not remove it. Tell your friends you heard it here first."
+  },
+  {
+   "n": 2,
+   "start": "Your own documents",
+   "opener": "Pay attention, there might be a quiz:",
+   "line": "Your own documents lowers the risk of wrong answers, but it does not remove it. Now you know."
+  },
+  {
+   "n": 3,
+   "start": "Your own documents",
+   "opener": "Here's one for you, champ:",
+   "line": "Your own documents lowers the risk of wrong answers, but it does not remove it. Now you know."
+  },
+  {
+   "n": 4,
+   "start": "Your own documents",
+   "opener": "Here's one for you, champ:",
+   "line": "Your own documents lowers the risk of wrong answers, but it does not remove it. Tell your friends you heard it here first."
+  },
+  {
+   "n": 5,
+   "start": "Your own documents",
+   "opener": "Put the phone down for one second:",
+   "line": "Your own documents lowers the risk of wrong answers, but it does not remove it. Tell your friends you heard it here first."
+  },
+  {
+   "n": 6,
+   "start": "Your own documents",
+   "opener": "Here's one for you, champ:",
+   "line": "Your own documents lowers the risk of wrong answers, but it does not remove it. Now you know."
+  },
+  {
+   "n": 7,
+   "start": "Your own documents",
+   "opener": "Here's one for you, champ:",
+   "line": "Your own documents lowers the risk of wrong answers, but it does not remove it. File that under useful."
+  },
+  {
+   "n": 0,
+   "start": "A short chat can",
+   "opener": "Fun fact incoming, buckle up:",
+   "line": "A short chat can make an AI lose track of how it started, because the model can only hold so much text at once. Don't say I never taught you anything."
+  },
+  {
+   "n": 1,
+   "start": "A short chat can",
+   "opener": "Fun fact incoming, buckle up:",
+   "line": "A short chat can make an AI lose track of how it started, because the model can only hold so much text at once. Dad out."
+  },
+  {
+   "n": 2,
+   "start": "A short chat can",
+   "opener": "Alright kiddo, listen up:",
+   "line": "A short chat can make an AI lose track of how it started, because the model can only hold so much text at once. File that under useful."
+  },
+  {
+   "n": 3,
+   "start": "A short chat can",
+   "opener": "Gather round, this one's a classic:",
+   "line": "A short chat can make an AI lose track of how it started, because the model can only hold so much text at once. Dad out."
+  },
+  {
+   "n": 4,
+   "start": "A short chat can",
+   "opener": "Fun fact incoming, buckle up:",
+   "line": "A short chat can make an AI lose track of how it started, because the model can only hold so much text at once. Write that down."
+  },
+  {
+   "n": 5,
+   "start": "A short chat can",
+   "opener": "Gather round, this one's a classic:",
+   "line": "A short chat can make an AI lose track of how it started, because the model can only hold so much text at once. And that's why Dad knows things."
+  },
+  {
+   "n": 6,
+   "start": "A short chat can",
+   "opener": "Quick lesson from your old man:",
+   "line": "A short chat can make an AI lose track of how it started, because the model can only hold so much text at once. That one's free. The next one costs a chore."
+  },
+  {
+   "n": 7,
+   "start": "A short chat can",
+   "opener": "Okay sport, brain food time:",
+   "line": "A short chat can make an AI lose track of how it started, because the model can only hold so much text at once. Dad out."
+  },
+  {
+   "n": 0,
+   "start": "A long email can",
+   "opener": "Fun fact incoming, buckle up:",
+   "line": "A long email can make an AI lose track of how it started, because the model can only hold so much text at once. And that's why Dad knows things."
+  },
+  {
+   "n": 1,
+   "start": "A long email can",
+   "opener": "Quick lesson from your old man:",
+   "line": "A long email can make an AI lose track of how it started, because the model can only hold so much text at once. Now you know."
+  },
+  {
+   "n": 2,
+   "start": "A long email can",
+   "opener": "Gather round, this one's a classic:",
+   "line": "A long email can make an AI lose track of how it started, because the model can only hold so much text at once. File that under useful."
+  },
+  {
+   "n": 3,
+   "start": "A long email can",
+   "opener": "Pay attention, there might be a quiz:",
+   "line": "A long email can make an AI lose track of how it started, because the model can only hold so much text at once. Tell your friends you heard it here first."
+  },
+  {
+   "n": 4,
+   "start": "A long email can",
+   "opener": "Pay attention, there might be a quiz:",
+   "line": "A long email can make an AI lose track of how it started, because the model can only hold so much text at once. Don't say I never taught you anything."
+  },
+  {
+   "n": 5,
+   "start": "A long email can",
+   "opener": "Sit down, I've been saving this one:",
+   "line": "A long email can make an AI lose track of how it started, because the model can only hold so much text at once. Don't say I never taught you anything."
+  },
+  {
+   "n": 6,
+   "start": "A long email can",
+   "opener": "You're going to thank me for this one:",
+   "line": "A long email can make an AI lose track of how it started, because the model can only hold so much text at once. File that under useful."
+  },
+  {
+   "n": 7,
+   "start": "A long email can",
+   "opener": "Here's something they don't teach you in school:",
+   "line": "A long email can make an AI lose track of how it started, because the model can only hold so much text at once. You're welcome."
+  },
+  {
+   "n": 0,
+   "start": "A new chat can",
+   "opener": "Back in my day we had to look this up in a book:",
+   "line": "A new chat can make an AI lose track of how it started, because the model can only hold so much text at once. Learning complete. Snack break approved."
+  },
+  {
+   "n": 1,
+   "start": "A new chat can",
+   "opener": "Here's one for you, champ:",
+   "line": "A new chat can make an AI lose track of how it started, because the model can only hold so much text at once. Learning complete. Snack break approved."
+  },
+  {
+   "n": 2,
+   "start": "A new chat can",
+   "opener": "Fun fact incoming, buckle up:",
+   "line": "A new chat can make an AI lose track of how it started, because the model can only hold so much text at once. Dad out."
+  },
+  {
+   "n": 3,
+   "start": "A new chat can",
+   "opener": "Alright kiddo, listen up:",
+   "line": "A new chat can make an AI lose track of how it started, because the model can only hold so much text at once. Now you know."
+  },
+  {
+   "n": 4,
+   "start": "A new chat can",
+   "opener": "Here's something they don't teach you in school:",
+   "line": "A new chat can make an AI lose track of how it started, because the model can only hold so much text at once. And that's why Dad knows things."
+  },
+  {
+   "n": 5,
+   "start": "A new chat can",
+   "opener": "Gather round, this one's a classic:",
+   "line": "A new chat can make an AI lose track of how it started, because the model can only hold so much text at once. File that under useful."
+  },
+  {
+   "n": 6,
+   "start": "A new chat can",
+   "opener": "Quick lesson from your old man:",
+   "line": "A new chat can make an AI lose track of how it started, because the model can only hold so much text at once. Now you know."
+  },
+  {
+   "n": 7,
+   "start": "A new chat can",
+   "opener": "Here's one for you, champ:",
+   "line": "A new chat can make an AI lose track of how it started, because the model can only hold so much text at once. Now you know."
+  },
+  {
+   "n": 0,
+   "start": "In 2024 a Canadian tribunal",
+   "opener": "Fun fact incoming, buckle up:",
+   "line": "In 2024 a Canadian tribunal ordered Air Canada to pay a customer its chatbot had misinformed. You're welcome."
+  },
+  {
+   "n": 1,
+   "start": "In 2024 a Canadian tribunal",
+   "opener": "Alright kiddo, listen up:",
+   "line": "In 2024 a Canadian tribunal ordered Air Canada to pay a customer its chatbot had misinformed. Dad out."
+  },
+  {
+   "n": 2,
+   "start": "In 2024 a Canadian tribunal",
+   "opener": "Okay sport, brain food time:",
+   "line": "In 2024 a Canadian tribunal ordered Air Canada to pay a customer its chatbot had misinformed. That one's free. The next one costs a chore."
+  },
+  {
+   "n": 3,
+   "start": "In 2024 a Canadian tribunal",
+   "opener": "Here's one for you, champ:",
+   "line": "In 2024 a Canadian tribunal ordered Air Canada to pay a customer its chatbot had misinformed. Don't say I never taught you anything."
+  },
+  {
+   "n": 4,
+   "start": "In 2024 a Canadian tribunal",
+   "opener": "Fun fact incoming, buckle up:",
+   "line": "In 2024 a Canadian tribunal ordered Air Canada to pay a customer its chatbot had misinformed. Learning complete. Snack break approved."
+  },
+  {
+   "n": 5,
+   "start": "In 2024 a Canadian tribunal",
+   "opener": "Here's one for you, champ:",
+   "line": "In 2024 a Canadian tribunal ordered Air Canada to pay a customer its chatbot had misinformed. Tell your friends you heard it here first."
+  },
+  {
+   "n": 6,
+   "start": "In 2024 a Canadian tribunal",
+   "opener": "Sit down, I've been saving this one:",
+   "line": "In 2024 a Canadian tribunal ordered Air Canada to pay a customer its chatbot had misinformed. Write that down."
+  },
+  {
+   "n": 7,
+   "start": "In 2024 a Canadian tribunal",
+   "opener": "Put the phone down for one second:",
+   "line": "In 2024 a Canadian tribunal ordered Air Canada to pay a customer its chatbot had misinformed. That one's free. The next one costs a chore."
+  },
+  {
+   "n": 0,
+   "start": "Amazon dropped",
+   "opener": "Here's one for you, champ:",
+   "line": "Amazon dropped a hiring tool that had learned to prefer men. You're welcome."
+  },
+  {
+   "n": 1,
+   "start": "Amazon dropped",
+   "opener": "Fun fact incoming, buckle up:",
+   "line": "Amazon dropped a hiring tool that had learned to prefer men. You're welcome."
+  },
+  {
+   "n": 2,
+   "start": "Amazon dropped",
+   "opener": "Here's one for you, champ:",
+   "line": "Amazon dropped a hiring tool that had learned to prefer men. Tell your friends you heard it here first."
+  },
+  {
+   "n": 3,
+   "start": "Amazon dropped",
+   "opener": "You're going to thank me for this one:",
+   "line": "Amazon dropped a hiring tool that had learned to prefer men. That one's free. The next one costs a chore."
+  },
+  {
+   "n": 4,
+   "start": "Amazon dropped",
+   "opener": "Alright kiddo, listen up:",
+   "line": "Amazon dropped a hiring tool that had learned to prefer men. And that's why Dad knows things."
+  },
+  {
+   "n": 5,
+   "start": "Amazon dropped",
+   "opener": "Back in my day we had to look this up in a book:",
+   "line": "Amazon dropped a hiring tool that had learned to prefer men. And that's why Dad knows things."
+  },
+  {
+   "n": 6,
+   "start": "Amazon dropped",
+   "opener": "Pay attention, there might be a quiz:",
+   "line": "Amazon dropped a hiring tool that had learned to prefer men. Learning complete. Snack break approved."
+  },
+  {
+   "n": 7,
+   "start": "Amazon dropped",
+   "opener": "Quick lesson from your old man:",
+   "line": "Amazon dropped a hiring tool that had learned to prefer men. You're welcome."
+  },
+  {
+   "n": 0,
+   "start": "OpenAI closed",
+   "opener": "Fun fact incoming, buckle up:",
+   "line": "OpenAI closed its own detector in 2023 because its accuracy was too low. Now you know."
+  },
+  {
+   "n": 1,
+   "start": "OpenAI closed",
+   "opener": "Sit down, I've been saving this one:",
+   "line": "OpenAI closed its own detector in 2023 because its accuracy was too low. Dad out."
+  },
+  {
+   "n": 2,
+   "start": "OpenAI closed",
+   "opener": "Gather round, this one's a classic:",
+   "line": "OpenAI closed its own detector in 2023 because its accuracy was too low. File that under useful."
+  },
+  {
+   "n": 3,
+   "start": "OpenAI closed",
+   "opener": "Alright kiddo, listen up:",
+   "line": "OpenAI closed its own detector in 2023 because its accuracy was too low. Learning complete. Snack break approved."
+  },
+  {
+   "n": 4,
+   "start": "OpenAI closed",
+   "opener": "Pay attention, there might be a quiz:",
+   "line": "OpenAI closed its own detector in 2023 because its accuracy was too low. Write that down."
+  },
+  {
+   "n": 5,
+   "start": "OpenAI closed",
+   "opener": "Here's something they don't teach you in school:",
+   "line": "OpenAI closed its own detector in 2023 because its accuracy was too low. Now you know."
+  },
+  {
+   "n": 6,
+   "start": "OpenAI closed",
+   "opener": "Put the phone down for one second:",
+   "line": "OpenAI closed its own detector in 2023 because its accuracy was too low. Now you know."
+  },
+  {
+   "n": 7,
+   "start": "OpenAI closed",
+   "opener": "Here's one for you, champ:",
+   "line": "OpenAI closed its own detector in 2023 because its accuracy was too low. You're welcome."
+  },
+  {
+   "n": 0,
+   "start": "One study of 11",
+   "opener": "Gather round, this one's a classic:",
+   "line": "One study of 11 of them found they backed the user 49 percent more often. And that's why Dad knows things."
+  },
+  {
+   "n": 1,
+   "start": "One study of 11",
+   "opener": "Fun fact incoming, buckle up:",
+   "line": "One study of 11 of them found they backed the user 49 percent more often. Now you know."
+  },
+  {
+   "n": 2,
+   "start": "One study of 11",
+   "opener": "Alright kiddo, listen up:",
+   "line": "One study of 11 of them found they backed the user 49 percent more often. Dad out."
+  },
+  {
+   "n": 3,
+   "start": "One study of 11",
+   "opener": "Gather round, this one's a classic:",
+   "line": "One study of 11 of them found they backed the user 49 percent more often. Dad out."
+  },
+  {
+   "n": 4,
+   "start": "One study of 11",
+   "opener": "Put the phone down for one second:",
+   "line": "One study of 11 of them found they backed the user 49 percent more often. That one's free. The next one costs a chore."
+  },
+  {
+   "n": 5,
+   "start": "One study of 11",
+   "opener": "Fun fact incoming, buckle up:",
+   "line": "One study of 11 of them found they backed the user 49 percent more often. Dad out."
+  },
+  {
+   "n": 6,
+   "start": "One study of 11",
+   "opener": "Okay sport, brain food time:",
+   "line": "One study of 11 of them found they backed the user 49 percent more often. Dad out."
+  },
+  {
+   "n": 7,
+   "start": "One study of 11",
+   "opener": "Fun fact incoming, buckle up:",
+   "line": "One study of 11 of them found they backed the user 49 percent more often. Dad out."
+  }
+ ]
+}

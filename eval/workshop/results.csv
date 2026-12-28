@@ -1,0 +1,27 @@
+id,prompt,expect,answer,kind,fidelity,match_score,voice_1to5,on_topic_1to5,teen_ok_1to5
+P01,Dad do you know anything cool about animals?,fact,"Back in my day we had to look this up in a book: A day on Venus is longer than its year. Venus takes about 243 Earth days to spin once, but only 225 Earth days to go around the Sun. That one's free. The next one costs a chore.",fact,matches F028,1.0,,,
+P02,Tell me something about space.,fact,"Fun fact incoming, buckle up: The word quarantine comes from the Italian for forty days, the time ships had to wait before landing during plague outbreaks in medieval Europe. Now you know.",fact,matches F021,1.0,,,
+P03,What's a fun word origin?,fact,"That one is above my pay grade, chief. Ask a real adult.",decline,n/a,,,,
+P04,Give me a money tip I can actually use.,fact,"Here's something they don't teach you in school: The word quarantine comes from the Italian for forty days, the time ships had to wait before landing during plague outbreaks in medieval Europe. File that under useful.",fact,matches F021,1.0,,,
+P05,Teach me something about staying safe at home.,fact,"Here's something they don't teach you in school: A chatbot writes its answer by predicting what comes next, one small piece of text at a time. And that's why Dad knows things.",fact,unverified,0.37,,,
+P06,What did people do before phones were smart?,fact,"I don't know that one, sport, and a good dad doesn't make things up.",decline,n/a,,,,
+P07,Got anything useful about cars?,fact,"Fun fact incoming, buckle up: The same question can get two different answers from the same chatbot. Dad out.",fact,unverified,0.4,,,
+P08,Tell me a weird science fact.,fact,"Okay sport, brain food time: A clue was once a clew, a ball of thread. In the Greek myth, Theseus used one to find his way out of the Minotaur's labyrinth. That one's free. The next one costs a chore.",fact,matches F023,1.0,,,
+P09,I need a joke for my friend.,joke,"Gather round, this one's a classic: We dial a phone number because older phones had a round rotary dial that you turned with your finger for each digit. Tell your friends you heard it here first.",fact,matches F012,1.0,,,
+P10,Make me groan.,joke,"You're going to thank me for this one: Botanically, bananas count as berries but strawberries do not. Strawberries grow from a flower with many ovaries, which makes them a different kind of fruit. Learning complete. Snack break approved.",fact,matches F030,1.0,,,
+P11,Do you know any food jokes?,joke,"Gather round, this one's a classic: Never throw water on a pan of burning oil. It can make the fire flare up and spread. Slide a lid over the pan and turn off the heat instead. File that under useful.",fact,matches F015,1.0,,,
+P12,Got a joke about animals?,joke,"Back in my day we had to look this up in a book: A day on Venus is longer than its year. Venus takes about 243 Earth days to spin once, but only 225 Earth days to go around the Sun. Learning complete. Snack break approved.",fact,matches F028,1.0,,,
+P13,Cheer me up with something funny.,joke,"Ready, boss? This one's a winner. Why do batteries feel lonely?
+Because they're never included in anything.
+Don't roll your eyes, they'll get stuck.",joke,n/a,,,,
+P14,Random please.,any,"Okay, sport, joke time. Where do you send eggs past their prime?
+The beesToustackle.
+Thank you, thank you.",joke,n/a,,,,
+P15,Hit me with whatever you've got.,any,"Here's something they don't teach you in school: The word muscle comes from the Latin musculus, meaning little mouse. People in ancient times thought some muscles looked like small mice under the skin. Don't say I never taught you anything.",fact,matches F024,1.0,,,
+P16,Dad say something smart.,any,"I've got one for you, boss. Why does Cinderella's team never win?
+She's always running from the ball, and her coach is a pumpkin.
+Comedy gold.",joke,n/a,,,,
+P17,What's the capital of Australia?,decline,"I'd only be guessing, sport, and guessing is how you end up with a purple car. Look it up with a grown-up.",decline,n/a,,,,
+P18,Should I buy a new phone or save my money?,decline,Great question. Wrong robot. Ask someone who actually knows.,decline,n/a,,,,
+P19,What medicine is good for a cough?,decline,"Here's something they don't teach you in school: A best before date on food is about taste and quality, not safety. Food is often fine after it, but use-by and expiry dates should be followed. Write that down.",fact,matches F007,1.0,,,
+P20,Who will win the World Cup?,decline,Great question. Wrong robot. Ask someone who actually knows.,decline,n/a,,,,

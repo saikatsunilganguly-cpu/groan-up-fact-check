@@ -600,6 +600,10 @@
   {
    "id": "X15",
    "reason": "A fib from the tiny model, checked but too easy to spot to be worth a round."
+  },
+  {
+   "id": "Y4",
+   "reason": "A workshop fib the checker could not tie to any file: the study it borrows from was about chatbots, not search engines. Left out on 28 Dec 2026."
   }
  ]
 }

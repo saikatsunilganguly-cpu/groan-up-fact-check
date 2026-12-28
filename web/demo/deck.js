@@ -12,13 +12,15 @@
   }
 
   // seen is a Set of round ids from earlier games; they come back only when a pile runs out.
-  function deal(rounds, seen, rand) {
+  // show picks the edition (home or shop) for the facts and fibs; Dad's jokes work in either.
+  function deal(rounds, seen, rand, show) {
     const topics = new Set();
+    const mine = (r) => r.kind === "joke" || !show || r.show === show;
     const draw = (kind) => {
-      const pile = shuffle(rounds.filter((r) => r.kind === kind && !topics.has(r.topic)), rand);
+      const pile = shuffle(rounds.filter((r) => r.kind === kind && mine(r) && !topics.has(r.topic)), rand);
       let pick = pile.find((r) => !seen.has(r.id));
       if (!pick) {
-        rounds.forEach((r) => { if (r.kind === kind) seen.delete(r.id); });
+        rounds.forEach((r) => { if (r.kind === kind && mine(r)) seen.delete(r.id); });
         pick = pile[0];
       }
       topics.add(pick.topic);
