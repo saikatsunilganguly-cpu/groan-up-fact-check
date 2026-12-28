@@ -72,7 +72,7 @@
       <g class="rod l"><line x1="150" y1="178" x2="150" y2="12" stroke="url(#rod)" stroke-width="6" stroke-linecap="round"/><line x1="150" y1="178" x2="150" y2="96" stroke="url(#rod)" stroke-width="9"/><circle cx="150" cy="10" r="8" fill="#d9dadb" stroke="#555" stroke-width="2"/></g>
       <g class="rod r"><line x1="150" y1="178" x2="150" y2="12" stroke="url(#rod)" stroke-width="6" stroke-linecap="round"/><line x1="150" y1="178" x2="150" y2="96" stroke="url(#rod)" stroke-width="9"/><circle cx="150" cy="10" r="8" fill="#d9dadb" stroke="#555" stroke-width="2"/></g>
       <path d="M104 200 Q104 166 150 162 Q196 166 196 200 Z" fill="url(#dome)"/><rect x="138" y="168" width="24" height="8" rx="4" fill="#c33"/>
-    </svg><span class="ear-tag"><b></b> <span></span><small>Wiggle the ears</small></span>`;
+    </svg>`;
     room.appendChild(ears);
     let lean = "shop", geo = null;
     const rods = ears.querySelectorAll(".rod");
@@ -110,8 +110,6 @@
       // The channel the ears are tuned to, and the words on their tag.
       tune(name, number, title) {
         setLean(name);
-        ears.querySelector(".ear-tag b").textContent = number;
-        ears.querySelector(".ear-tag > span").textContent = title;
         ears.setAttribute("aria-label", `Bunny ears: ${number}, ${title}. Wiggle them to change channel.`);
       },
     };

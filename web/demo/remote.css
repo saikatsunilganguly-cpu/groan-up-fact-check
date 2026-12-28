@@ -43,15 +43,6 @@
 .crt .room .ears.wiggle svg { animation: ears-wobble .6s ease-out; }
 @keyframes ears-wobble { 0% { rotate: 0deg; } 20% { rotate: -7deg; } 45% { rotate: 6deg; } 70% { rotate: -3deg; } 100% { rotate: 0deg; } }
 .crt .room .ears:focus-visible { outline: 3px solid var(--yellow); outline-offset: 2px; border-radius: 8px; }
-.crt .room .ear-tag {
-  position: absolute; left: 66%; bottom: 0; white-space: nowrap; text-align: left;
-  font: 700 clamp(.68rem, 1.05vw, .9rem)/1.15 var(--display); color: #1f1b14;
-  background: #f1e6c8; padding: .3em .55em .35em; border-radius: 2px; rotate: -3deg;
-  box-shadow: 0 2px 4px rgba(0,0,0,.45);
-}
-.crt .room .ear-tag b { font: 700 .78em/1 var(--body); letter-spacing: .06em; text-transform: uppercase; color: #a3281f; }
-.crt .room .ear-tag small { display: block; font: 400 .82em/1.2 var(--body); opacity: .75; }
-.playing .crt .room .ear-tag small { display: none; }
 @media (prefers-reduced-motion: reduce) {
   .crt .room .ears .rod { transition: none; }
   .crt .room .ears.wiggle svg { animation: none; }
@@ -64,7 +55,6 @@
   /* The tap target is the base and tag, inside the set; the rods above it only show. */
   .crt .room .ears { aspect-ratio: 3 / 1; }
   .crt .room .ears svg { position: absolute; left: 0; bottom: 0; height: 200%; pointer-events: none; }
-  .crt .room .ear-tag { left: auto; right: 78%; bottom: 4%; rotate: 2deg; }
 }
 @media (max-width: 30rem) and (max-height: 52rem) {
   body:not(.playing) .crt .room { margin-top: -2%; }
@@ -72,7 +62,18 @@
   body:not(.playing) .big small { font-size: .78rem; letter-spacing: .02em; white-space: nowrap; }
   body:not(.playing) .scene { margin-bottom: .75rem; }
 }
-/* On a phone the words sit right above the TV, so the tag hangs on the TV's top edge instead. */
-@media (max-width: 30rem) {
-  .crt .room .ear-tag { bottom: -95%; right: 60%; }
+
+/* The channel on the screen itself: green, glowing, top right, under the glass and its scan lines. */
+.crt .osd {
+  position: absolute; z-index: 2; top: 10.5%; right: 6.5%; text-align: right; line-height: 1;
+  font-family: "Courier New", ui-monospace, monospace; color: #5dff7a; pointer-events: none;
+  text-shadow: 0 0 6px rgba(80,255,120,.9), 3px 3px 0 #021a07, -2px -2px 0 #021a07, 2px -2px 0 #021a07, -2px 2px 0 #021a07, 0 0 22px rgba(0,0,0,.9);
+  transition: opacity .3s;
 }
+.crt .osd b { display: block; font-size: 78px; font-weight: 700; letter-spacing: .04em; }
+.crt .osd span { display: block; margin-top: 8px; font-size: 34px; font-weight: 700; text-transform: uppercase; letter-spacing: .06em; }
+.crt .osd i { display: block; margin-top: 10px; font-size: 27px; font-style: normal; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; opacity: .7; }
+.crt.glitch .osd { animation: osd-pop .34s steps(3) both; }
+@keyframes osd-pop { 0% { opacity: 0; } 40% { opacity: .4; } 100% { opacity: 1; } }
+/* During a game the picture is the show. */
+.playing .crt .osd { opacity: 0; }

@@ -61,6 +61,7 @@
     el.classList.add("film", "crt");
     el.setAttribute("role", "group");
     el.innerHTML = `<div class="room"><div class="screen"><div class="picture"><img alt="" width="1280" height="720"></div>` +
+      `<div class="osd" aria-hidden="true"><b></b><span></span><i>Wiggle the ears &#9650;</i></div>` +
       `<div class="static"></div><div class="tear"></div><div class="glass"></div></div>` +
       `<img class="set" alt=""></div>`;
     keys = null;
@@ -70,6 +71,7 @@
     geo = null;
     keys = root.TvKeys ? root.TvKeys.mount(el, room) : null;
     if (keys && tag) keys.tune(tuned, ...tag);
+    osd();
     fit();
     if (root.ResizeObserver) new ResizeObserver(fit).observe(room); 
     root.addEventListener("resize", fit);
@@ -106,8 +108,9 @@
   function channel(name, label) {
     if (label) tag = label;
     if (keys && tag && CHANNELS[name]) keys.tune(name, ...tag);
-    if (!CHANNELS[name] || name === tuned) return;
+    if (!CHANNELS[name] || name === tuned) { osd(); return; }
     tuned = name;
+    osd();
     if (!box) return;
     flicker();
     load();
@@ -170,6 +173,13 @@
     mark.textContent = text;
     mark.setAttribute("aria-hidden", "true"); // the card or the announcement says it too
     screen.appendChild(mark);
+  }
+  // The channel in green on the screen's top-right corner, like an old set's on-screen display.
+  function osd() {
+    const o = box && box.querySelector(".osd");
+    if (!o || !tag) return;
+    o.querySelector("b").textContent = tag[0].toUpperCase();
+    o.querySelector("span").textContent = tag[1];
   }
   function flicker() {
     if (!box) return;
