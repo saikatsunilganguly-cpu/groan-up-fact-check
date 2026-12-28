@@ -113,3 +113,20 @@ where usgs says "about 9 percent".
 | f042 | F024 | The word muscle comes from the Latin musculus, meaning little mouse. People in ancient times thought some muscles looked like small mice under the skin. | [merriam-webster.com](https://www.merriam-webster.com/dictionary/muscle) · [saturdayeveningpost.com](https://www.saturdayeveningpost.com/2024/07/in-a-word-of-mice-and-muscle/) |
 | f043 | F027 | Flamingos are pink because of their food. The algae and tiny shrimp they eat contain pigments called carotenoids, and without them their feathers fade. | [nationalzoo.si.edu](https://nationalzoo.si.edu/animals/news/why-are-flamingos-pink-and-other-flamingo-facts) · [en.wikipedia.org](https://en.wikipedia.org/wiki/Flamingo) |
 | f044 | F004 | Paying only the minimum on a credit card means interest keeps charging on what is left, so the debt takes longer to clear and costs more overall. | [consumerfinance.gov](https://files.consumerfinance.gov/f/documents/cfpb_adult-fin-ed_paying-more-than-minimum_bookmark.pdf) · [experian.com](https://www.experian.com/blogs/ask-experian/what-happens-if-you-only-pay-the-minimum-amount-due/) |
+
+## The AI at work cards
+
+Six of these make a specific claim about a ruling, a law, a company or a number. One or both
+sources were read on 27 December 2026 and support the card.
+
+| id | What was confirmed | Read |
+|---|---|---|
+| f048 | BC Civil Resolution Tribunal, Moffatt v. Air Canada, 2024: liable for the chatbot's wrong fare information | mccarthy.ca |
+| f051 | Best practice is not to enter personal information; it is hard to control and may be impossible to remove | oaic.gov.au |
+| f052 | Closed July 2023 for low accuracy; it flagged human writing as AI 9% of the time | techcrunch.com, technology.inquirer.net |
+| f053 | The rule names AI-generated fake reviews; penalties are for knowing violators | ftc.gov |
+| f054 | Learned from ten years of resumes, mostly from men; the tool was dropped | euronews.com |
+| f055 | 11 models tested; 49 percent on average (the same article gives 48 for one set of advice questions) | scientificamerican.com |
+
+f034 (thunder, 30 minutes) and f037 (stop, drop and roll) were read again the same day and still match.
+The general AI cards (f045, f046, f047, f049, f050, f056) were not re-read in this pass.
