@@ -103,6 +103,7 @@ CATEGORY_LABELS = {
     "word_origins": ["words", "where words come from", "word history", "language"],
     "animal_oddities": ["animals", "weird animals", "nature", "creatures"],
     "science_and_space": ["science", "space", "the planets", "how the world works"],
+    "ai_at_work": ["AI", "chatbots", "AI at work", "running the shop"],
 }
 
 FACT_PROMPTS = [
