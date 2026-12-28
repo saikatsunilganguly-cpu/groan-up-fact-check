@@ -434,6 +434,142 @@
    "status": "refused",
    "found": [],
    "considered": ["f043", "f004", "f017"]
+  },
+  {
+   "id": "W01",
+   "sent": "A chatbot writes its answer by predicting what comes next, one small piece of text at a time.",
+   "at": "2026-12-28T03:02:19Z",
+   "status": "verified",
+   "found": ["f045"],
+   "considered": []
+  },
+  {
+   "id": "W02",
+   "sent": "When a chatbot does not know something, it may guess and still sound sure.",
+   "at": "2026-12-28T03:02:21Z",
+   "status": "verified",
+   "found": ["f046"],
+   "considered": []
+  },
+  {
+   "id": "W03",
+   "sent": "The same question can get two different answers from the same chatbot.",
+   "at": "2026-12-28T03:02:23Z",
+   "status": "verified",
+   "found": ["f047"],
+   "considered": []
+  },
+  {
+   "id": "W04",
+   "sent": "A company can be held responsible for what its chatbot tells customers.",
+   "at": "2026-12-28T03:02:26Z",
+   "status": "verified",
+   "found": ["f048"],
+   "considered": []
+  },
+  {
+   "id": "W05",
+   "sent": "Giving a chatbot your own documents lowers the risk of wrong answers, but it does not remove it.",
+   "at": "2026-12-28T03:02:28Z",
+   "status": "verified",
+   "found": ["f049"],
+   "considered": []
+  },
+  {
+   "id": "W06",
+   "sent": "A customer can type a message that tricks a chatbot into breaking its own rules.",
+   "at": "2026-12-28T03:02:31Z",
+   "status": "verified",
+   "found": ["f050"],
+   "considered": []
+  },
+  {
+   "id": "W07",
+   "sent": "Customer details do not belong in a free public chatbot.",
+   "at": "2026-12-28T03:02:33Z",
+   "status": "verified",
+   "found": ["f051"],
+   "considered": []
+  },
+  {
+   "id": "W08",
+   "sent": "An AI detector can mistake a person's writing for a bot's.",
+   "at": "2026-12-28T03:02:36Z",
+   "status": "verified",
+   "found": ["f052"],
+   "considered": []
+  },
+  {
+   "id": "W09",
+   "sent": "Fake reviews written by AI are banned under a 2024 rule in the United States, and a business that knowingly breaks it can be fined.",
+   "at": "2026-12-28T03:02:38Z",
+   "status": "verified",
+   "found": ["f053"],
+   "considered": []
+  },
+  {
+   "id": "W10",
+   "sent": "An AI trained on old decisions can copy the unfairness in them.",
+   "at": "2026-12-28T03:02:41Z",
+   "status": "verified",
+   "found": ["f054"],
+   "considered": []
+  },
+  {
+   "id": "W11",
+   "sent": "Chatbots agree with you more than people do.",
+   "at": "2026-12-28T03:04:11Z",
+   "status": "verified",
+   "found": ["f055"],
+   "considered": []
+  },
+  {
+   "id": "W12",
+   "sent": "A long chat can make an AI lose track of how it started, because the model can only hold so much text at once.",
+   "at": "2026-12-28T03:04:13Z",
+   "status": "verified",
+   "found": ["f056"],
+   "considered": []
+  },
+  {
+   "id": "Y1",
+   "sent": "A company cannot be held responsible for what its chatbot tells customers.",
+   "at": "2026-12-28T03:04:15Z",
+   "status": "verified",
+   "found": ["f048"],
+   "considered": []
+  },
+  {
+   "id": "Y2",
+   "sent": "Customer details are safe in a free public chatbot.",
+   "at": "2026-12-28T03:04:18Z",
+   "status": "verified",
+   "found": ["f051"],
+   "considered": []
+  },
+  {
+   "id": "Y3",
+   "sent": "A chatbot never writes its answer by predicting what comes next, one small piece of text at a time.",
+   "at": "2026-12-28T03:04:20Z",
+   "status": "verified",
+   "found": ["f045"],
+   "considered": []
+  },
+  {
+   "id": "Y4",
+   "sent": "Search engines agree with you more than people do.",
+   "at": "2026-12-28T03:04:23Z",
+   "status": "refused",
+   "found": [],
+   "considered": []
+  },
+  {
+   "id": "Y5",
+   "sent": "A short chat can make an AI lose track of how it started, because the model can only hold so much text at once.",
+   "at": "2026-12-28T03:04:26Z",
+   "status": "verified",
+   "found": ["f056"],
+   "considered": []
   }
  ],
  "left_out": [
