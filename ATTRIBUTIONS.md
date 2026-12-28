@@ -16,7 +16,7 @@ Every dataset, library and tool this project uses, with its licence. Kept up to 
 | Kokoro-82M text-to-speech, voice `am_michael` | https://huggingface.co/hexgrad/Kokoro-82M | Apache 2.0 | Earlier Dad audio for items not yet re-voiced (`voice/make_audio.py`); not drawn by the demo |
 | FLUX.1 Kontext [dev] | https://huggingface.co/black-forest-labs/FLUX.1-Kontext-dev | FLUX.1 [dev] Non-Commercial License | First pictures of the cast together (`art/`), which the scene picture was edited from |
 | Google Flow: Nano Banana 3 and Veo 3.1 Lite | https://flow.google.com | Google terms; free daily credits; clips carry an invisible SynthID mark | The scene picture (`web/demo/video/hub.webp`) and the storm sound (`web/demo/audio/storm/*.mp3`, cut from one clip's own audio), clips (`web/demo/video/*.mp4`), and the TV room (`web/demo/set/*.webp`) |
-| ElevenLabs voices Emmaline (Nova) and Valf (Leo) | https://elevenlabs.io | ElevenLabs terms, free plan | Kid reaction clips on the demo page (`web/demo/audio/kids/`) |
+| ElevenLabs voices Emmaline (Nova) and Valf (Leo) | https://elevenlabs.io | ElevenLabs terms, free plan | Kid reaction clips on the demo page (`web/demo/audio/kids/`) and Nova's lines on Ask Nova (`web/demo/audio/nova/`) |
 | espeak-ng | https://github.com/espeak-ng/espeak-ng | GPL-3.0 (used as a tool, not shipped) | Pronunciation fallback used by Kokoro |
 | FFmpeg | https://ffmpeg.org | LGPL/GPL (used as a tool, not shipped) | WAV to MP3 conversion |
 | Bricolage Grotesque and Atkinson Hyperlegible fonts | https://fonts.google.com | SIL Open Font License | Front page type, self-hosted in `web/demo/fonts/` (from the @fontsource packages) |

@@ -202,3 +202,14 @@ def test_a_shared_link_has_a_preview_picture_that_exists():
     image = re.search(r'property="og:image" content="https://[^/"]+(/[^"]+)"', page).group(1)
     reply = client.get(image)
     assert reply.status_code == 200 and reply.headers["content-type"] == "image/jpeg"
+
+
+def test_every_nova_line_has_its_recording():
+    web = JOKES.parent.parent / "web"
+    script = (web / "app.js").read_text(encoding="utf-8")
+    script = script[script.index("const NOVA"):script.index("};", script.index("const NOVA"))]
+    expected = set()
+    for mood, lines in re.findall(r"^  (\w+): \{.*?lines: \[(.*?)\] \}", script, re.M):
+        expected |= {f"{mood}_{n}.mp3" for n in range(1, len(re.findall(r'"[^"]+"', lines)) + 1)}
+    assert len(expected) == 13
+    assert {p.name for p in (web / "demo/audio/nova").iterdir()} == expected

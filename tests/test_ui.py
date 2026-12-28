@@ -275,7 +275,7 @@ def test_nova_reacts_and_speaks_on_her_own_page(open_page, fake_client):
     page = open_page(fake_client(), width=1366)
     caption = page.locator("#scene .caption")
     clip = page.locator("#scene video.on").first
-    expect(caption).to_have_text("Okay, try me. No file, no answer.")
+    expect(caption).to_have_text("Okay, try me. No file, no answer!")
     ask(page, "Do octopuses have hearts?")
     expect(caption).to_contain_text("Hang on!")
     expect(clip).to_have_attribute("data-clip", "check")
@@ -288,6 +288,18 @@ def test_nova_reacts_and_speaks_on_her_own_page(open_page, fake_client):
     expect(page.locator('#scene video.on[data-clip="laugh"]')).to_have_count(1)
     box, screen = caption.locator("span").bounding_box(), page.locator("#scene .screen").bounding_box()
     assert box["x"] >= screen["x"] and box["x"] + box["width"] <= screen["x"] + screen["width"]
+
+
+def test_nova_says_her_lines_aloud_until_the_set_is_off(open_page, fake_client):
+    page = open_page(fake_client(), width=1366)
+    page.click("#question")
+    assert page.evaluate("voice.src").endswith("/audio/nova/hello_1.mp3")
+    ask(page, "Do octopuses have hearts?")
+    assert page.evaluate("voice.src").endswith("/audio/nova/check_1.mp3")
+    expect(page.locator("#stamp")).to_have_text("File found")
+    page.wait_for_function("voice.src.endsWith('/audio/nova/verified_1.mp3') && voice.currentTime > 0")
+    page.click('.keys [data-key="power"]')
+    assert page.evaluate("voice.muted")
 
 
 def test_nova_never_says_a_question_was_right(open_page, fake_client):

@@ -7,22 +7,25 @@ const STAMPS = {
   refused: "Not on file",
 };
 const SEARCH_MS = 900; // long enough for the card shuffle to read as a search
-// What Nova does and says. She never says "you're right": a file on the topic can also prove you wrong.
+// What Nova does and says. Each line is also a recording: /audio/nova/<mood>_<number>.mp3.
+// She never says "you're right": a file on the topic can also prove you wrong.
 const NOVA = {
-  hello: { lines: ["Okay, try me. No file, no answer."] },
-  check: { lines: ["Ooh, good one. Hang on!", "Let me look. Nobody touch my tablet."] },
-  verified: { clip: "amazed", lines: ["Got one! Read it before you celebrate.", "Ha! It's in here. Two sources and everything."] },
+  hello: { lines: ["Okay, try me. No file, no answer!"] },
+  check: { lines: ["Ooh, good one! Hang on!", "Let me look. Nobody touch my tablet."] },
+  verified: { clip: "amazed", lines: ["Got one! Read it before you celebrate.", "Ha! It's in here! Two sources and everything!"] },
   partial: { clip: "wait", lines: ["I've got half of that. Half!"] },
   lead: { clip: "wait", lines: ["Something turned up, but nobody's checked it."] },
-  refused: { clip: "wait", lines: ["Nope. Not in my files. And I don't guess. That's Dad's job.", "Nothing. Zip. Ask me something weirder."] },
+  refused: { clip: "wait", lines: ["Nope. Not in my files. And I don't guess. That's Dad's job.", "Nothing. Zip. Ask me something weirder!"] },
   joke: { clip: "cringe", lines: ["Dad wrote this next bit. I am so sorry."] },
-  groan: { clip: "groan", lines: ["Ugh! Don't encourage him."] },
-  laugh: { clip: "laugh", lines: ["Okay, fine. That one got me."] },
+  groan: { clip: "groan", lines: ["Ugh! Don't encourage him!"] },
+  laugh: { clip: "laugh", lines: ["Okay, fine! That one got me!"] },
   error: { clip: "cringe", lines: ["My tablet froze. Try that again?"] },
 };
 const TIMEOUT_MS = 30000;
 
 const scene = window.GroanScene;
+const voice = new Audio(); // reused for every line: phones only allow sound from an element a tap started
+document.addEventListener("tv", (e) => { voice.muted = !e.detail.power; }); // a set that is switched off is quiet
 scene.mount($("scene"));
 $("scene").setAttribute("aria-label", "Nova, in a yellow hoodie, on an old television.");
 const system = window.matchMedia("(prefers-reduced-motion: reduce)");
@@ -44,15 +47,21 @@ $("motion").addEventListener("click", () => {
 system.addEventListener("change", applyMotion);
 applyMotion();
 
-function nova(mood) {
+const said = {};
+function nova(mood, aloud = true) {
   const { clip, lines } = NOVA[mood];
-  const line = lines[0];
-  lines.push(lines.shift()); // the other one next time
+  const i = (said[mood] ?? -1) + 1 < lines.length ? (said[mood] ?? -1) + 1 : 0; // the other one next time
+  said[mood] = i;
   if (clip) scene.react(clip);
-  scene.caption(line);
-  return line;
+  scene.caption(lines[i]);
+  if (aloud) {
+    voice.src = `/audio/nova/${mood}_${i + 1}.mp3`;
+    voice.play().catch(() => {}); // no sound: the caption still says it
+  }
+  return lines[i];
 }
-nova("hello");
+nova("hello", false); // nobody asked for sound yet, so she says it when they tap the question box
+$("question").addEventListener("click", () => nova("hello"), { once: true });
 
 const wait = (ms) => new Promise((done) => setTimeout(done, ms));
 const el = (tag, text) => Object.assign(document.createElement(tag), { textContent: text });
