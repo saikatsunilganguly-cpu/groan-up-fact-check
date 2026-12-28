@@ -3,8 +3,8 @@
  "run": "Kaggle notebookf053eb51a9, version 'Workshop edition: 43 facts', 27 Dec 2026, repo commit 1b67e8c, temperature 0.8, seed 7",
  "review": {
   "drafted_by": "AI-assisted draft, 2026-12-28",
-  "approved_by": null,
-  "note": "The project owner signs off that every line is false and suitable for teens before it goes in the game."
+  "approved_by": "Saikat Ganguly, 2026-12-28",
+  "note": "The project owner signed off that every line is false and suitable for teens."
  },
  "fibs": [
   {
