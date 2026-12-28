@@ -9,7 +9,7 @@
   // Where the bunny ears stand on the TV's top, in the render's pixels: x is the middle, y the top edge, w their spread.
   const EARS = {
     "set/wide.webp": { x: 1490, y: 314, w: 420 },
-    "set/room.webp": { x: 610, y: 66, w: 520 },
+    "set/room.webp": { x: 1070, y: 40, w: 290 },
   };
   // How the rods lean on each channel, in degrees from upright: left rod, right rod.
   const LEAN = { shop: [-38, 30], home: [-22, 46] };

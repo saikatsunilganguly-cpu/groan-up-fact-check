@@ -56,29 +56,23 @@
   .crt .room .ears .rod { transition: none; }
   .crt .room .ears.wiggle svg { animation: none; }
 }
-/* In the close-up the TV's top is at the edge of the picture, so before a game the ears lean out wide
-   and poke just past the top of the set. During a game the set is trimmed and they step out of the way. */
+/* In the close-up the TV's top is at the edge of the picture, so before a game the set shows a little more
+   above the TV and the ears poke just past it. During a game the set is trimmed and they step out of the way. */
 @media not ((min-width: 62rem) and (min-height: 38rem)) {
   body:not(.playing) #scene.crt { overflow: visible; clip-path: inset(-3rem 0 0 0 round 0 0 18px 18px); }
-  .crt .room .ears .rod.l { transform: rotate(-72deg) !important; }
-  .crt .room .ears .rod.r { transform: rotate(68deg) !important; }
-  .crt .room .ears.home .rod.l { transform: rotate(-62deg) !important; }
-  .crt .room .ears.home .rod.r { transform: rotate(76deg) !important; }
   .playing .crt .room .ears { visibility: hidden; }
   /* The tap target is the base and tag, inside the set; the rods above it only show. */
   .crt .room .ears { aspect-ratio: 3 / 1; }
   .crt .room .ears svg { position: absolute; left: 0; bottom: 0; height: 200%; pointer-events: none; }
+  .crt .room .ear-tag { left: auto; right: 78%; bottom: 4%; rotate: 2deg; }
 }
-/* A short phone trims the set's top (crt.css), so the ears stand on the trimmed edge instead. */
 @media (max-width: 30rem) and (max-height: 52rem) {
-  body:not(.playing) .crt .room .ears { top: 15.5% !important; }
+  body:not(.playing) .crt .room { margin-top: -2%; }
+  body:not(.playing) header { padding-top: 1rem; }
+  body:not(.playing) .big small { font-size: .78rem; letter-spacing: .02em; white-space: nowrap; }
+  body:not(.playing) .scene { margin-bottom: .75rem; }
 }
-/* A tablet shows the whole TV top right under the words, so the ears are smaller and lie flatter. */
-@media (min-width: 30.01rem) and (max-width: 61.99rem), (min-width: 62rem) and (max-height: 37.99rem) {
-  body:not(.playing) .crt .room .ears { width: 27% !important; }
-  .crt .room .ear-tag { left: 96%; bottom: 8%; }
-  .crt .room .ears .rod.l { transform: rotate(-78deg) !important; }
-  .crt .room .ears .rod.r { transform: rotate(76deg) !important; }
-  .crt .room .ears.home .rod.l { transform: rotate(-70deg) !important; }
-  .crt .room .ears.home .rod.r { transform: rotate(82deg) !important; }
+/* On a phone the words sit right above the TV, so the tag hangs on the TV's top edge instead. */
+@media (max-width: 30rem) {
+  .crt .room .ear-tag { bottom: -95%; right: 60%; }
 }
