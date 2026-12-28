@@ -14,7 +14,7 @@ AI sounds just as sure when it is wrong. Here you can watch it happen, and see w
 - **An AI that gets things wrong.** A 13.7-million-parameter model trained from scratch on 31 facts.
   Give it a sentence start it knows and it finishes it word for word. Give it one it doesn't and it
   puts a real fact on the wrong thing: *"The word homework comes from ... a Czech word for forced labour."*
-- **An AI that is not allowed to guess.** A fact checker that answers only from a file of 43 facts, two
+- **An AI that is not allowed to guess.** A fact checker that answers only from a file of 55 facts, two
   sources each, or says it can't.
 - **A person in between.** Every fib is reviewed as false and suitable for teens before it goes in.
 

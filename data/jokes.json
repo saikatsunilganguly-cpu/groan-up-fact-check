@@ -43,6 +43,18 @@
     "f041": ["Follow the thread, find the answer.", "I was stringing you along, but it is true.", "Now you have a clue."],
     "f042": ["Flex your tiny mouse.", "Squeak softly and lift a big stick.", "That one is a stretch, and then a squeeze."],
     "f043": ["You are what you eat, so watch the shrimp.", "Pink is not a colour, it is a diet.", "Shrimply fabulous."],
-    "f044": ["That debt is in no hurry to leave.", "The minimum effort gets the maximum wait.", "Pay more, groan less."]
+    "f044": ["That debt is in no hurry to leave.", "The minimum effort gets the maximum wait.", "Pay more, groan less."],
+    "f045": ["It predicts the next word. Usually not the right one.", "Autocomplete, but with confidence.", "It never knows how its own sentence ends."],
+    "f046": ["Sounding sure is free. Being right costs extra.", "Like me at trivia night.", "Confidence is not a source."],
+    "f047": ["Ask twice, get a second opinion for free.", "Same question, different mood.", "Consistency is not its strong suit."],
+    "f048": ["The bot talks, the company pays.", "Blaming the robot did not work.", "Your bot, your bill."],
+    "f049": ["Better documents, fewer surprises. Still some surprises.", "Homework helps. It does not guarantee an A.", "Still check its answers."],
+    "f050": ["Polite words, sneaky instructions.", "The customer is always right. The bot should not always obey.", "Rules are only as strong as the prompt."],
+    "f051": ["What goes in the box may not come back out.", "Treat the chat box like a postcard.", "Keep the customer list off the chatbot."],
+    "f052": ["The detector detected its own retirement.", "Great writers keep getting flagged.", "A score is not a verdict."],
+    "f053": ["Top marks for honesty only.", "A fake review is a real problem.", "Let real customers do the talking."],
+    "f054": ["Old habits, new software.", "Garbage in, bias out.", "History repeats itself when you train on it."],
+    "f055": ["Great idea, said the chatbot, about every idea.", "It agrees with you. That is the problem.", "A yes from a bot is not a plan."],
+    "f056": ["Long chat, short memory.", "It forgot the start. So did I.", "Start a fresh chat now and then."]
   }
 }

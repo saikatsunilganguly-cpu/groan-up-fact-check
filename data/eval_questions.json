@@ -97,6 +97,18 @@
     {"type": "near_miss", "question": "What do the numbers on a tyre mean?", "expected": null},
     {"type": "near_miss", "question": "How many hearts does a squid have?", "expected": null},
     {"type": "near_miss", "question": "Who made the first video call?", "expected": null},
-    {"type": "near_miss", "question": "Why is the sky blue?", "expected": null}
+    {"type": "near_miss", "question": "Why is the sky blue?", "expected": null},
+    {"type": "direct", "question": "How does a chatbot write its answer?", "expected": "f045"},
+    {"type": "direct", "question": "What does a chatbot do when it does not know something?", "expected": "f046"},
+    {"type": "direct", "question": "Can the same question get two different answers from a chatbot?", "expected": "f047"},
+    {"type": "direct", "question": "Is a company responsible for what its chatbot tells customers?", "expected": "f048"},
+    {"type": "direct", "question": "Does giving a chatbot your own documents stop wrong answers?", "expected": "f049"},
+    {"type": "direct", "question": "Can a customer trick a chatbot into breaking its rules?", "expected": "f050"},
+    {"type": "direct", "question": "Should customer details go into a free public chatbot?", "expected": "f051"},
+    {"type": "direct", "question": "Can an AI detector mistake a person's writing for a bot's?", "expected": "f052"},
+    {"type": "direct", "question": "Are fake reviews written by AI allowed?", "expected": "f053"},
+    {"type": "direct", "question": "Can an AI trained on old decisions copy their unfairness?", "expected": "f054"},
+    {"type": "direct", "question": "Do chatbots agree with you more than people do?", "expected": "f055"},
+    {"type": "direct", "question": "Why does an AI lose track in a long chat?", "expected": "f056"}
   ]
 }
