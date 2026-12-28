@@ -46,10 +46,26 @@ def test_misleading_and_out_of_scope_questions_are_refused(fake_client, question
     assert data["status"] == "refused" and data["facts"] == []
 
 
-def test_question_with_no_matching_file_never_calls_the_model(fake_client):
+@pytest.mark.parametrize("question", ["???", "what is it"])
+def test_question_with_no_usable_words_never_calls_the_model(fake_client, question):
     client = fake_client()
-    ask(serve(client), "What is the capital of Atlantis?")
+    assert ask(serve(client), question).json()["status"] == "refused"
     assert client.calls == 0
+
+
+def test_reworded_question_reaches_its_fact(fake_client):
+    """No word in common with the Jupiter fact, so word matching used to refuse it."""
+    client = fake_client("Jupiter takes that prize [f014].")
+    data = ask(serve(client), "What's the biggest world orbiting our star?").json()
+    assert client.calls == 1
+    assert data["status"] == "verified" and [f["id"] for f in data["facts"]] == ["f014"]
+
+
+def test_page_is_told_what_was_read(fake_client):
+    checked = ask(serve(fake_client())).json()
+    assert checked["read"] == len(load_facts()) and checked["pulled"] == []
+    practice = ask(serve()).json()
+    assert practice["read"] == 0 and practice["pulled"][0]["id"] == "f002"
 
 
 def test_practice_mode_gives_unchecked_leads():

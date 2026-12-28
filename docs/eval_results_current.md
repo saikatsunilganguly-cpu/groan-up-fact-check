@@ -1,5 +1,8 @@
 # Evaluation results (43-fact version)
 
+Recorded before the model was given every fact (27 Dec 2026), when word matching chose up to three.
+Running `python src/evaluate.py --online` replaces this file.
+
 Questions: 63
 Retrieval check: 56/63 = 89%
 Answer check (cites the right fact, or refuses when it should): 63/63 = 100%

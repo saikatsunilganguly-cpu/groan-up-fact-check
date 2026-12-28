@@ -100,7 +100,9 @@ async function render(data) {
   }
   // The typed copy is hidden from screen readers; the links must not be.
   $("facts").removeAttribute("aria-hidden");
-  if (data.pulled.length) {
+  if (data.read) {
+    $("pulled").textContent = `Files read: all ${data.read}`;
+  } else if (data.pulled.length) {
     $("pulled").textContent = "Files pulled: " + data.pulled.map((f) => `${f.id} (${f.category})`).join(", ");
   }
   $("stamp").className = data.status;

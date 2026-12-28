@@ -22,7 +22,7 @@ from fastapi.responses import FileResponse
 from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel, Field
 
-from fact_checker import Answer, FactChecker, retrieve
+from fact_checker import Answer, FactChecker, retrieve, worth_asking
 
 ROOT = Path(__file__).resolve().parent.parent
 WEB = ROOT / "web"
@@ -127,7 +127,7 @@ def create_app(checker: FactChecker | None = None, limits: Limits | None = None,
             if key in cache:
                 cache.move_to_end(key)
                 return cache[key], ""
-        if not checker.online or not retrieve(question, checker.facts):
+        if not checker.online or not worth_asking(question):
             return checker.answer(question), ""  # costs nothing
         if not limits.take_model_call():
             return offline.answer(question), "Nova has used up today's budget."
@@ -157,7 +157,9 @@ def create_app(checker: FactChecker | None = None, limits: Limits | None = None,
             "status": status_of(answer),
             "facts": [{k: f[k] for k in ("id", "text", "sources")} for f in shown],
             "joke": random.choice(jokes[shown[0]["id"]]) if shown and answer.verified else None,
-            "pulled": [{"id": f["id"], "category": f["category"]} for f in retrieve(question, checker.facts)],
+            # The model reads every file. Word matches are only what offline mode went on.
+            "read": len(facts) if answer.mode == "model" else 0,
+            "pulled": [] if answer.mode == "model" else [{"id": f["id"], "category": f["category"]} for f in retrieve(question, checker.facts)],
             "note": note,
         }
 

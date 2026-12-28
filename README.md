@@ -46,19 +46,19 @@ These are small sets, run once. The saved answers are in `eval/tiny_model/` and 
 
 ## How the fact checker works
 
-1. It finds up to three facts that share words with your question. If none do, it says no without
-   calling a model.
+1. It gives the model your question and every fact on the list. The list is short enough to send
+   whole, so an unusual wording can't hide the right fact.
 2. A hosted model (GLM-5.4 on [Nebius Token Factory](https://tokenfactory.nebius.com/)) picks the
    fact that answers, or refuses.
-3. The reply is checked: it must cite one of those facts, and it may not add a number.
+3. The reply is checked: it must cite one to three real facts, and it may not add a number.
 4. The page shows the fact list's own wording, its sources and a punchline. The model's words are
    not shown on the web page.
 
 Limits keep the bill small: a daily cap on model calls, a per-visitor rate limit and a cache of
 repeat questions. They are held in memory and reset on restart.
 
-It can still be wrong. The model can pick a fact that does not answer the question, and word
-matching misses rewordings.
+It can still be wrong: the model can pick a fact that does not answer the question. Without a key,
+practice mode falls back to word matching, which misses most rewordings.
 
 ## The tiny model
 
@@ -73,9 +73,14 @@ Code and notebook are in [model/](model/); the checkpoint and tokenizer are not 
 | 20 facts | Live model, 40 questions ([details](docs/eval_results.md)) | 40/40 |
 | 43 facts | Live model, 63 questions ([details](docs/eval_results_current.md)) | 63/63 |
 | 43 facts | Word matching only, same questions | 56/63 |
+| 43 facts | Word matching only, 21 reworded questions | 7/21 |
+| 43 facts | Live model given every fact, 92 questions | not run yet |
 
-Word matching misses 7 questions on its own, all ones the facts cannot answer: it finds a related
-fact, and the model then refuses. These are small test sets written by the project, run once, so a
+Both live results are from the earlier version, where word matching picked up to three facts for the
+model. Its 63 questions mostly reused the facts' own words. The 21 reworded ones, such as "What's the
+biggest world orbiting our star?", showed the gap: the right fact came first 7 times. The model now
+reads the whole list. Eight near misses, such as "What is the smallest planet?", check that it still
+refuses. These are small test sets written by the project, run once, so a
 full score is not a measure of accuracy in general.
 
 ## Run it
@@ -90,7 +95,7 @@ python src/evaluate.py                 # word matching only, free
 
 Without a key, `/check` runs in practice mode and marks answers as unchecked. For live answers set
 `NEBIUS_API_KEY` as an environment variable (see [.env.example](.env.example)). Never put a key in
-a file that gets committed. `python src/evaluate.py --online --max-requests 70` uses paid credits.
+a file that gets committed. `python src/evaluate.py --online` uses paid credits.
 
 To deploy, create a Render Blueprint from this repository (`render.yaml` and `Dockerfile` are
 included) and enter `NEBIUS_API_KEY` in the Render dashboard.
