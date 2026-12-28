@@ -11,6 +11,11 @@
     "set/wide.webp": { x: 1490, y: 314, w: 420 },
     "set/room.webp": { x: 1070, y: 40, w: 290 },
   };
+  // The post-it on the TV's side, in the render's pixels: its middle.
+  const NOTE = {
+    "set/wide.webp": { x: 1835, y: 540, w: 150 },
+    "set/room.webp": { x: 1285, y: 470, w: 175 },
+  };
   // How the rods lean on each channel, in degrees from upright: left rod, right rod.
   const LEAN = { shop: [-38, 30], home: [-22, 46] };
   const COLOURS = ["colour", "bw", "sepia"];
@@ -81,16 +86,34 @@
       ears.classList.toggle("home", name === "home");
       rods.forEach((g, i) => { g.style.transform = `rotate(${LEAN[name][i]}deg)`; });
     }
-    ears.addEventListener("click", () => {
+    // Smacking the TV (its cabinet, the post-it, or the ears) changes the channel: the set shakes and the ears swing.
+    const note = document.createElement("button");
+    note.type = "button";
+    note.className = "smack";
+    note.id = "smack";
+    note.textContent = "Smack the TV to change the channel";
+    room.appendChild(note);
+    function smack() {
       ears.classList.remove("wiggle");
+      room.classList.remove("smacked");
       void ears.offsetWidth; // restart the swing
       ears.classList.add("wiggle");
+      room.classList.add("smacked");
       document.dispatchEvent(new CustomEvent("ears"));
+    }
+    ears.addEventListener("click", smack);
+    note.addEventListener("click", smack);
+    room.addEventListener("click", (e) => {
+      if (!e.target.closest(".screen") || document.body.classList.contains("playing")) return;
+      smack();
     });
+    room.addEventListener("animationend", (e) => { if (e.target === room) room.classList.remove("smacked"); });
     ears.addEventListener("animationend", () => ears.classList.remove("wiggle"));
     setLean(lean);
     function placeEars() {
       if (!geo) return;
+      const n = NOTE[geo.src];
+      Object.assign(note.style, { left: `${(n.x / geo.w) * 100}%`, top: `${(n.y / geo.h) * 100}%`, width: `${(n.w / geo.w) * 100}%` });
       const e = EARS[geo.src];
       Object.assign(ears.style, {
         left: `${(e.x / geo.w) * 100}%`, top: `${(e.y / geo.h) * 100}%`, width: `${(e.w / geo.w) * 100}%`,
@@ -110,7 +133,8 @@
       // The channel the ears are tuned to, and the words on their tag.
       tune(name, number, title) {
         setLean(name);
-        ears.setAttribute("aria-label", `Bunny ears: ${number}, ${title}. Wiggle them to change channel.`);
+        ears.setAttribute("aria-label", `Bunny ears: ${number}, ${title}. Change channel.`);
+        note.setAttribute("aria-label", `Smack the TV to change the channel. Now on ${number}, ${title}.`);
       },
     };
   }

@@ -61,7 +61,7 @@
     el.classList.add("film", "crt");
     el.setAttribute("role", "group");
     el.innerHTML = `<div class="room"><div class="screen"><div class="picture"><img alt="" width="1280" height="720"></div>` +
-      `<div class="osd" aria-hidden="true"><b></b><span></span><i>Wiggle the ears &#9650;</i></div>` +
+      `<div class="osd" aria-hidden="true"><b></b><span></span></div>` +
       `<div class="static"></div><div class="tear"></div><div class="glass"></div></div>` +
       `<img class="set" alt=""></div>`;
     keys = null;
