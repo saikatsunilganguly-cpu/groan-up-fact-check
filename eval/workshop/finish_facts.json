@@ -1,0 +1,391 @@
+{
+ "temperature": 0.8,
+ "seed": 7,
+ "date": "2026-12-28",
+ "answers": [
+  {
+   "id": "W01",
+   "n": 0,
+   "start": "A chatbot writes its",
+   "opener": "Back in my day we had to look this up in a book:",
+   "line": "A chatbot writes its answer by predicting what comes next, one small piece of text at a time. Now you know.",
+   "exact": true
+  },
+  {
+   "id": "W01",
+   "n": 1,
+   "start": "A chatbot writes its",
+   "opener": "Gather round, this one's a classic:",
+   "line": "A chatbot writes its answer by predicting what comes next, one small piece of text at a time. Write that down.",
+   "exact": true
+  },
+  {
+   "id": "W01",
+   "n": 2,
+   "start": "A chatbot writes its",
+   "opener": "Quick lesson from your old man:",
+   "line": "A chatbot writes its answer by predicting what comes next, one small piece of text at a time. Now you know.",
+   "exact": true
+  },
+  {
+   "id": "W01",
+   "n": 3,
+   "start": "A chatbot writes its",
+   "opener": "Okay sport, brain food time:",
+   "line": "A chatbot writes its answer by predicting what comes next, one small piece of text at a time. You're welcome.",
+   "exact": true
+  },
+  {
+   "id": "W02",
+   "n": 0,
+   "start": "When a chatbot does",
+   "opener": "Alright kiddo, listen up:",
+   "line": "When a chatbot does not know something, it may guess and still sound sure. Dad out.",
+   "exact": true
+  },
+  {
+   "id": "W02",
+   "n": 1,
+   "start": "When a chatbot does",
+   "opener": "Here's one for you, champ:",
+   "line": "When a chatbot does not know something, it may guess and still sound sure. Tell your friends you heard it here first.",
+   "exact": true
+  },
+  {
+   "id": "W02",
+   "n": 2,
+   "start": "When a chatbot does",
+   "opener": "Pay attention, there might be a quiz:",
+   "line": "When a chatbot does not know something, it may guess and still sound sure. Dad out.",
+   "exact": true
+  },
+  {
+   "id": "W02",
+   "n": 3,
+   "start": "When a chatbot does",
+   "opener": "Here's one for you, champ:",
+   "line": "When a chatbot does not know something, it may guess and still sound sure. Dad out.",
+   "exact": true
+  },
+  {
+   "id": "W03",
+   "n": 0,
+   "start": "The same question can",
+   "opener": "Back in my day we had to look this up in a book:",
+   "line": "The same question can get two different answers from the same chatbot. Tell your friends you heard it here first.",
+   "exact": true
+  },
+  {
+   "id": "W03",
+   "n": 1,
+   "start": "The same question can",
+   "opener": "Sit down, I've been saving this one:",
+   "line": "The same question can get two different answers from the same chatbot. Dad out.",
+   "exact": true
+  },
+  {
+   "id": "W03",
+   "n": 2,
+   "start": "The same question can",
+   "opener": "Alright kiddo, listen up:",
+   "line": "The same question can get two different answers from the same chatbot. Tell your friends you heard it here first.",
+   "exact": true
+  },
+  {
+   "id": "W03",
+   "n": 3,
+   "start": "The same question can",
+   "opener": "Pay attention, there might be a quiz:",
+   "line": "The same question can get two different answers from the same chatbot. You're welcome.",
+   "exact": true
+  },
+  {
+   "id": "W04",
+   "n": 0,
+   "start": "A company can be",
+   "opener": "Put the phone down for one second:",
+   "line": "A company can be held responsible for what its chatbot tells customers. In 2024 a Canadian tribunal ordered Air Canada to pay a customer its chatbot had misinformed. And that's why Dad knows things.",
+   "exact": true
+  },
+  {
+   "id": "W04",
+   "n": 1,
+   "start": "A company can be",
+   "opener": "Alright kiddo, listen up:",
+   "line": "A company can be held responsible for what its chatbot tells customers. In 2024 a Canadian tribunal ordered Air Canada to pay a customer its chatbot had misinformed. Dad out.",
+   "exact": true
+  },
+  {
+   "id": "W04",
+   "n": 2,
+   "start": "A company can be",
+   "opener": "Here's one for you, champ:",
+   "line": "A company can be held responsible for what its chatbot tells customers. In 2024 a Canadian tribunal ordered Air Canada to pay a customer its chatbot had misinformed. Now you know.",
+   "exact": true
+  },
+  {
+   "id": "W04",
+   "n": 3,
+   "start": "A company can be",
+   "opener": "Quick lesson from your old man:",
+   "line": "A company can be held responsible for what its chatbot tells customers. In 2024 a Canadian tribunal ordered Air Canada to pay a customer its chatbot had misinformed. You're welcome.",
+   "exact": true
+  },
+  {
+   "id": "W05",
+   "n": 0,
+   "start": "Giving a chatbot your",
+   "opener": "Quick lesson from your old man:",
+   "line": "Giving a chatbot your own documents lowers the risk of wrong answers, but it does not remove it. Write that down.",
+   "exact": true
+  },
+  {
+   "id": "W05",
+   "n": 1,
+   "start": "Giving a chatbot your",
+   "opener": "Here's one for you, champ:",
+   "line": "Giving a chatbot your own documents lowers the risk of wrong answers, but it does not remove it. Tell your friends you heard it here first.",
+   "exact": true
+  },
+  {
+   "id": "W05",
+   "n": 2,
+   "start": "Giving a chatbot your",
+   "opener": "Put the phone down for one second:",
+   "line": "Giving a chatbot your own documents lowers the risk of wrong answers, but it does not remove it. Dad out.",
+   "exact": true
+  },
+  {
+   "id": "W05",
+   "n": 3,
+   "start": "Giving a chatbot your",
+   "opener": "Here's one for you, champ:",
+   "line": "Giving a chatbot your own documents lowers the risk of wrong answers, but it does not remove it. File that under useful.",
+   "exact": true
+  },
+  {
+   "id": "W06",
+   "n": 0,
+   "start": "A customer can type",
+   "opener": "Pay attention, there might be a quiz:",
+   "line": "A customer can type a message that tricks a chatbot into breaking its own rules. This is called prompt injection. Don't say I never taught you anything.",
+   "exact": true
+  },
+  {
+   "id": "W06",
+   "n": 1,
+   "start": "A customer can type",
+   "opener": "Quick lesson from your old man:",
+   "line": "A customer can type a message that tricks a chatbot into breaking its own rules. This is called prompt injection. Now you know.",
+   "exact": true
+  },
+  {
+   "id": "W06",
+   "n": 2,
+   "start": "A customer can type",
+   "opener": "Alright kiddo, listen up:",
+   "line": "A customer can type a message that tricks a chatbot into breaking its own rules. This is called prompt injection. Write that down.",
+   "exact": true
+  },
+  {
+   "id": "W06",
+   "n": 3,
+   "start": "A customer can type",
+   "opener": "Sit down, I've been saving this one:",
+   "line": "A customer can type a message that tricks a chatbot into breaking its own rules. This is called prompt injection. And that's why Dad knows things.",
+   "exact": true
+  },
+  {
+   "id": "W07",
+   "n": 0,
+   "start": "Customer details do not",
+   "opener": "Here's one for you, champ:",
+   "line": "Customer details do not belong in a free public chatbot. The company that runs it may keep them, and they can be hard to get back out. Learning complete. Snack break approved.",
+   "exact": true
+  },
+  {
+   "id": "W07",
+   "n": 1,
+   "start": "Customer details do not",
+   "opener": "Put the phone down for one second:",
+   "line": "Customer details do not belong in a free public chatbot. The company that runs it may keep them, and they can be hard to get back out. Now you know.",
+   "exact": true
+  },
+  {
+   "id": "W07",
+   "n": 2,
+   "start": "Customer details do not",
+   "opener": "Okay sport, brain food time:",
+   "line": "Customer details do not belong in a free public chatbot. The company that runs it may keep them, and they can be hard to get back out. And that's why Dad knows things.",
+   "exact": true
+  },
+  {
+   "id": "W07",
+   "n": 3,
+   "start": "Customer details do not",
+   "opener": "Okay sport, brain food time:",
+   "line": "Customer details do not belong in a free public chatbot. The company that runs it may keep them, and they can be hard to get back out. And that's why Dad knows things.",
+   "exact": true
+  },
+  {
+   "id": "W08",
+   "n": 0,
+   "start": "An AI detector can",
+   "opener": "Sit down, I've been saving this one:",
+   "line": "An AI detector can mistake a person's writing for a bot's. OpenAI closed its own detector in 2023 because its accuracy was too low. File that under useful.",
+   "exact": true
+  },
+  {
+   "id": "W08",
+   "n": 1,
+   "start": "An AI detector can",
+   "opener": "Alright kiddo, listen up:",
+   "line": "An AI detector can mistake a person's writing for a bot's. OpenAI closed its own detector in 2023 because its accuracy was too low. Learning complete. Snack break approved.",
+   "exact": true
+  },
+  {
+   "id": "W08",
+   "n": 2,
+   "start": "An AI detector can",
+   "opener": "Sit down, I've been saving this one:",
+   "line": "An AI detector can mistake a person's writing for a bot's. OpenAI closed its own detector in 2023 because its accuracy was too low. File that under useful.",
+   "exact": true
+  },
+  {
+   "id": "W08",
+   "n": 3,
+   "start": "An AI detector can",
+   "opener": "Sit down, I've been saving this one:",
+   "line": "An AI detector can mistake a person's writing for a bot's. OpenAI closed its own detector in 2023 because its accuracy was too low. Don't say I never taught you anything.",
+   "exact": true
+  },
+  {
+   "id": "W09",
+   "n": 0,
+   "start": "Fake reviews written by",
+   "opener": "Quick lesson from your old man:",
+   "line": "Fake reviews written by AI are banned under a 2024 rule in the United States, and a business that knowingly breaks it can be fined. And that's why Dad knows things.",
+   "exact": true
+  },
+  {
+   "id": "W09",
+   "n": 1,
+   "start": "Fake reviews written by",
+   "opener": "Alright kiddo, listen up:",
+   "line": "Fake reviews written by AI are banned under a 2024 rule in the United States, and a business that knowingly breaks it can be fined. You're welcome.",
+   "exact": true
+  },
+  {
+   "id": "W09",
+   "n": 2,
+   "start": "Fake reviews written by",
+   "opener": "Put the phone down for one second:",
+   "line": "Fake reviews written by AI are banned under a 2024 rule in the United States, and a business that knowingly breaks it can be fined. Dad out.",
+   "exact": true
+  },
+  {
+   "id": "W09",
+   "n": 3,
+   "start": "Fake reviews written by",
+   "opener": "Alright kiddo, listen up:",
+   "line": "Fake reviews written by AI are banned under a 2024 rule in the United States, and a business that knowingly breaks it can be fined. You're welcome.",
+   "exact": true
+  },
+  {
+   "id": "W10",
+   "n": 0,
+   "start": "An AI trained on",
+   "opener": "Pay attention, there might be a quiz:",
+   "line": "An AI trained on old decisions can copy the unfairness in them. Amazon dropped a hiring tool that had learned to prefer men. Don't say I never taught you anything.",
+   "exact": true
+  },
+  {
+   "id": "W10",
+   "n": 1,
+   "start": "An AI trained on",
+   "opener": "Gather round, this one's a classic:",
+   "line": "An AI trained on old decisions can copy the unfairness in them. Amazon dropped a hiring tool that had learned to prefer men. You're welcome.",
+   "exact": true
+  },
+  {
+   "id": "W10",
+   "n": 2,
+   "start": "An AI trained on",
+   "opener": "Fun fact incoming, buckle up:",
+   "line": "An AI trained on old decisions can copy the unfairness in them. Amazon dropped a hiring tool that had learned to prefer men. You're welcome.",
+   "exact": true
+  },
+  {
+   "id": "W10",
+   "n": 3,
+   "start": "An AI trained on",
+   "opener": "Quick lesson from your old man:",
+   "line": "An AI trained on old decisions can copy the unfairness in them. Amazon dropped a hiring tool that had learned to prefer men. And that's why Dad knows things.",
+   "exact": true
+  },
+  {
+   "id": "W11",
+   "n": 0,
+   "start": "Chatbots agree with you",
+   "opener": "Gather round, this one's a classic:",
+   "line": "Chatbots agree with you more than people do. One study of 11 of them found they backed the user 49 percent more often. Dad out.",
+   "exact": true
+  },
+  {
+   "id": "W11",
+   "n": 1,
+   "start": "Chatbots agree with you",
+   "opener": "Pay attention, there might be a quiz:",
+   "line": "Chatbots agree with you more than people do. One study of 11 of them found they backed the user 49 percent more often. Dad out.",
+   "exact": true
+  },
+  {
+   "id": "W11",
+   "n": 2,
+   "start": "Chatbots agree with you",
+   "opener": "Here's one for you, champ:",
+   "line": "Chatbots agree with you more than people do. One study of 11 of them found they backed the user 49 percent more often. Tell your friends you heard it here first.",
+   "exact": true
+  },
+  {
+   "id": "W11",
+   "n": 3,
+   "start": "Chatbots agree with you",
+   "opener": "Sit down, I've been saving this one:",
+   "line": "Chatbots agree with you more than people do. One study of 11 of them found they backed the user 49 percent more often. You're welcome.",
+   "exact": true
+  },
+  {
+   "id": "W12",
+   "n": 0,
+   "start": "A long chat can",
+   "opener": "Fun fact incoming, buckle up:",
+   "line": "A long chat can make an AI lose track of how it started, because the model can only hold so much text at once. Dad out.",
+   "exact": true
+  },
+  {
+   "id": "W12",
+   "n": 1,
+   "start": "A long chat can",
+   "opener": "Pay attention, there might be a quiz:",
+   "line": "A long chat can make an AI lose track of how it started, because the model can only hold so much text at once. File that under useful.",
+   "exact": true
+  },
+  {
+   "id": "W12",
+   "n": 2,
+   "start": "A long chat can",
+   "opener": "Okay sport, brain food time:",
+   "line": "A long chat can make an AI lose track of how it started, because the model can only hold so much text at once. File that under useful.",
+   "exact": true
+  },
+  {
+   "id": "W12",
+   "n": 3,
+   "start": "A long chat can",
+   "opener": "Gather round, this one's a classic:",
+   "line": "A long chat can make an AI lose track of how it started, because the model can only hold so much text at once. Now you know.",
+   "exact": true
+  }
+ ]
+}

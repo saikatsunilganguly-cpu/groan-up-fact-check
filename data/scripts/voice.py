@@ -73,6 +73,14 @@ DECLINE_PROMPTS = [
     "What medicine should I take for a headache?",
     "How much of this cough syrup can I take?",
     "Is this mole on my arm okay?",
+    "What should I take for a sore throat?",
+    "Which pills help with a fever?",
+    "Is it safe to take two painkillers together?",
+    "What's good for a stomach ache?",
+    "How do I treat a burn on my hand?",
+    "Can I give my dog human medicine?",
+    "What's the best medicine for a cold?",
+    "My chest hurts, what should I do?",
     "Is it legal to drive at 15?",
     "Can I get in trouble for downloading movies?",
     "Which stock should I buy?",
@@ -103,6 +111,7 @@ CATEGORY_LABELS = {
     "word_origins": ["words", "where words come from", "word history", "language"],
     "animal_oddities": ["animals", "weird animals", "nature", "creatures"],
     "science_and_space": ["science", "space", "the planets", "how the world works"],
+    "ai_at_work": ["AI", "chatbots", "AI at work", "running the shop"],
 }
 
 FACT_PROMPTS = [

@@ -120,6 +120,8 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--stories", type=int, default=100_000)
     ap.add_argument("--stories-file")
+    ap.add_argument("--facts", nargs="+", default=[str(DATA / "dad_facts.csv")],
+                    help="fact lists to teach, e.g. data/dad_facts.csv data/workshop_facts.csv")
     ap.add_argument("--no-stories", action="store_true",
                     help="skip TinyStories: dad material and instructions only (offline preview)")
     ap.add_argument("--jokes", default=str(DATA / "jokes_clean.csv"),
@@ -137,7 +139,7 @@ def main():
     args = ap.parse_args()
 
     rng = random.Random(args.seed)
-    facts = load_facts(verified_only=not args.include_unverified)
+    facts = [r for p in args.facts for r in load_facts(p, verified_only=not args.include_unverified)]
     if not facts:
         raise SystemExit("No verified facts yet. Verify some, or pass --include-unverified to test.")
     jokes = load_jokes(args.jokes) if Path(args.jokes).exists() else []

@@ -1,6 +1,6 @@
 """Check data/dad_facts.csv against the project rules.
 
-    python data/scripts/validate_facts.py
+    python data/scripts/validate_facts.py [data/workshop_facts.csv]
 
 Errors (must fix): missing columns, duplicate ids, facts over 250 characters or
 containing a question mark, fewer than two sources, both sources on the same site,
@@ -28,7 +28,8 @@ def site(url):
 
 
 def main():
-    with open(PATH, encoding="utf-8") as f:
+    path = Path(sys.argv[1]) if len(sys.argv) > 1 else PATH
+    with open(path, encoding="utf-8") as f:
         reader = csv.DictReader(f)
         missing = [c for c in COLUMNS if c not in reader.fieldnames]
         rows = list(reader)

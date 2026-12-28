@@ -10,6 +10,7 @@
   const audio = new Audio(); // reused for every line: phones only allow sound from an element a tap started
   document.addEventListener("tv", (e) => { audio.muted = !e.detail.power; }); // a set that is switched off is quiet
   let rounds = [], checker = "", reactions = null;
+  let show = "shop"; // the channel the TV is on: shop (the workshop, AI at work) or home (the living room)
   let hand = [], joke = null, at = 0, score = 0, run = 0, timer = null;
   const seen = new Set();
 
@@ -226,9 +227,14 @@
     const how = Object.assign(el("a", "ghost", "Why did Dad fib?"), { href: "#how" });
     const share = el("button", "ghost", "Share my score");
     share.type = "button";
-    share.onclick = () => shareScore(share, `I scored ${score} out of ${hand.length} on Fact or Fib. Can you tell when a tiny AI is making things up?`);
+    const topic = show === "shop" ? " about AI at work" : "";
+    share.onclick = () => shareScore(share, `I scored ${score} out of ${hand.length} on Fact or Fib${topic}. Can you tell when a tiny AI is making things up?`);
     const nova = Object.assign(el("a", "ghost to-nova", "Ask Nova your own question"), { href: askNova });
-    box.append(again, share, how, nova);
+    const other = show === "shop" ? "home" : "shop";
+    const flip = el("button", "ghost", `Change channel: ${CHANNEL[other][1]}`);
+    flip.type = "button";
+    flip.onclick = () => { tune(other); start(); };
+    box.append(again, flip, share, how, nova);
     $("reveal").replaceChildren(box);
     $("count").textContent = `Final score: ${score} of ${hand.length}`;
     [...$("pips").children].forEach((p) => p.classList.remove("now"));
@@ -239,13 +245,24 @@
   function start() {
     $("start").hidden = true;
     document.body.classList.add("playing");
-    ({ hand, joke } = GroanDeck.deal(rounds, seen, Math.random));
+    ({ hand, joke } = GroanDeck.deal(rounds, seen, Math.random, show));
     at = 0; score = 0;
     $("pips").replaceChildren(...hand.map(() => el("li")));
     playRound();
   }
 
+  // The channel buttons change what the TV shows before the game starts.
+  const CHANNEL = { shop: ["Ch 2", "The workshop: AI at work"], home: ["Ch 1", "The living room"] };
+  function tune(name) {
+    show = name;
+    scene.channel(name);
+    $("ch-num").textContent = CHANNEL[name][0];
+    $("ch-name").textContent = CHANNEL[name][1];
+  }
+
+  scene.channel(show);
   scene.mount($("scene"));
+  $("channel").onclick = () => tune(show === "shop" ? "home" : "shop");
   $("start").onclick = () => { Storm.play(); start(); };
   $("call").querySelectorAll("button").forEach((b) => { b.onclick = () => answer(b.dataset.pick); });
   // On a static host there is no fact checker behind /check, so link to the live one.

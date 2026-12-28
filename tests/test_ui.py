@@ -1,10 +1,12 @@
 """Browser tests for the page's states and motion. Skipped without Playwright."""
 
+import json
 import os
 import re
 import socket
 import threading
 import time
+from pathlib import Path
 
 import pytest
 import uvicorn
@@ -382,3 +384,20 @@ def test_play_never_covers_the_television(open_page, fake_client, width, height)
     play = page.locator("#start").bounding_box()
     room = page.locator("#scene .room").bounding_box()
     assert play["x"] + play["width"] <= room["x"] + room["width"] * 0.497  # where the set starts in the picture
+
+
+@pytest.mark.parametrize("width", [390, 1366])
+def test_the_channel_button_picks_the_edition(open_page, fake_client, width):
+    rounds = json.loads((Path(__file__).resolve().parent.parent / "web/demo/data/rounds.json").read_text())["rounds"]
+    lines = {s: {r["line"] for r in rounds if r["show"] == s} for s in ("shop", "home")}
+    page = open_page(fake_client(), path="/", width=width)
+    expect(page.locator("#channel")).to_contain_text("The workshop")
+    assert "workshop" in page.locator("#scene").get_attribute("aria-label")
+    expect(page.locator("#scene .picture img")).to_have_attribute("src", re.compile("video/shop/hub"))
+    page.click("#channel")
+    expect(page.locator("#channel")).to_contain_text("The living room")
+    expect(page.locator("#scene .picture img")).to_have_attribute("src", re.compile("^video/hub"))
+    page.click("#start")
+    expect(page.locator("#channel")).to_be_hidden()
+    expect(page.locator(".say.dad").first).to_be_visible()
+    assert page.locator(".say.dad .bubble").first.inner_text().split("Dad:", 1)[-1].strip() in lines["home"]
