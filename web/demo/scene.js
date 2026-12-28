@@ -9,7 +9,9 @@
 //   GroanScene.check()           Nova looks it up; returns how long to wait, in ms
 //   GroanScene.stamp(kind, text) a stamp over the window, clear of the kids; no kind removes it
 //   GroanScene.hold(on)          freeze on the still picture (the page's motion switch)
-//   GroanScene.channel(name)     home (the living room) or shop (the brick workshop): its own clips and picture
+//   GroanScene.channel(name, [number, title])  home (the living room) or shop (the brick workshop): its own clips
+//                                and picture; the bunny ears on the TV lean for it and wear its tag
+//   GroanScene.static()          a flicker of static (the ears wiggled during a game)
 (function (root) {
   const LEN = 8;        // every clip is 8 seconds
   const TAIL = 0.4;     // Dad's mouth is closed for the last 0.4 s of the talk clip
@@ -28,7 +30,7 @@
     shop: { dir: "video/shop/", clips: ["talk", "amazed"],
       label: "Dad holds his World's Okayest Dad mug in the family's brick-model workshop; Leo works on a laptop and Nova holds a tablet beside a model lighthouse." },
   };
-  let tuned = "home";
+  let tuned = "home", tag = null;
   const CLIPS = [];
 
   const vids = {};
@@ -67,6 +69,7 @@
     picture = el.querySelector(".picture");
     geo = null;
     keys = root.TvKeys ? root.TvKeys.mount(el, room) : null;
+    if (keys && tag) keys.tune(tuned, ...tag);
     fit();
     if (root.ResizeObserver) new ResizeObserver(fit).observe(room); 
     root.addEventListener("resize", fit);
@@ -99,12 +102,14 @@
   }
 
   // Changing channel: a flicker of static, then the other show.
-  function channel(name) {
+  // label is [number, title] for the bunny ears' tag.
+  function channel(name, label) {
+    if (label) tag = label;
+    if (keys && tag && CHANNELS[name]) keys.tune(name, ...tag);
     if (!CHANNELS[name] || name === tuned) return;
     tuned = name;
     if (!box) return;
-    box.classList.add("glitch");
-    setTimeout(() => box.classList.remove("glitch"), 340);
+    flicker();
     load();
   }
 
@@ -166,10 +171,15 @@
     mark.setAttribute("aria-hidden", "true"); // the card or the announcement says it too
     screen.appendChild(mark);
   }
+  function flicker() {
+    if (!box) return;
+    box.classList.add("glitch");
+    setTimeout(() => box.classList.remove("glitch"), 340);
+  }
   function hold(on) {
     held = on;
     if (on) show(null); else idle();
   }
 
-  root.GroanScene = { mount, idle, ask, answer, wait, react, check, stamp, hold, channel, answerStart };
+  root.GroanScene = { mount, idle, ask, answer, wait, react, check, stamp, hold, channel, static: flicker, answerStart };
 })(typeof window !== "undefined" ? window : globalThis);

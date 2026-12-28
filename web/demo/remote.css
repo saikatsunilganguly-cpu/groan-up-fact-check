@@ -32,3 +32,53 @@
 .call .ask { text-transform: uppercase; letter-spacing: .12em; font-size: .95rem; color: #c9ccd2; text-align: center; }
 .call .picks { gap: 1rem; padding: 0 .25rem; }
 .playing .next { box-shadow: inset 0 2px 1px rgba(255,255,255,.28), inset 0 -4px 6px rgba(0,0,0,.38), 0 0 0 3px #0b0b0c, 0 5px 0 3px #0b0b0c, 0 0 0 .7rem var(--wall); }
+
+/* Bunny ears on top of the TV: a tap swings them, and before a game that changes the channel. */
+.crt .room .ears {
+  position: absolute; z-index: 3; transform: translate(-50%, -100%); aspect-ratio: 3 / 2;
+  padding: 0; margin: 0; border: 0; background: none; cursor: pointer; color: inherit; line-height: 1;
+}
+.crt .room .ears svg { display: block; width: 100%; height: 100%; overflow: visible; transform-origin: 50% 92%; filter: drop-shadow(0 4px 4px rgba(0,0,0,.55)); }
+.crt .room .ears .rod { transform-box: view-box; transform-origin: 150px 178px; transition: transform .55s cubic-bezier(.3, 1.7, .5, 1); }
+.crt .room .ears.wiggle svg { animation: ears-wobble .6s ease-out; }
+@keyframes ears-wobble { 0% { rotate: 0deg; } 20% { rotate: -7deg; } 45% { rotate: 6deg; } 70% { rotate: -3deg; } 100% { rotate: 0deg; } }
+.crt .room .ears:focus-visible { outline: 3px solid var(--yellow); outline-offset: 2px; border-radius: 8px; }
+.crt .room .ear-tag {
+  position: absolute; left: 66%; bottom: 0; white-space: nowrap; text-align: left;
+  font: 700 clamp(.68rem, 1.05vw, .9rem)/1.15 var(--display); color: #1f1b14;
+  background: #f1e6c8; padding: .3em .55em .35em; border-radius: 2px; rotate: -3deg;
+  box-shadow: 0 2px 4px rgba(0,0,0,.45);
+}
+.crt .room .ear-tag b { font: 700 .78em/1 var(--body); letter-spacing: .06em; text-transform: uppercase; color: #a3281f; }
+.crt .room .ear-tag small { display: block; font: 400 .82em/1.2 var(--body); opacity: .75; }
+.playing .crt .room .ear-tag small { display: none; }
+@media (prefers-reduced-motion: reduce) {
+  .crt .room .ears .rod { transition: none; }
+  .crt .room .ears.wiggle svg { animation: none; }
+}
+/* In the close-up the TV's top is at the edge of the picture, so before a game the ears lean out wide
+   and poke just past the top of the set. During a game the set is trimmed and they step out of the way. */
+@media not ((min-width: 62rem) and (min-height: 38rem)) {
+  body:not(.playing) #scene.crt { overflow: visible; clip-path: inset(-3rem 0 0 0 round 0 0 18px 18px); }
+  .crt .room .ears .rod.l { transform: rotate(-72deg) !important; }
+  .crt .room .ears .rod.r { transform: rotate(68deg) !important; }
+  .crt .room .ears.home .rod.l { transform: rotate(-62deg) !important; }
+  .crt .room .ears.home .rod.r { transform: rotate(76deg) !important; }
+  .playing .crt .room .ears { visibility: hidden; }
+  /* The tap target is the base and tag, inside the set; the rods above it only show. */
+  .crt .room .ears { aspect-ratio: 3 / 1; }
+  .crt .room .ears svg { position: absolute; left: 0; bottom: 0; height: 200%; pointer-events: none; }
+}
+/* A short phone trims the set's top (crt.css), so the ears stand on the trimmed edge instead. */
+@media (max-width: 30rem) and (max-height: 52rem) {
+  body:not(.playing) .crt .room .ears { top: 15.5% !important; }
+}
+/* A tablet shows the whole TV top right under the words, so the ears are smaller and lie flatter. */
+@media (min-width: 30.01rem) and (max-width: 61.99rem), (min-width: 62rem) and (max-height: 37.99rem) {
+  body:not(.playing) .crt .room .ears { width: 27% !important; }
+  .crt .room .ear-tag { left: 96%; bottom: 8%; }
+  .crt .room .ears .rod.l { transform: rotate(-78deg) !important; }
+  .crt .room .ears .rod.r { transform: rotate(76deg) !important; }
+  .crt .room .ears.home .rod.l { transform: rotate(-70deg) !important; }
+  .crt .room .ears.home .rod.r { transform: rotate(82deg) !important; }
+}

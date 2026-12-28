@@ -6,6 +6,13 @@
     "set/wide.webp": { x: 1256, y: 908, w: 284, h: 62, skew: 6.3 },
     "set/room.webp": { x: 320, y: 933, w: 420, h: 96, skew: 4.7 },
   };
+  // Where the bunny ears stand on the TV's top, in the render's pixels: x is the middle, y the top edge, w their spread.
+  const EARS = {
+    "set/wide.webp": { x: 1490, y: 314, w: 420 },
+    "set/room.webp": { x: 610, y: 66, w: 520 },
+  };
+  // How the rods lean on each channel, in degrees from upright: left rod, right rod.
+  const LEAN = { shop: [-38, 30], home: [-22, 46] };
   const COLOURS = ["colour", "bw", "sepia"];
   const COLOUR_NAMES = { colour: "Colour", bw: "B & W", sepia: "Sepia" };
   const load = (k) => { try { return localStorage.getItem(k); } catch (e) { return null; } };
@@ -52,6 +59,43 @@
     }
     room.appendChild(panel);
     apply();
+
+    // The bunny ears: a tap swings them, and before a game that changes the channel.
+    // The page decides what a tap does (game.js listens for "ears"); here they only move.
+    const ears = document.createElement("button");
+    ears.type = "button";
+    ears.className = "ears";
+    ears.id = "ears";
+    ears.innerHTML = `<svg viewBox="0 0 300 200" aria-hidden="true" focusable="false">
+      <defs><linearGradient id="rod" gradientUnits="userSpaceOnUse" x1="144" y1="0" x2="156" y2="0"><stop offset="0" stop-color="#6d6f72"/><stop offset=".45" stop-color="#f1f2f3"/><stop offset="1" stop-color="#8a8c8f"/></linearGradient>
+      <radialGradient id="dome" cx=".4" cy=".3" r=".8"><stop offset="0" stop-color="#4a4743"/><stop offset="1" stop-color="#151413"/></radialGradient></defs>
+      <g class="rod l"><line x1="150" y1="178" x2="150" y2="12" stroke="url(#rod)" stroke-width="6" stroke-linecap="round"/><line x1="150" y1="178" x2="150" y2="96" stroke="url(#rod)" stroke-width="9"/><circle cx="150" cy="10" r="8" fill="#d9dadb" stroke="#555" stroke-width="2"/></g>
+      <g class="rod r"><line x1="150" y1="178" x2="150" y2="12" stroke="url(#rod)" stroke-width="6" stroke-linecap="round"/><line x1="150" y1="178" x2="150" y2="96" stroke="url(#rod)" stroke-width="9"/><circle cx="150" cy="10" r="8" fill="#d9dadb" stroke="#555" stroke-width="2"/></g>
+      <path d="M104 200 Q104 166 150 162 Q196 166 196 200 Z" fill="url(#dome)"/><rect x="138" y="168" width="24" height="8" rx="4" fill="#c33"/>
+    </svg><span class="ear-tag"><b></b> <span></span><small>Wiggle the ears</small></span>`;
+    room.appendChild(ears);
+    let lean = "shop", geo = null;
+    const rods = ears.querySelectorAll(".rod");
+    function setLean(name) {
+      lean = name;
+      ears.classList.toggle("home", name === "home");
+      rods.forEach((g, i) => { g.style.transform = `rotate(${LEAN[name][i]}deg)`; });
+    }
+    ears.addEventListener("click", () => {
+      ears.classList.remove("wiggle");
+      void ears.offsetWidth; // restart the swing
+      ears.classList.add("wiggle");
+      document.dispatchEvent(new CustomEvent("ears"));
+    });
+    ears.addEventListener("animationend", () => ears.classList.remove("wiggle"));
+    setLean(lean);
+    function placeEars() {
+      if (!geo) return;
+      const e = EARS[geo.src];
+      Object.assign(ears.style, {
+        left: `${(e.x / geo.w) * 100}%`, top: `${(e.y / geo.h) * 100}%`, width: `${(e.w / geo.w) * 100}%`,
+      });
+    }
     return {
       place(src, w, h) {
         const p = PANEL[src.split("?")[0]];
@@ -60,6 +104,15 @@
           width: `${(p.w / w) * 100}%`, height: `${(p.h / h) * 100}%`,
           transform: `skewY(${p.skew}deg)`,
         });
+        geo = { src: src.split("?")[0], w, h };
+        placeEars();
+      },
+      // The channel the ears are tuned to, and the words on their tag.
+      tune(name, number, title) {
+        setLean(name);
+        ears.querySelector(".ear-tag b").textContent = number;
+        ears.querySelector(".ear-tag > span").textContent = title;
+        ears.setAttribute("aria-label", `Bunny ears: ${number}, ${title}. Wiggle them to change channel.`);
       },
     };
   }
