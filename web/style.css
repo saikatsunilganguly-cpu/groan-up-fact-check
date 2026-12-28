@@ -1,43 +1,45 @@
-/* Ask Nova is Nova's page: her hoodie yellow, denim blue and hair-tie red, printed like a
-   two-colour zine with the plates a little out of line. Dad's television stays in the game. */
-:root { --hoodie: #f9bc1c; --hoodie-dark: #eda000; --denim: #1d3272; --tie: #d9332b; --paper: #fff; --sky: #cfe2f7; --found: #1b6440; }
+/* Ask Nova is Nova's page: rainy-day blue with a hair-tie red tablet, printed like a two-colour
+   zine with the plates a little out of line. Yellow is kept for her hoodie and the main button. Dad's television stays in the game. */
+:root { --page: #a9d3ee; --dots: #7fb9e0; --type: #1d3272; --plate: #d9332b; --case: #d9332b; --slip: #1d3272; --hoodie: #f9bc1c; --denim: #1d3272; --tie: #d9332b; --paper: #fff; --sky: #cfe2f7; --found: #1b6440; }
 * { box-sizing: border-box; }
 [hidden] { display: none !important; }
 html { touch-action: manipulation; }
-body { margin: 0; color: var(--denim); font: 1.0625rem/1.5 "Atkinson Hyperlegible", "Segoe UI", system-ui, sans-serif; background: var(--hoodie); overflow-x: clip; }
+body { margin: 0; color: var(--type); font: 1.0625rem/1.5 "Atkinson Hyperlegible", "Segoe UI", system-ui, sans-serif; background: var(--page); overflow-x: clip; }
 /* Coarse printing dots, thick in one corner and gone by the middle. */
 body::before { content: ""; position: fixed; inset: 0; z-index: -1; pointer-events: none;
-  background: radial-gradient(circle, var(--hoodie-dark) 34%, transparent 37%) 0 0 / 14px 14px;
+  background: radial-gradient(circle, var(--dots) 34%, transparent 37%) 0 0 / 14px 14px;
   -webkit-mask-image: linear-gradient(to top left, #000, transparent 55%); mask-image: linear-gradient(to top left, #000, transparent 55%); }
 p { margin: 0; }
 a { color: inherit; overflow-wrap: anywhere; }
+.hers { display: contents; }
 main { max-width: 34rem; margin: 0 auto; padding: 12px 16px 40px; display: flex; flex-direction: column; gap: 14px; }
 .desk { display: flex; flex-direction: column; gap: 14px; min-width: 0; }
-h1 { margin: 0; font: 400 clamp(3.4rem, 15vw, 4.2rem)/.8 "Gochi Hand", "Comic Sans MS", cursive; text-shadow: 3px 3px 0 var(--tie); }
+h1 { margin: 0; font: 400 clamp(3.4rem, 15vw, 4.2rem)/.8 "Gochi Hand", "Comic Sans MS", cursive; text-shadow: 3px 3px 0 var(--plate); }
 header { display: flex; align-items: flex-end; flex-wrap: wrap; gap: 4px 18px; padding-top: 6px; }
 header p { font-weight: 700; }
 
 /* The tablet: a chunky rubber case with fat corners, and a printed shadow that missed its mark. */
 #scene { position: relative; line-height: 0; }
 .tablet { position: relative; z-index: 0; display: flex; gap: 6px; padding: 12px 5px 12px 12px; border-radius: 26px; container-type: inline-size; }
-.tablet::before, .tablet::after { content: ""; position: absolute; z-index: -1; inset: 0; border-radius: inherit; background: var(--denim); }
+.tablet::before, .tablet::after { content: ""; position: absolute; z-index: -1; inset: 0; border-radius: inherit; background: var(--case); }
 .tablet::before { inset: 10px -8px -10px 8px;
-  background: radial-gradient(circle, var(--tie) 42%, transparent 46%) 0 0 / 7px 7px; }
+  background: radial-gradient(circle, var(--slip) 42%, transparent 46%) 0 0 / 7px 7px; }
 .screen { position: relative; flex: 1; min-width: 0; aspect-ratio: 16 / 9; overflow: hidden; border-radius: 12px; background: #3b2a1c; container-type: inline-size; }
 .screen img, .screen video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
 .screen video { opacity: 0; transition: opacity .22s ease; pointer-events: none; }
 .screen video.on { opacity: 1; }
 .side { flex: none; width: 46px; display: flex; flex-direction: column; justify-content: center; gap: 6px; }
-.side button { width: 46px; height: 46px; padding: 9px; border-radius: 50%; background: none; color: var(--hoodie); }
+.side button { width: 46px; height: 46px; padding: 9px; border-radius: 50%; background: none; color: var(--paper); }
 .side button:hover { background: rgba(255,255,255,.12); }
 .side svg { width: 28px; height: 28px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
 .side [aria-pressed="true"] .off-only, .side [aria-pressed="false"] .on-only { display: none; }
-.side [aria-pressed="false"] { color: #b9c6ea; }
+.side [aria-pressed="false"] { color: #ffc9c4; }
 
 /* Her things on the case. */
 .sticker { position: absolute; z-index: 2; pointer-events: none; }
 .sticker .cut, .sticker .paper { fill: var(--paper); } .sticker .red { fill: var(--tie); } .sticker .yellow { fill: var(--hoodie); } .sticker .ink { fill: var(--denim); }
 .sticker .line { fill: none; stroke: var(--denim); stroke-width: 3; stroke-linecap: round; }
+.sticker .red { fill: #7a4bb0; }
 .octopus { width: 13cqw; min-width: 46px; left: -10px; bottom: -14px; transform: rotate(-14deg); }
 .banana { width: 10cqw; min-width: 38px; right: 3px; bottom: 4px; transform: rotate(12deg); }
 .tape { position: absolute; z-index: 2; left: 9%; top: -9px; padding: 3px 14px 2px; font: 400 clamp(1rem, 3.2cqw, 1.5rem)/1.15 "Gochi Hand", "Comic Sans MS", cursive; color: var(--denim); background: #fff3c4; transform: rotate(-2deg);
@@ -61,12 +63,14 @@ label { display: block; font-weight: 700; margin-bottom: 4px; }
 .row { display: flex; gap: 12px; flex-wrap: wrap; }
 input { flex: 1 1 200px; min-width: 0; padding: 8px 14px; color: var(--denim); background: var(--paper); border: 3px solid var(--denim); border-radius: 4px; }
 input::placeholder { color: #5a6997; opacity: 1; }
-#go, #flip, #votes button { padding: 8px 18px; color: var(--paper); background: var(--denim); border-radius: 4px; box-shadow: 4px 4px 0 var(--tie); transition: transform .06s, box-shadow .06s; }
-#go:active:not(:disabled), #flip:active, #votes button:active { transform: translate(4px, 4px); box-shadow: 0 0 0 var(--tie); }
-.samples { display: flex; flex-direction: column; align-items: flex-start; }
-.samples button, #motion { min-height: 44px; padding: 4px 0; color: var(--denim); background: none; text-align: left; text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 4px; }
-.samples button { font: 400 1.5rem/1.15 "Gochi Hand", "Comic Sans MS", cursive; }
-.samples button:hover, #motion:hover { text-decoration-color: var(--tie); }
+#go, #flip, #votes button { padding: 8px 18px; color: var(--denim); background: var(--hoodie); border: 3px solid var(--denim); border-radius: 4px; box-shadow: 4px 4px 0 var(--denim); transition: transform .06s, box-shadow .06s; }
+#go:active:not(:disabled), #flip:active, #votes button:active { transform: translate(4px, 4px); box-shadow: 0 0 0 var(--denim); }
+#motion { min-height: 44px; padding: 4px 0; color: var(--type); background: none; text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 4px; }
+/* Questions to try, on sticky notes. */
+.samples { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+.samples button { min-height: 84px; padding: 10px 8px 12px; font: 400 1.25rem/1.05 "Gochi Hand", "Comic Sans MS", cursive; color: var(--denim); background: var(--paper); box-shadow: 0 3px 0 rgba(29,50,114,.28); transition: transform .12s; }
+.samples button:nth-child(1) { transform: rotate(-1.6deg); } .samples button:nth-child(2) { background: #ffd6d0; transform: rotate(1.2deg); } .samples button:nth-child(3) { transform: rotate(-.7deg); }
+.samples button:hover:not(:disabled) { transform: rotate(0) translateY(-3px); }
 
 /* The case: index cards from her files. */
 #case { display: flex; flex-direction: column; gap: 12px; }
@@ -83,7 +87,7 @@ input::placeholder { color: #5a6997; opacity: 1; }
 #facts small, #pulled { display: block; font-size: .95rem; margin-bottom: 8px; }
 #compare { font-size: .95rem; margin-bottom: 8px; }
 /* Dad's joke is a note he slipped into her files. */
-#joke { padding: 16px 18px; font: 400 1.7rem/1.2 "Gochi Hand", "Comic Sans MS", cursive; color: var(--denim); background: var(--sky); transform: rotate(-1.2deg); transform-origin: top; animation: flip .5s ease-out both; }
+#joke { padding: 16px 18px; font: 400 1.7rem/1.2 "Gochi Hand", "Comic Sans MS", cursive; color: var(--denim); background: #fff3c4; transform: rotate(-1.2deg); transform-origin: top; animation: flip .5s ease-out both; }
 #votes { display: flex; gap: 14px; } #votes button { flex: 1; }
 #vote-reply { font-weight: 700; }
 .note { font-size: .95rem; }
@@ -107,19 +111,22 @@ body.calm * { animation: none !important; transition: none !important; }
 }
 /* On a phone Nova stays put, on a solid band, while you read her answer. */
 @media (max-width: 47.99rem) and (min-height: 34rem) {
-  #scene { position: sticky; top: 0; z-index: 5; padding: 12px 0 14px; background: var(--hoodie); box-shadow: 0 0 0 50vw var(--hoodie); clip-path: inset(0 -50vw); }
+  #scene { position: sticky; top: 0; z-index: 5; padding: 12px 0 14px; background: var(--page); box-shadow: 0 0 0 50vw var(--page); clip-path: inset(0 -50vw); }
   #asked, #result { scroll-margin-top: calc(min(56.25vw, 19rem) + 12px); }
 }
 @media (min-width: 48rem) {
   main { max-width: 84rem; padding: 14px 32px 40px; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); grid-template-rows: auto auto 1fr; column-gap: 40px; align-items: start; }
   .back, header { grid-column: 1; }
-  #scene { grid-column: 1; grid-row: 3; position: sticky; top: 22px; }
+  .hers { grid-column: 1; grid-row: 3; position: sticky; top: 22px; display: flex; flex-direction: column; gap: 26px; }
   .desk { grid-column: 2; grid-row: 2 / span 2; padding-top: 8px; }
   h1 { font-size: 4.8rem; }
 }
 @media (min-width: 62rem) {
   main { grid-template-columns: minmax(0, 1.65fr) minmax(0, 1fr); column-gap: 52px; }
-  #scene { max-width: calc((100vh - 13rem) * 1.78 + 70px); }
+  #scene { max-width: calc((100vh - 20rem) * 1.78 + 70px); }
+  .hers { gap: 40px; }
+  .samples { gap: 20px; padding: 0 12px; }
+  .samples button { min-height: 96px; font-size: 1.6rem; }
   h1 { font-size: 6rem; }
   .tablet { padding: 20px 8px 20px 20px; gap: 9px; border-radius: 38px; transform: rotate(-1deg); }
   .tablet::before { inset: 14px -12px -14px 12px; }

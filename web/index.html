@@ -7,7 +7,7 @@
   <meta name="description" content="Ask a question. Nova answers only from a file of checked facts, or says she can't.">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="/fonts/fonts.css">
-  <link rel="stylesheet" href="/static/style.css?v=5">
+  <link rel="stylesheet" href="/static/style.css?v=6">
 </head>
 <body>
 <main>
@@ -17,6 +17,7 @@
     <p>No file, no answer. Sound on!</p>
   </header>
 
+  <div class="hers">
   <div id="scene" role="group" aria-label="Nova, in a yellow hoodie, on her own tablet.">
     <div class="tablet">
       <div class="screen"><img src="/video/nova/hub.webp" alt="" width="960" height="540"></div>
@@ -43,6 +44,12 @@
       <p class="tape" aria-hidden="true">Nova's. Dad, don't touch!</p>
     </div>
   </div>
+  <div class="samples" aria-label="Sample questions">
+    <button type="button">Do octopuses have hearts?</button>
+    <button type="button">Are bananas berries?</button>
+    <button type="button">How many moons does Mars have?</button>
+  </div>
+  </div>
   <div class="desk">
   <p id="practice" class="note" hidden>Practice mode: no model is connected, so leads are unchecked.</p>
 
@@ -53,11 +60,6 @@
       <button type="submit" id="go">Check the files</button>
     </div>
   </form>
-  <div class="samples" aria-label="Sample questions">
-    <button type="button">Do octopuses have hearts?</button>
-    <button type="button">Are bananas berries?</button>
-    <button type="button">How many moons does Mars have?</button>
-  </div>
 
   <section id="case" aria-label="Current case">
     <div id="asked" class="card" hidden></div>
