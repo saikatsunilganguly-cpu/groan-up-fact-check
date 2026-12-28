@@ -163,6 +163,7 @@ def test_a_whole_game_plays_to_the_end(open_page, fake_client, motion, width, he
         Object.defineProperty(navigator, 'share', { value: undefined, configurable: true });
         Object.defineProperty(navigator, 'clipboard', { value: { writeText: async (t) => { window.copied = t; } }, configurable: true });
     }""")
+    expect(page.get_by_role("link", name="Ask Nova your own question")).to_have_attribute("href", "/check")
     page.click("text=Share my score")
     expect(page.locator("text=Copied. Paste it anywhere")).to_be_visible()
     assert f"{fibs} out of 5" in page.evaluate("window.copied")
@@ -326,3 +327,23 @@ def test_nova_never_says_a_question_was_right(open_page, fake_client):
     page = open_page(fake_client())
     lines = page.evaluate("Object.values(NOVA).flatMap((n) => n.lines).join(' ').toLowerCase()")
     assert "you're right" not in lines and "correct" not in lines
+
+
+@pytest.mark.parametrize("width,height", [(320, 568), (375, 667), (850, 860), (1024, 640), (1366, 768), (1920, 1080)])
+def test_novas_tablet_is_on_the_start_screen_and_covers_nothing(open_page, fake_client, width, height):
+    page = open_page(fake_client(), path="/")
+    page.set_viewport_size({"width": width, "height": height})
+    door = page.locator(".nova-door")
+    box = door.bounding_box()
+    assert box["x"] >= 0 and box["x"] + box["width"] <= width
+    for other in ("#start", "#pick-up"):
+        o = page.locator(other).bounding_box()
+        assert (box["x"] >= o["x"] + o["width"] - 6 or box["y"] >= o["y"] + o["height"] or box["y"] + box["height"] <= o["y"])
+    door.click()
+    expect(page.locator("h1")).to_have_text("Ask Nova")
+
+
+def test_topic_names_read_like_words(open_page, fake_client):
+    page = open_page(fake_client())
+    expect(page.locator("#scope")).to_contain_text("AI at work")
+    assert "_" not in page.locator("#scope").inner_text()
