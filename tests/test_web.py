@@ -175,13 +175,14 @@ def test_every_fact_has_varied_jokes_without_numbers():
             assert not _numbers(line) and not any(c.isdigit() for c in line)
 
 
-def test_dads_spoken_jokes_have_recordings_and_no_numbers():
+def test_dads_spoken_jokes_have_recordings_and_no_new_numbers():
     spoken = json.loads(JOKES.read_text(encoding="utf-8"))["spoken"]
     demo = JOKES.parent.parent / "web/demo"
-    assert set(spoken) <= {f["id"] for f in load_facts()}
+    assert set(spoken) == {f["id"] for f in load_facts()}  # Dad has a joke for every fact
     assert {p.stem for p in (demo / "audio/jokes").glob("*.mp3")} == set(spoken)
-    for line in spoken.values():
-        assert not _numbers(line) and not any(c.isdigit() for c in line)
+    facts = {f["id"]: f["text"] for f in load_facts()}
+    for fact, line in spoken.items():  # a number beside a checked fact would look checked too
+        assert _numbers(line) <= _numbers(facts[fact]), fact
     assert {p.name for p in (demo / "video/dad").iterdir()} == {"talk.mp4", "laugh.mp4", "grin.mp4", "still.webp"}
 
 
