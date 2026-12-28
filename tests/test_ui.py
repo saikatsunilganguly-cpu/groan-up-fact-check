@@ -271,35 +271,47 @@ def test_a_phone_keeps_the_tv_controls_while_playing(open_page, fake_client, wid
     expect(page.locator("#scene")).to_have_class(re.compile(r"\boff\b"))
 
 
-def test_nova_reacts_and_speaks_on_her_own_page(open_page, fake_client):
+def test_nova_says_each_line_on_screen(open_page, fake_client):
     page = open_page(fake_client(), width=1366)
     caption = page.locator("#scene .caption")
-    clip = page.locator("#scene video.on").first
+
+    def saying(line):
+        page.wait_for_function("""(line) => { const v = document.querySelector('.talker');
+            return v && v.src.endsWith(`/video/nova/${line}.mp4`) && v.classList.contains('on') && v.currentTime > 0; }""", arg=line)
+
     expect(caption).to_have_text("Okay, try me. No file, no answer!")
+    page.click("#question")
+    saying("hello_1")
     ask(page, "Do octopuses have hearts?")
+    saying("check_1")
     expect(caption).to_contain_text("Hang on!")
-    expect(clip).to_have_attribute("data-clip", "check")
     expect(page.locator("#stamp")).to_have_text("File found")
+    saying("verified_1")
     expect(caption).to_have_text("Got one! Read it before you celebrate.")
-    expect(page.locator('#scene video.on[data-clip="amazed"]')).to_have_count(1)
     page.click("#flip")
-    expect(caption).to_contain_text("I am so sorry")
+    saying("joke_1")
     page.click("#votes >> text=Laugh")
-    expect(page.locator('#scene video.on[data-clip="laugh"]')).to_have_count(1)
+    saying("laugh_1")
     box, screen = caption.locator("span").bounding_box(), page.locator("#scene .screen").bounding_box()
     assert box["x"] >= screen["x"] and box["x"] + box["width"] <= screen["x"] + screen["width"]
+    expect(page.locator(".talker.on")).to_have_count(0, timeout=8000)  # back to waiting when the line ends
 
 
-def test_nova_says_her_lines_aloud_until_the_set_is_off(open_page, fake_client):
+def test_switching_the_set_off_silences_nova(open_page, fake_client):
     page = open_page(fake_client(), width=1366)
-    page.click("#question")
-    assert page.evaluate("voice.src").endswith("/audio/nova/hello_1.mp3")
-    ask(page, "Do octopuses have hearts?")
-    assert page.evaluate("voice.src").endswith("/audio/nova/check_1.mp3")
-    expect(page.locator("#stamp")).to_have_text("File found")
-    page.wait_for_function("voice.src.endsWith('/audio/nova/verified_1.mp3') && voice.currentTime > 0")
     page.click('.keys [data-key="power"]')
-    assert page.evaluate("voice.muted")
+    ask(page, "Do octopuses have hearts?")
+    expect(page.locator("#stamp")).to_have_text("File found")
+    assert page.evaluate("document.querySelector('.talker').muted")
+    page.click('.keys [data-key="power"]')
+    assert not page.evaluate("document.querySelector('.talker').muted")
+
+
+def test_nova_holds_still_when_motion_is_off(open_page, fake_client):
+    page = open_page(fake_client(), motion="reduce")
+    ask(page, "Do octopuses have hearts?")
+    expect(page.locator("#scene .caption")).to_have_text("Got one! Read it before you celebrate.")
+    expect(page.locator("#scene video.on")).to_have_count(0)
 
 
 def test_nova_never_says_a_question_was_right(open_page, fake_client):

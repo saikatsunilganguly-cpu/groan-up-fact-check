@@ -30,8 +30,8 @@ button { cursor: pointer; font-weight: 700; }
 button:active:not(:disabled) { transform: translateY(2px); }
 button:disabled { opacity: .55; cursor: wait; }
 :focus-visible { outline: 3px solid #f3c234; outline-offset: 3px; }
-/* Nova's own channel: the family's clips, zoomed in on her, with her words as subtitles. */
-#scene .picture img, #scene .picture video { transform: scale(2); transform-origin: 48% 61%; }
+/* Nova's own channel: she talks straight to the visitor, with her words as subtitles. */
+#scene .picture .talker { z-index: 3; }
 #scene.crt .onscreen { top: 5%; left: 74%; font-size: 60px; }
 #scene .caption { position: absolute; z-index: 4; left: 4%; right: 4%; bottom: 3.5%; margin: 0; text-align: center; animation: pop .3s ease-out; }
 #scene .caption span { font: 700 45px/1.4 "Atkinson Hyperlegible", "Segoe UI", system-ui, sans-serif; color: #ffd84a; background: rgba(8,8,10,.82); padding: .08em .4em; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
