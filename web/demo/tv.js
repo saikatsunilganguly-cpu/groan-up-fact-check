@@ -13,8 +13,8 @@
   };
   // The post-it on the TV's side, in the render's pixels: its middle.
   const NOTE = {
-    "set/wide.webp": { x: 1835, y: 540, w: 150 },
-    "set/room.webp": { x: 1285, y: 470, w: 175 },
+    "set/wide.webp": { x: 1806, y: 500, w: 118 },
+    "set/room.webp": { x: 1160, y: 450, w: 150 },
   };
   // How the rods lean on each channel, in degrees from upright: left rod, right rod.
   const LEAN = { shop: [-38, 30], home: [-22, 46] };
