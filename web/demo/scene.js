@@ -27,7 +27,7 @@
   const CHANNELS = {
     home: { dir: "video/", clips: ["idle", "talk", "wait", "amazed", "groan", "laugh", "check", "cringe"],
       label: "Dad in a bucket hat and plaid shirt holds his World's Okayest Dad mug in the living room; Nova and Leo sit on the couch." },
-    shop: { dir: "video/shop/", clips: ["talk", "amazed"],
+    shop: { dir: "video/shop/", clips: ["talk", "amazed", "wait", "cringe", "check"],
       label: "Dad holds his World's Okayest Dad mug in the family's brick-model workshop; Leo works on a laptop and Nova holds a tablet beside a model lighthouse." },
   };
   let tuned = "home", tag = null;
@@ -37,7 +37,7 @@
   let current = null, still = false, held = false, box = null, screen = null, picture = null, room = null, mark = null, keys = null;
 
   // A big screen gets the whole room; a phone gets the close-up. Same TV, same picture.
-  const roomy = () => (root.matchMedia && root.matchMedia("(min-width: 62rem) and (min-height: 38rem)").matches)
+  const roomy = () => (root.matchMedia && root.matchMedia("(min-width: 62rem) and (min-height: 38rem) and (min-aspect-ratio: 6/5)").matches)
     ? { ...WIDE, src: "set/wide.webp?v=1" } : { ...SET, src: "set/room.webp?v=2" };
   let geo = null;
 

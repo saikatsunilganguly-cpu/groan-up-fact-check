@@ -2,7 +2,7 @@
 (function () {
   const paper = document.getElementById("how"), floor = document.getElementById("pick-up");
   if (!paper || !floor) return;
-  const wide = window.matchMedia("(min-width: 62rem) and (min-height: 38rem)");
+  const wide = window.matchMedia("(min-width: 62rem) and (min-height: 38rem) and (min-aspect-ratio: 6/5)");
 
   function fit() {
     if (!paper.open) return;

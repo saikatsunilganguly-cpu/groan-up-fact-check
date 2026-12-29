@@ -98,7 +98,8 @@ def create_app(checker: FactChecker | None = None, limits: Limits | None = None,
     ip_header = os.environ.get("CLIENT_IP_HEADER", "")
     offline = FactChecker(facts=checker.facts, api_key="")
     facts = {f["id"]: f for f in checker.facts}
-    jokes = json.loads(JOKES.read_text(encoding="utf-8"))["jokes"]
+    punchlines = json.loads(JOKES.read_text(encoding="utf-8"))
+    jokes, spoken = punchlines["jokes"], punchlines["spoken"]
     cache: OrderedDict[str, Answer] = OrderedDict()
     cache_lock = threading.Lock()
     app = FastAPI(title="Groan-Up Fact Check", docs_url=None, redoc_url=None, openapi_url=None)
@@ -153,10 +154,13 @@ def create_app(checker: FactChecker | None = None, limits: Limits | None = None,
         if answer is None:
             raise HTTPException(502, note)
         shown = [facts[i] for i in answer.fact_ids if i in facts]
+        subject = shown[0]["id"] if shown and answer.verified else None
         return {
             "status": status_of(answer),
             "facts": [{k: f[k] for k in ("id", "text", "sources")} for f in shown],
-            "joke": random.choice(jokes[shown[0]["id"]]) if shown and answer.verified else None,
+            # Dad says it himself where he has recorded one: /audio/jokes/<voice>.mp3
+            "joke": (spoken.get(subject) or random.choice(jokes[subject])) if subject else None,
+            "voice": subject if subject in spoken else None,
             # The model reads every file. Word matches are only what offline mode went on.
             "read": len(facts) if answer.mode == "model" else 0,
             "pulled": [] if answer.mode == "model" else [{"id": f["id"], "category": f["category"]} for f in retrieve(question, checker.facts)],

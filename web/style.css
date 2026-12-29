@@ -24,10 +24,15 @@ header p { font-weight: 700; }
 .tablet::before, .tablet::after { content: ""; position: absolute; z-index: -1; inset: 0; border-radius: inherit; background: var(--case); }
 .tablet::before { inset: 10px -8px -10px 8px;
   background: radial-gradient(circle, var(--slip) 42%, transparent 46%) 0 0 / 7px 7px; }
-.screen { position: relative; flex: 1; min-width: 0; aspect-ratio: 16 / 9; overflow: hidden; border-radius: 12px; background: #3b2a1c; container-type: inline-size; }
+.screen { position: relative; isolation: isolate; flex: 1; min-width: 0; aspect-ratio: 16 / 9; overflow: hidden; border-radius: 12px; background: #3b2a1c; container-type: inline-size; }
 .screen img, .screen video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
 .screen video { opacity: 0; transition: opacity .22s ease; pointer-events: none; }
 .screen video.on { opacity: 1; }
+/* Dad turns up: he takes the left side, facing her, and she moves over. */
+.screen > img, .screen > video { transition: translate .4s ease-out, opacity .22s ease; }
+.with-dad > img, .with-dad > video { translate: 19% 0; }
+.dad { position: absolute; z-index: 3; inset: 0 auto 0 0; width: 42%; overflow: hidden; translate: -101% 0; border-right: max(4px, 1cqw) solid var(--tie); background: #3b2a1c; transition: translate .4s ease-out; }
+.with-dad .dad { translate: 0 0; }
 .side { flex: none; width: 46px; display: flex; flex-direction: column; justify-content: center; gap: 6px; }
 .side button { width: 46px; height: 46px; padding: 9px; border-radius: 50%; background: none; color: var(--paper); }
 .side button:hover { background: rgba(255,255,255,.12); }
@@ -87,7 +92,7 @@ input::placeholder { color: #5a6997; opacity: 1; }
 #facts small, #pulled { display: block; font-size: .95rem; margin-bottom: 8px; }
 #compare { font-size: .95rem; margin-bottom: 8px; }
 /* Dad's joke is a note he slipped into her files. */
-#joke { padding: 16px 18px; font: 400 1.7rem/1.2 "Gochi Hand", "Comic Sans MS", cursive; color: var(--denim); background: #fff3c4; transform: rotate(-1.2deg); transform-origin: top; animation: flip .5s ease-out both; }
+#joke { scroll-margin-bottom: 5.5rem; padding: 16px 18px; font: 400 1.7rem/1.2 "Gochi Hand", "Comic Sans MS", cursive; color: var(--denim); background: #fff3c4; transform: rotate(-1.2deg); transform-origin: top; animation: flip .5s ease-out both; }
 #votes { display: flex; gap: 14px; } #votes button { flex: 1; }
 #vote-reply { font-weight: 700; }
 .note { font-size: .95rem; }

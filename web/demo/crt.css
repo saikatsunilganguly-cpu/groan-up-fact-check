@@ -65,13 +65,16 @@ body { background-color: #15110f; }
 
 /* A big screen is the whole bedroom: the room fills the window, the TV sits to the right,
    and the game is played over the left side of it. */
-@media (min-width: 62rem) and (min-height: 38rem) {
+@media (min-width: 62rem) and (min-height: 38rem) and (min-aspect-ratio: 6/5) {
   body::before { display: none; }
   #scene.crt, .playing .stage #scene.crt, .stage .scene#scene.crt, main > #scene.crt {
     position: fixed; inset: 0; z-index: -1; width: auto; max-width: none; margin: 0; border-radius: 0; box-shadow: none;
   }
-  #scene.crt .room { position: absolute; right: 0; bottom: 0; width: max(100vw, calc(100vh * 16 / 9)); margin: 0; }
-  .wrap, .playing .wrap { max-width: none; width: calc(min(34rem, 41vw) + 2.5vw); margin: 0; padding: 0 0 0 2.5vw; }
+  /* In a squarer window the room is wider than the window, so it slides right (its last tenth is
+     only bedroom) until the set, which starts half way across it, is clear of the words. */
+  :root { --room: max(100vw, calc(100vh * 16 / 9)); --slide: clamp(0px, 46vw - (100vw - .503 * var(--room)), .095 * var(--room)); --words: min(34rem, 41vw, calc(100vw - .503 * var(--room) + var(--slide) - 4.5vw)); }
+  #scene.crt .room { position: absolute; right: calc(-1 * var(--slide)); bottom: 0; width: var(--room); margin: 0; }
+  .wrap, .playing .wrap { max-width: none; width: calc(var(--words) + 2.5vw); margin: 0; padding: 0 0 0 2.5vw; }
   .playing .stage { display: block; }
   .playing .play-area { padding-top: .2rem; }
   main:has(> #scene) { display: flex; flex-direction: column; max-width: none; width: calc(min(34rem, 41vw) + 2.5vw); margin: 0; padding-left: 2.5vw; }
@@ -144,7 +147,7 @@ body { background-color: #15110f; }
 @media (prefers-reduced-motion: reduce) { .crt .picture { transition: none; } }
 
 /* The big room sits behind the page, so it has to be lifted to take clicks. */
-@media (min-width: 62rem) and (min-height: 38rem) {
+@media (min-width: 62rem) and (min-height: 38rem) and (min-aspect-ratio: 6/5) {
   #scene.crt, .playing .stage #scene.crt, .stage .scene#scene.crt, main > #scene.crt { z-index: 0; }
   header, .bar, .play-area, footer, main > .desk, main > .back { position: relative; z-index: 1; }
 }
