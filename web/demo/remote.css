@@ -94,14 +94,14 @@
 }
 @media (prefers-reduced-motion: reduce) { .crt .room.smacked { animation: none; } }
 
-/* The station's logo, bottom left: white, see-through, there all the time, like a 90s channel bug. */
+/* The station's logo, bottom left: one white mark, see-through, there all the time, like a 90s channel bug. */
 .crt .bug {
-  position: absolute; z-index: 2; left: 6.5%; bottom: 11%; display: flex; align-items: center; gap: 14px;
-  color: #fff; opacity: .72; pointer-events: none; mix-blend-mode: screen;
-  filter: drop-shadow(2px 2px 0 rgba(0,0,0,.55)) drop-shadow(0 0 6px rgba(0,0,0,.45));
+  position: absolute; z-index: 2; left: 6%; bottom: 10.5%; width: 190px; color: #fff;
+  opacity: .66; pointer-events: none; mix-blend-mode: screen;
+  filter: drop-shadow(2px 3px 0 rgba(0,0,0,.5)) drop-shadow(0 0 5px rgba(0,0,0,.4));
 }
-.crt .bug svg { width: 86px; height: auto; fill: #fff; }
-.crt .bug span { display: flex; flex-direction: column; line-height: 1; }
-.crt .bug b { font: 900 48px/1 var(--display); text-transform: uppercase; letter-spacing: .02em; font-style: italic; }
-.crt .bug i { font: 700 25px/1 var(--body); font-style: normal; text-transform: uppercase; letter-spacing: .22em; margin-top: 6px; border-top: 3px solid #fff; padding-top: 5px; }
+.crt .bug svg { display: block; width: 100%; height: auto; fill: #fff; stroke: #fff; }
+.crt .bug svg path, .crt .bug svg rect { stroke: none; }
+.crt .bug .mono { font: italic 900 78px/1 var(--display); letter-spacing: -.02em; }
+.crt .bug .cap { font: 900 17px/1 var(--display); letter-spacing: .2em; fill: #fff; }
 .crt.glitch .bug { animation: osd-pop .34s steps(3) both; }

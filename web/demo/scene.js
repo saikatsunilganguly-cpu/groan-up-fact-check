@@ -176,10 +176,17 @@
   }
   // Each channel's logo, the see-through "bug" a 90s station kept in a corner of the picture.
   const BUGS = {
-    shop: `<svg viewBox="0 0 64 48"><rect x="4" y="16" width="56" height="28" rx="3"/><rect x="10" y="6" width="14" height="12" rx="3"/><rect x="40" y="6" width="14" height="12" rx="3"/></svg>` +
-      `<span><b>The Workshop</b><i>AI at work</i></span>`,
-    home: `<svg viewBox="0 0 64 48"><path d="M8 22h48v18H8z"/><path d="M4 18h10v24H4zM50 18h10v24H50z"/><path d="M14 12h36v12H14z"/><path d="M10 42h6v4h-6zM48 42h6v4h-6z"/></svg>` +
-      `<span><b>The Living Room</b><i>Classic edition</i></span>`,
+    // A brick, studs on top, with a heavy W punched out of its face.
+    shop: `<svg viewBox="0 0 160 130"><defs><mask id="bug-shop" maskUnits="userSpaceOnUse"><rect width="160" height="130" fill="#fff"/>` +
+      `<text x="80" y="92" text-anchor="middle" class="mono" fill="#000">W</text></mask></defs>` +
+      `<g mask="url(#bug-shop)"><rect x="22" y="4" width="26" height="14" rx="4"/><rect x="67" y="4" width="26" height="14" rx="4"/><rect x="112" y="4" width="26" height="14" rx="4"/>` +
+      `<rect x="8" y="16" width="144" height="86" rx="8"/></g>` +
+      `<text x="80" y="126" text-anchor="middle" class="cap">AI AT WORK</text></svg>`,
+    // A little house with LR punched out of it.
+    home: `<svg viewBox="0 0 160 130"><defs><mask id="bug-home" maskUnits="userSpaceOnUse"><rect width="160" height="130" fill="#fff"/>` +
+      `<text x="80" y="94" text-anchor="middle" class="mono" fill="#000">LR</text></mask></defs>` +
+      `<path mask="url(#bug-home)" d="M80 2 L156 46 V102 H4 V46 Z"/>` +
+      `<text x="80" y="126" text-anchor="middle" class="cap">LIVING ROOM</text></svg>`,
   };
   // The channel number in green on the screen's top-right corner, like an old set's on-screen display,
   // and the station's logo in the bottom-left.

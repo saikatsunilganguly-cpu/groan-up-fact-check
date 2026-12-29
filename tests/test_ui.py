@@ -356,21 +356,21 @@ def test_the_bunny_ears_change_the_channel(open_page, fake_client, width):
     rounds = json.loads((Path(__file__).resolve().parent.parent / "web/demo/data/rounds.json").read_text())["rounds"]
     lines = {s: {r["line"] for r in rounds if r["show"] == s} for s in ("shop", "home")}
     page = open_page(fake_client(), path="/", width=width)
-    expect(page.locator("#scene .bug")).to_contain_text("The Workshop")
+    expect(page.locator("#scene .bug")).to_contain_text("AI AT WORK")
     assert "workshop" in page.locator("#scene").get_attribute("aria-label")
     expect(page.locator("#scene .picture img")).to_have_attribute("src", re.compile("video/shop/hub"))
     expect(page.locator("#smack")).to_have_text("Smack the TV to change the channel")
     page.click("#smack")
-    expect(page.locator("#scene .bug")).to_contain_text("The Living Room")
+    expect(page.locator("#scene .bug")).to_contain_text("LIVING ROOM")
     expect(page.locator("#ears")).to_have_attribute("aria-label", re.compile("Ch 1, The living room"))
     page.click("#ears")
-    expect(page.locator("#scene .bug")).to_contain_text("The Workshop")
+    expect(page.locator("#scene .bug")).to_contain_text("AI AT WORK")
     page.locator("#scene .screen").click()
-    expect(page.locator("#scene .bug")).to_contain_text("The Living Room")
+    expect(page.locator("#scene .bug")).to_contain_text("LIVING ROOM")
     expect(page.locator("#scene .picture img")).to_have_attribute("src", re.compile("^video/hub"))
     page.click("#start")
     expect(page.locator(".say.dad").first).to_be_visible()
     assert page.locator(".say.dad .bubble").first.inner_text().split("Dad:", 1)[-1].strip() in lines["home"]
     if width > 1000:  # during a game the ears only fuzz the picture
         page.click("#ears")
-        expect(page.locator("#scene .bug")).to_contain_text("The Living Room")
+        expect(page.locator("#scene .bug")).to_contain_text("LIVING ROOM")
