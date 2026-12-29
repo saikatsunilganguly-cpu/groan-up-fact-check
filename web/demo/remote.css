@@ -32,3 +32,79 @@
 .call .ask { text-transform: uppercase; letter-spacing: .12em; font-size: .95rem; color: #c9ccd2; text-align: center; }
 .call .picks { gap: 1rem; padding: 0 .25rem; }
 .playing .next { box-shadow: inset 0 2px 1px rgba(255,255,255,.28), inset 0 -4px 6px rgba(0,0,0,.38), 0 0 0 3px #0b0b0c, 0 5px 0 3px #0b0b0c, 0 0 0 .7rem var(--wall); }
+
+/* Bunny ears on top of the TV: a tap swings them, and before a game that changes the channel. */
+.crt .room .ears {
+  position: absolute; z-index: 3; transform: translate(-50%, -100%); aspect-ratio: 3 / 2;
+  padding: 0; margin: 0; border: 0; background: none; cursor: pointer; color: inherit; line-height: 1;
+}
+.crt .room .ears svg { display: block; width: 100%; height: 100%; overflow: visible; transform-origin: 50% 92%; filter: drop-shadow(0 4px 4px rgba(0,0,0,.55)); }
+.crt .room .ears .rod { transform-box: view-box; transform-origin: 150px 178px; transition: transform .55s cubic-bezier(.3, 1.7, .5, 1); }
+.crt .room .ears.wiggle svg { animation: ears-wobble .6s ease-out; }
+@keyframes ears-wobble { 0% { rotate: 0deg; } 20% { rotate: -7deg; } 45% { rotate: 6deg; } 70% { rotate: -3deg; } 100% { rotate: 0deg; } }
+.crt .room .ears:focus-visible { outline: 3px solid var(--yellow); outline-offset: 2px; border-radius: 8px; }
+@media (prefers-reduced-motion: reduce) {
+  .crt .room .ears .rod { transition: none; }
+  .crt .room .ears.wiggle svg { animation: none; }
+}
+/* In the close-up the TV's top is at the edge of the picture, so before a game the set shows a little more
+   above the TV and the ears poke just past it. During a game the set is trimmed and they step out of the way. */
+@media not ((min-width: 62rem) and (min-height: 38rem)) {
+  body:not(.playing) #scene.crt { overflow: visible; clip-path: inset(-3rem 0 0 0 round 0 0 18px 18px); }
+  .playing .crt .room .ears { visibility: hidden; }
+  /* The tap target is the base and tag, inside the set; the rods above it only show. */
+  .crt .room .ears { aspect-ratio: 3 / 1; }
+  .crt .room .ears svg { position: absolute; left: 0; bottom: 0; height: 200%; pointer-events: none; }
+}
+@media (max-width: 30rem) and (max-height: 52rem) {
+  body:not(.playing) .crt .room { margin-top: -2%; }
+  body:not(.playing) header { padding-top: 1rem; }
+  body:not(.playing) .big small { font-size: .78rem; letter-spacing: .02em; white-space: nowrap; }
+  body:not(.playing) .scene { margin-bottom: .75rem; }
+}
+
+/* The channel on the screen itself: green, glowing, top right, under the glass and its scan lines. */
+.crt .osd {
+  position: absolute; z-index: 2; top: 10.5%; right: 6.5%; text-align: right; line-height: 1;
+  font-family: "Courier New", ui-monospace, monospace; color: #5dff7a; pointer-events: none;
+  text-shadow: 0 0 6px rgba(80,255,120,.9), 3px 3px 0 #021a07, -2px -2px 0 #021a07, 2px -2px 0 #021a07, -2px 2px 0 #021a07, 0 0 22px rgba(0,0,0,.9);
+  transition: opacity .3s;
+}
+.crt .osd b { display: block; font-size: 78px; font-weight: 700; letter-spacing: .04em; }
+.crt.glitch .osd { animation: osd-pop .34s steps(3) both; }
+@keyframes osd-pop { 0% { opacity: 0; } 40% { opacity: .4; } 100% { opacity: 1; } }
+/* During a game the picture is the show. */
+.playing .crt .osd { opacity: 0; }
+
+/* A post-it on the TV's side: smack the set to change the channel. */
+.crt .room .smack {
+  position: absolute; z-index: 3; width: 9%; aspect-ratio: 1; padding: .4em; box-sizing: border-box;
+  display: flex; align-items: center; justify-content: center; text-align: center; cursor: pointer;
+  font: 400 clamp(.72rem, 1.15vw, 1.05rem)/1.05 "Gochi Hand", "Segoe Print", "Bradley Hand", cursive;
+  color: #2a2418; background: linear-gradient(#ffe974, #f7d84a); border: 0; border-radius: 1px;
+  box-shadow: 0 6px 8px -4px rgba(0,0,0,.6), inset 0 -10px 14px -12px rgba(120,90,0,.5);
+  transform: translate(-50%, -50%) rotate(5deg);
+}
+.crt .room .smack:focus-visible { outline: 3px solid var(--yellow); outline-offset: 3px; }
+.playing .crt .room .smack { display: none; }
+.crt .room.smacked { animation: tv-smack .42s cubic-bezier(.3, 1.6, .6, 1); }
+@keyframes tv-smack {
+  0% { translate: 0 0; rotate: 0deg; } 15% { translate: -1.2% .4%; rotate: -1.2deg; }
+  40% { translate: .9% -.2%; rotate: .9deg; } 70% { translate: -.4% 0; rotate: -.3deg; } 100% { translate: 0 0; rotate: 0deg; }
+}
+@media (prefers-reduced-motion: reduce) { .crt .room.smacked { animation: none; } }
+
+/* The station's logo, bottom left: one white mark, see-through, there all the time, like a 90s channel bug. */
+.crt .bug {
+  position: absolute; z-index: 2; left: 9.5%; bottom: 12.5%; width: 180px; color: #fff;
+  opacity: .66; pointer-events: none; mix-blend-mode: screen;
+  filter: drop-shadow(2px 3px 0 rgba(0,0,0,.5)) drop-shadow(0 0 5px rgba(0,0,0,.4));
+}
+.crt .bug svg { display: block; width: 100%; height: auto; fill: #fff; stroke: #fff; }
+.crt .bug svg path, .crt .bug svg rect { stroke: none; }
+.crt .bug .mono { font: italic 900 78px/1 var(--display); letter-spacing: -.02em; }
+.crt .bug .cap { font: 900 17px/1 var(--display); letter-spacing: .2em; fill: #fff; }
+.crt.glitch .bug { animation: osd-pop .34s steps(3) both; }
+@media not ((min-width: 62rem) and (min-height: 38rem)) {
+  .crt .room .smack { aspect-ratio: auto; padding: .35em .2em; font-size: clamp(.6rem, 1.9vw, .82rem); line-height: 1; }
+}

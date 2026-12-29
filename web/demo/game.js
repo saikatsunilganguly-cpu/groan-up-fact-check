@@ -255,14 +255,16 @@
   const CHANNEL = { shop: ["Ch 2", "The workshop: AI at work"], home: ["Ch 1", "The living room"] };
   function tune(name) {
     show = name;
-    scene.channel(name);
-    $("ch-num").textContent = CHANNEL[name][0];
-    $("ch-name").textContent = CHANNEL[name][1];
+    scene.channel(name, CHANNEL[name]);
   }
 
-  scene.channel(show);
+  scene.channel(show, CHANNEL[show]);
   scene.mount($("scene"));
-  $("channel").onclick = () => tune(show === "shop" ? "home" : "shop");
+  // The bunny ears on the TV change channel before a game. During one they only fuzz the picture.
+  document.addEventListener("ears", () => {
+    if (document.body.classList.contains("playing")) scene.static();
+    else tune(show === "shop" ? "home" : "shop");
+  });
   $("start").onclick = () => { Storm.play(); start(); };
   $("call").querySelectorAll("button").forEach((b) => { b.onclick = () => answer(b.dataset.pick); });
   // On a static host there is no fact checker behind /check, so link to the live one.

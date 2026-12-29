@@ -9,7 +9,9 @@
 //   GroanScene.check()           Nova looks it up; returns how long to wait, in ms
 //   GroanScene.stamp(kind, text) a stamp over the window, clear of the kids; no kind removes it
 //   GroanScene.hold(on)          freeze on the still picture (the page's motion switch)
-//   GroanScene.channel(name)     home (the living room) or shop (the brick workshop): its own clips and picture
+//   GroanScene.channel(name, [number, title])  home (the living room) or shop (the brick workshop): its own clips
+//                                and picture; the bunny ears on the TV lean for it and wear its tag
+//   GroanScene.static()          a flicker of static (the ears wiggled during a game)
 (function (root) {
   const LEN = 8;        // every clip is 8 seconds
   const TAIL = 0.4;     // Dad's mouth is closed for the last 0.4 s of the talk clip
@@ -28,7 +30,7 @@
     shop: { dir: "video/shop/", clips: ["talk", "amazed", "wait", "cringe", "check"],
       label: "Dad holds his World's Okayest Dad mug in the family's brick-model workshop; Leo works on a laptop and Nova holds a tablet beside a model lighthouse." },
   };
-  let tuned = "home";
+  let tuned = "home", tag = null;
   const CLIPS = [];
 
   const vids = {};
@@ -59,6 +61,7 @@
     el.classList.add("film", "crt");
     el.setAttribute("role", "group");
     el.innerHTML = `<div class="room"><div class="screen"><div class="picture"><img alt="" width="1280" height="720"></div>` +
+      `<div class="osd" aria-hidden="true"><b></b></div><div class="bug" aria-hidden="true"></div>` +
       `<div class="static"></div><div class="tear"></div><div class="glass"></div></div>` +
       `<img class="set" alt=""></div>`;
     keys = null;
@@ -67,6 +70,8 @@
     picture = el.querySelector(".picture");
     geo = null;
     keys = root.TvKeys ? root.TvKeys.mount(el, room) : null;
+    if (keys && tag) keys.tune(tuned, ...tag);
+    osd();
     fit();
     if (root.ResizeObserver) new ResizeObserver(fit).observe(room); 
     root.addEventListener("resize", fit);
@@ -99,12 +104,15 @@
   }
 
   // Changing channel: a flicker of static, then the other show.
-  function channel(name) {
-    if (!CHANNELS[name] || name === tuned) return;
+  // label is [number, title] for the bunny ears' tag.
+  function channel(name, label) {
+    if (label) tag = label;
+    if (keys && tag && CHANNELS[name]) keys.tune(name, ...tag);
+    if (!CHANNELS[name] || name === tuned) { osd(); return; }
     tuned = name;
+    osd();
     if (!box) return;
-    box.classList.add("glitch");
-    setTimeout(() => box.classList.remove("glitch"), 340);
+    flicker();
     load();
   }
 
@@ -166,10 +174,37 @@
     mark.setAttribute("aria-hidden", "true"); // the card or the announcement says it too
     screen.appendChild(mark);
   }
+  // Each channel's logo, the see-through "bug" a 90s station kept in a corner of the picture.
+  const BUGS = {
+    // A brick, studs on top, with a heavy W punched out of its face.
+    shop: `<svg viewBox="0 0 160 130"><defs><mask id="bug-shop" maskUnits="userSpaceOnUse"><rect width="160" height="130" fill="#fff"/>` +
+      `<text x="80" y="92" text-anchor="middle" class="mono" fill="#000">W</text></mask></defs>` +
+      `<g mask="url(#bug-shop)"><rect x="22" y="4" width="26" height="14" rx="4"/><rect x="67" y="4" width="26" height="14" rx="4"/><rect x="112" y="4" width="26" height="14" rx="4"/>` +
+      `<rect x="8" y="16" width="144" height="86" rx="8"/></g>` +
+      `<text x="80" y="126" text-anchor="middle" class="cap">AI AT WORK</text></svg>`,
+    // A little house with LR punched out of it.
+    home: `<svg viewBox="0 0 160 130"><defs><mask id="bug-home" maskUnits="userSpaceOnUse"><rect width="160" height="130" fill="#fff"/>` +
+      `<text x="80" y="94" text-anchor="middle" class="mono" fill="#000">LR</text></mask></defs>` +
+      `<path mask="url(#bug-home)" d="M80 2 L156 46 V102 H4 V46 Z"/>` +
+      `<text x="80" y="126" text-anchor="middle" class="cap">LIVING ROOM</text></svg>`,
+  };
+  // The channel number in green on the screen's top-right corner, like an old set's on-screen display,
+  // and the station's logo in the bottom-left.
+  function osd() {
+    const o = box && box.querySelector(".osd");
+    if (!o || !tag) return;
+    o.querySelector("b").textContent = tag[0].toUpperCase();
+    box.querySelector(".bug").innerHTML = BUGS[tuned] || "";
+  }
+  function flicker() {
+    if (!box) return;
+    box.classList.add("glitch");
+    setTimeout(() => box.classList.remove("glitch"), 340);
+  }
   function hold(on) {
     held = on;
     if (on) show(null); else idle();
   }
 
-  root.GroanScene = { mount, idle, ask, answer, wait, react, check, stamp, hold, channel, answerStart };
+  root.GroanScene = { mount, idle, ask, answer, wait, react, check, stamp, hold, channel, static: flicker, answerStart };
 })(typeof window !== "undefined" ? window : globalThis);
